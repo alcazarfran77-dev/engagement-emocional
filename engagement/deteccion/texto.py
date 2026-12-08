@@ -119,6 +119,11 @@ class DetectorLexico:
                 vistos.append(x)
         return vistos
 
+    nombre = "lexico"
+
+    def detectar_lote(self, textos: list[str], idioma: str) -> list[ResultadoTexto]:
+        return [self.detectar(t, idioma) for t in textos]
+
     def detectar(self, texto: str, idioma: str | None = None) -> ResultadoTexto:
         idioma = idioma or self.idioma
         self._lang = detectar_idioma(texto) if idioma == "auto" else idioma

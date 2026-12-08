@@ -4,27 +4,101 @@
     "portada": true,
     "ventana": "1d",
     "ediciones": [
-      {"pais": "MX", "idioma": "es", "hl": "es-419", "gl": "MX", "ceid": "MX:es-419"},
-      {"pais": "US", "idioma": "en", "hl": "en-US", "gl": "US", "ceid": "US:en"},
-      {"pais": "US", "idioma": "es", "hl": "es-419", "gl": "US", "ceid": "US:es-419"}
+      {
+        "pais": "MX",
+        "idioma": "es",
+        "hl": "es-419",
+        "gl": "MX",
+        "ceid": "MX:es-419"
+      },
+      {
+        "pais": "US",
+        "idioma": "en",
+        "hl": "en-US",
+        "gl": "US",
+        "ceid": "US:en"
+      },
+      {
+        "pais": "US",
+        "idioma": "es",
+        "hl": "es-419",
+        "gl": "US",
+        "ceid": "US:es-419"
+      }
     ],
     "consultas": {
-      "es": ["falta de agua", "apagón", "inseguridad", "precios", "transporte público", "migrantes",
-             "deportaciones", "corrupción", "hospital", "inundaciones", "vecinos protestan", "rentas vivienda"],
-      "en": ["water outage", "power outage", "crime", "prices", "public transit", "immigration",
-             "deportation", "corruption", "hospital", "flooding", "neighbors", "rent housing"]
+      "es": [
+        "falta de agua",
+        "apagón",
+        "inseguridad",
+        "precios",
+        "transporte público",
+        "migrantes",
+        "deportaciones",
+        "corrupción",
+        "hospital",
+        "inundaciones",
+        "vecinos protestan",
+        "rentas vivienda"
+      ],
+      "en": [
+        "water outage",
+        "power outage",
+        "crime",
+        "prices",
+        "public transit",
+        "immigration",
+        "deportation",
+        "corruption",
+        "hospital",
+        "flooding",
+        "neighbors",
+        "rent housing"
+      ]
     }
   },
   "foros": {
     "reddit": {
       "limite": 100,
       "subreddits": [
-        {"pais": "MX", "idioma": "es", "subs": ["mexico", "MexicoCity", "Monterrey", "Guadalajara"]},
-        {"pais": "US", "idioma": "en", "subs": ["news", "LosAngeles", "houston", "chicago", "nyc"]}
+        {
+          "pais": "MX",
+          "idioma": "es",
+          "subs": [
+            "mexico",
+            "MexicoCity",
+            "Monterrey",
+            "Guadalajara"
+          ]
+        },
+        {
+          "pais": "US",
+          "idioma": "en",
+          "subs": [
+            "news",
+            "LosAngeles",
+            "houston",
+            "chicago",
+            "nyc"
+          ]
+        }
       ]
     }
   },
   "pausa_segundos": 1.0,
   "dias_resumen": 30,
-  "retencion_meses": 12
+  "retencion_meses": 12,
+  "detector": {
+    "principal": "pysentimiento",
+    "registrar": [
+      "lexico",
+      "pysentimiento"
+    ],
+    "batch_size": 32
+  },
+  "anotacion": {
+    "activa": true,
+    "n_muestra": 300,
+    "semilla": 7
+  }
 }

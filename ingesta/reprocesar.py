@@ -15,21 +15,20 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from .almacen import Almacen
-from .job import a_registro
+from .detectores import construir
+from .job import analizar_items, item_de_registro
 from .procesar import Analizador
-from .recolector import Item
 from .resumen import generar_resumen
 
 
-def reanalizar(r: dict, analizador: Analizador) -> dict:
-    if r["fuente_tipo"] != "noticia" or not r.get("titulo"):
-        return r
-    it = Item(r["id"], "noticia", r["fuente"], r["pais"], r["idioma"], r["titulo"], r["titulo"], r.get("url"),
-              r["fecha_pub"], r.get("consulta"))
-    nuevo = a_registro(it, analizador, datetime.fromisoformat(r["fecha_ingesta"]))
-    if "url" in nuevo and not nuevo["url"]:
-        nuevo.pop("url")
-    return nuevo
+def reanalizar_lote(regs: list[dict], analizador: Analizador, detectores: dict, principal: str) -> list[dict]:
+    idx = [i for i, r in enumerate(regs) if r["fuente_tipo"] == "noticia" and r.get("titulo")]
+    nuevos = analizar_items([item_de_registro(regs[i]) for i in idx], analizador, detectores, principal,
+                            [regs[i]["fecha_ingesta"] for i in idx])
+    salida = list(regs)
+    for i, n in zip(idx, nuevos):
+        salida[i] = n
+    return salida
 
 
 def main(argv=None) -> int:
@@ -39,20 +38,24 @@ def main(argv=None) -> int:
     ap.add_argument("--migrar-mensual", action="store_true")
     a = ap.parse_args(argv)
     al = Almacen(a.datos)
-    an = Analizador()
+    config = json.loads(Path(a.config).read_text(encoding="utf-8"))
+    principal, detectores, estado = construir(config)
+    for e in estado:
+        if not e["ok"]:
+            print(f"aviso: {e['fuente']}: {e.get('error')}")
+    an = Analizador(detectores[principal])
     if a.migrar_mensual:
         for f in sorted(al.dir_obs.glob("????-??.jsonl")):
             registros = [json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()]
             por_dia: dict[str, list[dict]] = {}
             for r in registros:
-                por_dia.setdefault(r["fecha_ingesta"][:10], []).append(reanalizar(r, an))
+                por_dia.setdefault(r["fecha_ingesta"][:10], []).append(r)
             for dia, rs in por_dia.items():
-                al.reescribir(al.archivo(dia), rs)
+                al.reescribir(al.archivo(dia), reanalizar_lote(rs, an, detectores, principal))
             f.unlink()
             print(f"migrado {f.name} -> {len(por_dia)} día(s)")
     for f in al._archivos():
-        al.reescribir(f, [reanalizar(r, an) for r in al.leer_archivo(f)])
-    config = json.loads(Path(a.config).read_text(encoding="utf-8"))
+        al.reescribir(f, reanalizar_lote(al.leer_archivo(f), an, detectores, principal))
     ahora = datetime.now(timezone.utc)
     dias = config.get("dias_resumen", 30)
     corrida_p = Path(a.datos) / "ultima_corrida.json"

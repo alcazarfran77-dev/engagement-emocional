@@ -113,6 +113,24 @@ def generar_resumen(obs: list[dict], ahora: datetime, dias: int, corrida: dict) 
             })
         temas_out.append({"tema": t, "subtemas": lista})
 
+    # léxico vs modelo sobre todo lo de la ventana (sin etiqueta humana: sólo cuánto marca cada uno y si coinciden)
+    detectores: dict = {}
+    nombres = sorted({d for o in obs for d in o.get("detectores", {})})
+    for d in nombres:
+        con = [o for o in obs if d in o.get("detectores", {})]
+        detectores[d] = {"n": len(con), **{e: sum(1 for o in con if o["detectores"][d].get(e, 0) >= 0.5) for e in EMOCIONES},
+                         "alguna": sum(1 for o in con if any(o["detectores"][d].get(e, 0) >= 0.5 for e in EMOCIONES))}
+    acuerdo = None
+    if len(nombres) >= 2:
+        a, b = nombres[0], nombres[1]
+        ambos = [o for o in obs if a in o.get("detectores", {}) and b in o.get("detectores", {})]
+        pos = lambda o, d: any(o["detectores"][d].get(e, 0) >= 0.5 for e in EMOCIONES)  # noqa: E731
+        acuerdo = {"detectores": [a, b], "n": len(ambos),
+                   "ambos": sum(1 for o in ambos if pos(o, a) and pos(o, b)),
+                   f"solo_{a}": sum(1 for o in ambos if pos(o, a) and not pos(o, b)),
+                   f"solo_{b}": sum(1 for o in ambos if pos(o, b) and not pos(o, a)),
+                   "ninguno": sum(1 for o in ambos if not pos(o, a) and not pos(o, b))}
+
     paises = Counter(o["pais"] for o in obs)
     return {
         "generado": ahora.astimezone(timezone.utc).replace(microsecond=0).isoformat(),
@@ -129,7 +147,11 @@ def generar_resumen(obs: list[dict], ahora: datetime, dias: int, corrida: dict) 
         "temas": temas_out,
         "serie_diaria": [{"fecha": f, "pais": p, **v} for (f, p), v in sorted(serie.items())],
         "objetivos": [{"objetivo": k, "n": n} for k, n in objetivos.most_common(15)],
-        "corrida": {k: corrida[k] for k in ("fecha", "recolectados", "nuevos", "fuentes_ok", "fuentes_error") if k in corrida},
-        "nota": ("Detector léxico de arranque (ES/EN). 'A serviría' usa un proxy léxico de contenido resolutivo, "
-                 "no un modelo de uplift. Foros: sólo agregados, sin texto ni usuarios."),
+        "detectores": detectores,
+        "acuerdo_detectores": acuerdo,
+        "detector_principal": corrida.get("detector"),
+        "corrida": {k: corrida[k] for k in ("fecha", "detector", "recolectados", "nuevos", "fuentes_ok", "fuentes_error")
+                    if k in corrida},
+        "nota": ("Detector principal: " + str(corrida.get("detector", "lexico")) + ". 'A serviría' usa un proxy léxico de "
+                 "contenido resolutivo, no un modelo de uplift. Foros: sólo agregados, sin texto ni usuarios."),
     }

@@ -115,6 +115,24 @@ svg text{font:12px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:v
 </div></section>
 
 <style>
+.det2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px;margin-top:14px}
+@media(max-width:900px){.det2{grid-template-columns:minmax(0,1fr)}}
+.cuad{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:4px;font-size:14px;margin-top:8px}
+.cuad div{padding:10px;border-radius:8px;background:var(--panel);text-align:center}
+.cuad .h{background:none;color:var(--mute);font-size:13px;padding:4px}
+.cuad b{display:block;font-family:"Space Grotesk",sans-serif;font-size:22px}
+.cmp td:nth-child(n+3){font-variant-numeric:tabular-nums}
+</style>
+<section class="band" id="detectores"><div class="wrap">
+  <h2 id="detTitulo">Léxico contra modelo preentrenado</h2>
+  <p class="small">El job guarda el puntaje de ambos detectores para cada texto. A la izquierda, cuánto coinciden sobre todo lo recolectado; a la derecha, quién acierta más contra la muestra anotada a mano.</p>
+  <div class="det2">
+    <div class="box"><h3>¿Marcan los mismos textos?</h3><p class="small">Textos con alguna emoción (≥ 0.5) según cada detector.</p><div id="acuerdo"></div><div id="tasas" class="small" style="margin-top:10px"></div></div>
+    <div class="box"><h3>Contra la anotación humana</h3><div id="cmp"></div></div>
+  </div>
+</div></section>
+
+<style>
 .fu td:nth-child(2){text-align:center}
 .ok{color:light-dark(#0a7d34,#3fcf75)}.er{color:var(--bad)}
 .cargar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
@@ -129,6 +147,7 @@ svg text{font:12px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:v
 
 <script type="application/json" id="embebido">null</script>
 <script type="application/json" id="embebido-corrida">null</script>
+<script type="application/json" id="embebido-comparacion">null</script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -233,6 +252,28 @@ function objetivos() {
   $("obj").innerHTML = o.length ? o.slice(0, 10).map(x => `<div class="bar"><span>${esc(x.objetivo)}</span><span class="t"><span class="f" style="display:block;width:${(100 * x.n / mx).toFixed(1)}%"></span></span><span class="num">${fmt(x.n)}</span></div>`).join("") : `<p class="vacio">Todavía sin objetivos detectados.</p>`;
 }
 
+let CMP = null;
+const NOMDET = { lexico: "Léxico", pysentimiento: "Modelo (pysentimiento)" };
+function detectores() {
+  const a = R.acuerdo_detectores, d = R.detectores || {};
+  if (!a) { $("acuerdo").innerHTML = `<p class="vacio">Todavía hay un solo detector en los datos.</p>`; }
+  else {
+    const [x, y] = a.detectores, pct = v => a.n ? Math.round(100 * v / a.n) + "%" : "–";
+    $("acuerdo").innerHTML = `<div class="cuad"><div class="h"></div><div class="h">${esc(NOMDET[y] || y)}: sí</div><div class="h">${esc(NOMDET[y] || y)}: no</div>
+      <div class="h">${esc(NOMDET[x] || x)}: sí</div><div><b>${fmt(a.ambos)}</b>${pct(a.ambos)}</div><div><b>${fmt(a["solo_" + x])}</b>${pct(a["solo_" + x])}</div>
+      <div class="h">${esc(NOMDET[x] || x)}: no</div><div><b>${fmt(a["solo_" + y])}</b>${pct(a["solo_" + y])}</div><div><b>${fmt(a.ninguno)}</b>${pct(a.ninguno)}</div></div>`;
+  }
+  $("tasas").innerHTML = Object.entries(d).map(([k, v]) => `${esc(NOMDET[k] || k)}: ${v.n ? (100 * v.alguna / v.n).toFixed(1) : "–"}% con emoción · ${EMO.map(([e, n]) => `${n} ${fmt(v[e])}`).join(" · ")}`).join("<br>") +
+    (R.detector_principal ? `<br>Detector que registra y categoriza: <b>${esc(NOMDET[R.detector_principal] || R.detector_principal)}</b>` : "");
+  if (!CMP) { $("cmp").innerHTML = `<p class="vacio">Aún sin etiquetas humanas. Cuando se anote la muestra (300 titulares, a ciegas), aquí aparecen precisión, recall, F1 y kappa de cada detector.</p>`; return; }
+  const f = x => x === null || x === undefined ? "–" : Number(x).toFixed(2);
+  const filas = [...EMO, ["alguna", "Alguna emoción"]].map(([k, n]) => Object.entries(CMP.detectores).map(([dd, m], i) => {
+    const u = (CMP.umbral_optimo[dd] || {})[k];
+    return `<tr><td>${i ? "" : n}</td><td>${esc(NOMDET[dd] || dd)}</td><td>${f(m[k].precision)}</td><td>${f(m[k].recall)}</td><td><b>${f(m[k].f1)}</b></td><td>${f(m[k].kappa)}</td><td>${u ? f(u.umbral) + " → " + f(u.f1) : "–"}</td></tr>`;
+  }).join("")).join("");
+  $("cmp").innerHTML = `<p class="small">${fmt(CMP.anotados)} de ${fmt(CMP.muestra)} titulares anotados por ${esc(CMP.anotadores.join(", "))}. Métricas ponderadas por estrato; kappa sin ponderar.</p><div class="scroll"><table class="cmp"><thead><tr><th>Emoción</th><th>Detector</th><th>Precisión</th><th>Recall</th><th>F1</th><th>Kappa</th><th>Mejor umbral → F1</th></tr></thead><tbody>${filas}</tbody></table></div>`;
+}
+
 function fuentes() {
   const e = (C && C.estado) || [];
   $("fu").innerHTML = e.length ? `<thead><tr><th>Fuente</th><th>Estado</th><th>Textos</th></tr></thead><tbody>${e.map(x => `<tr><td>${esc(x.fuente)}</td><td class="${x.ok ? "ok" : "er"}">${x.ok ? "✓ bien" : "✕ " + esc((x.error || "").replace(/^https?:\/\/\S+?:\s+/, "").slice(0, 60))}</td><td class="num">${fmt(x.items)}</td></tr>`).join("")}</tbody>` : `<tbody><tr><td class="vacio">Sin detalle de fuentes.</td></tr></tbody>`;
@@ -243,7 +284,7 @@ function cargar(r, c) {
   const k = R.corrida || {};
   $("estado").textContent = k.fecha ? `Última corrida: ${fecha(k.fecha)} · ${fmt(k.recolectados)} recolectados · ${fmt(k.nuevos)} nuevos · ${fmt(k.fuentes_ok)} fuentes bien, ${fmt(k.fuentes_error)} con error` : "Datos cargados";
   $("nota").textContent = R.nota || "";
-  pintar(); fuentes();
+  pintar(); fuentes(); detectores();
 }
 function embebido(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
 
@@ -256,9 +297,11 @@ $("arch").addEventListener("change", async ev => { const f = ev.target.files[0];
   try {
     const [r, c] = await Promise.all([fetch("data/resumen.json", { cache: "no-store" }), fetch("data/ultima_corrida.json", { cache: "no-store" }).catch(() => null)]);
     if (!r.ok) throw new Error(r.status);
+    try { const k = await fetch("data/anotacion/comparacion.json", { cache: "no-store" }); if (k.ok) CMP = await k.json(); } catch (e) { }
     cargar(await r.json(), c && c.ok ? await c.json() : null);
   } catch (e) {
     const r = embebido("embebido");
+    CMP = embebido("embebido-comparacion");
     if (r) cargar(r, embebido("embebido-corrida"));
     else $("estado").textContent = "Todavía no hay datos: el job escribe data/resumen.json después de su primera corrida.";
   }

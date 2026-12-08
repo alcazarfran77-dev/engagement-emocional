@@ -1,0 +1,5 @@
+# Dependencias del job diario (torch se instala antes desde el índice de CPU).
+numpy
+pytest
+transformers>=4.40,<5
+pysentimiento==0.7.3

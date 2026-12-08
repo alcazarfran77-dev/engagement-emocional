@@ -57,18 +57,44 @@ def oraciones(texto: str) -> list[str]:
 
 
 class Analizador:
-    def __init__(self, detector: DetectorLexico | None = None, categorizador: Categorizador | None = None,
-                 umbral: float = UMBRAL_EMOCION):
+    """Analiza textos en lote con el detector principal (léxico o preentrenado)."""
+
+    def __init__(self, detector=None, categorizador: Categorizador | None = None, umbral: float = UMBRAL_EMOCION):
         self.detector = detector or DetectorLexico(idioma="auto")
         self.cat = categorizador or Categorizador()
         self.umbral = umbral
 
+    @property
+    def nombre(self) -> str:
+        return getattr(self.detector, "nombre", "lexico")
+
     def analizar(self, texto: str, idioma: str | None = None) -> Analisis:
-        idioma = idioma or detectar_idioma(texto)
-        rt = self.detector.detectar(texto, idioma)
+        return self.analizar_lote([(texto, idioma or detectar_idioma(texto))])[0]
+
+    def analizar_lote(self, entradas: list[tuple[str, str]]) -> list[Analisis]:
+        """``entradas``: (texto, idioma). Agrupa por idioma, corre el detector una vez por idioma
+        sobre textos y oraciones, y luego categoriza cada emoción."""
+        resultados: list[Analisis | None] = [None] * len(entradas)
+        por_idioma: dict[str, list[int]] = {}
+        for i, (_, idioma) in enumerate(entradas):
+            por_idioma.setdefault(idioma, []).append(i)
+        for idioma, indices in por_idioma.items():
+            lote, mapa = [], []
+            for i in indices:
+                texto = entradas[i][0]
+                partes = oraciones(texto)
+                mapa.append((i, len(lote), partes if len(partes) > 1 else []))
+                lote.append(texto)
+                lote.extend(partes if len(partes) > 1 else [])
+            dets = self.detector.detectar_lote(lote, idioma)
+            for i, pos, partes in mapa:
+                rt = dets[pos]
+                por_oracion = list(zip(partes, dets[pos + 1: pos + 1 + len(partes)]))
+                resultados[i] = self._armar(entradas[i][0], idioma, rt, por_oracion)
+        return resultados  # type: ignore[return-value]
+
+    def _armar(self, texto, idioma, rt, por_oracion) -> Analisis:
         global_ = self.cat.categorizar(texto, idioma)
-        partes = oraciones(texto)
-        por_oracion = [(o, self.detector.detectar(o, idioma)) for o in partes] if len(partes) > 1 else []
         registros = []
         for emo in EMOCIONES:
             intensidad = rt.probs[emo]
@@ -77,8 +103,9 @@ class Analizador:
             cat = global_
             grupos = rt.objetivos_antipatia
             if por_oracion:
-                # oraciones donde esta emoción tiene alguna señal (la probabilidad base es 0.02)
-                donde = [(o, r) for o, r in por_oracion if r.probs[emo] > 0.05]
+                # oraciones donde esta emoción tiene alguna señal; con el modelo, la más alta
+                tope = max(r.probs[emo] for _, r in por_oracion)
+                donde = [(o, r) for o, r in por_oracion if r.probs[emo] > 0.05 and r.probs[emo] >= 0.5 * tope]
                 if donde:
                     local = self.cat.categorizar(" ".join(o for o, _ in donde), idioma)
                     if local.subtema != SIN_SUBTEMA:

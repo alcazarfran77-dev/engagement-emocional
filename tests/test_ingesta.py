@@ -35,9 +35,10 @@ def falso_obtener(url, ua, datos=None, cabeceras=None, **kw):
     raise RuntimeError("timeout simulado")
 
 
-def config_chica():
+def config_chica(detector="lexico"):
     c = json.loads(json.dumps(CONFIG))
     c["noticias"]["consultas"] = {"es": ["falta de agua"], "en": ["water outage"]}
+    c["detector"] = {"principal": detector, "registrar": ["lexico", detector]}
     return c
 
 
@@ -162,7 +163,9 @@ def test_reprocesar_migra_el_formato_mensual(tmp_path):
              "subtema": "Sin clasificar", "conf_tema": 0, "registros": []}
     (tmp_path / "observaciones").mkdir()
     (tmp_path / "observaciones" / "2026-12.jsonl").write_text(json.dumps(viejo) + "\n")
-    assert reprocesar(["--datos", str(tmp_path), "--config", str(RAIZ / "config" / "fuentes.json"), "--migrar-mensual"]) == 0
+    cfg = tmp_path / "f.json"
+    cfg.write_text(json.dumps(config_chica("lexico")))
+    assert reprocesar(["--datos", str(tmp_path), "--config", str(cfg), "--migrar-mensual"]) == 0
     nuevo = Almacen.leer_archivo(tmp_path / "observaciones" / "2026-12-08.jsonl.gz")[0]
     assert nuevo["subtema"] == "Robos y delitos" and nuevo["registros"][0]["emocion"] == "miedo"
     assert not (tmp_path / "observaciones" / "2026-12.jsonl").exists()

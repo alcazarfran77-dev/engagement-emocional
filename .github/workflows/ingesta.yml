@@ -6,7 +6,8 @@ on:
   workflow_dispatch:          # botón "Run workflow" en la pestaña Actions
   push:
     branches: [main]
-    paths: ["ingesta/**", "engagement/**", "config/**", ".github/workflows/ingesta.yml"]
+    paths: ["ingesta/**", "engagement/**", "config/**", "requirements-job.txt", ".github/workflows/ingesta.yml",
+            "data/anotacion/etiquetas_*.json"]
 
 permissions:
   contents: write
@@ -15,10 +16,16 @@ concurrency:
   group: ingesta
   cancel-in-progress: false
 
+env:
+  HF_HUB_DISABLE_TELEMETRY: "1"
+  TOKENIZERS_PARALLELISM: "false"
+  TRANSFORMERS_VERBOSITY: "error"
+  WANDB_DISABLED: "true"
+
 jobs:
   ingesta:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
 
@@ -26,16 +33,27 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Dependencias
-        run: pip install numpy pytest
+      - name: Caché de paquetes y modelos
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+          key: job-${{ runner.os }}-${{ hashFiles('requirements-job.txt') }}-v1
+
+      - name: Dependencias (torch CPU + pysentimiento)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-job.txt
 
       - name: Pruebas
         run: python -m pytest -q
 
-      - name: Recolectar, detectar y categorizar
+      - name: Recolectar, detectar, categorizar y comparar
         env:
           REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+        working-directory: ${{ github.workspace }}
         run: python -m ingesta.job --config config/fuentes.json --datos data
 
       - name: Guardar datos en el repositorio
