@@ -231,7 +231,7 @@ function serie() {
     const X = i => ml + i * (W - ml - mr) / (n - 1), Y = v => mt + (1 - v / top) * (H - mt - mb);
     let h = [0, top / 2, top].map(t => `<line x1="${ml}" x2="${W - mr}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${ml - 6}" y="${Y(t) + 4}" text-anchor="end">${fmt(t)}</text>`).join("");
     const cada = Math.ceil(n / (W < 520 ? 3 : 6));
-    fechas.forEach((f, i) => { if (i % cada === 0 || i === n - 1) h += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${f.slice(5).replace("-", "/")}</text>`; });
+    fechas.forEach((f, i) => { if ((i % cada === 0 && n - 1 - i >= cada / 2) || i === n - 1) h += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${f.slice(5).replace("-", "/")}</text>`; });
     for (const [k] of E) h += `<path d="${fechas.map((f, i) => (i ? "L" : "M") + X(i).toFixed(1) + "," + Y(dias[f][k]).toFixed(1)).join("")}" fill="none" stroke="var(--${k})" stroke-width="2" stroke-linejoin="round"/>`;
     h += `<line class="cx" y1="${mt}" y2="${H - mb}" stroke="var(--mute)" stroke-dasharray="3 3" visibility="hidden"/><rect x="${ml}" y="0" width="${W - ml - mr}" height="${H}" fill="transparent"/>`;
     svg.innerHTML = h;
