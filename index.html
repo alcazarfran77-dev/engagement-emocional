@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observatorio emocional</title>
+<meta name="claude:search" content="Panel que muestra cuánta furia, miedo y antipatía aparece en noticias y foros públicos de México y Estados Unidos, agrupada por tema y subtema, con tendencia diaria, titulares de ejemplo y lo que serviría cada política de recomendación. Se filtra por país y emoción. Parecido a un observatorio de medios o un tablero de análisis de sentimiento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  trabajo: tablero de observatorio, preciso, denso, sin adornos
+   IDEA   la hoja de control de un observatorio de medios: una matriz emoción × tema que se lee de un vistazo
+   PICTURE la matriz tema/subtema × emoción con celdas sombreadas por intensidad, y el detalle del subtema al lado
+   COLOUR blanco, tinta casi negra, banda verde señal #00a862 (mismo sistema que el laboratorio); furia naranja, miedo azul, antipatía aqua
+   TYPE   Space Grotesk 500/600 + Inter
+   LAYOUT laptop: matriz 60% | detalle 40%; debajo tendencia y objetivos; teléfono: apilado */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e6f2ea);--mute:light-dark(#4d5650,#9fb3a7);--line:light-dark(#dfe6e1,#1f3a2b);--panel:light-dark(#f4faf6,#0d1f15);--band:light-dark(#00a862,#0b5a36);--bandink:light-dark(#ffffff,#eafaf2);--furia:light-dark(#f47230,#e76624);--miedo:light-dark(#257de0,#338ced);--antipatia:light-dark(#00b894,#00a888);--bad:light-dark(#c62828,#ff6b6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(24px,3vw,34px)}h3{font-size:18px}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.small{font-size:13px;color:var(--mute)}.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+button,select,input{font:inherit;color:inherit}
+button,select{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:0 12px}
+button:focus-visible,select:focus-visible,a:focus-visible,tr:focus-visible{outline:3px solid var(--miedo);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--band);color:var(--bandink)}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero p{max-width:72ch;margin:.7em 0 0;font-size:17px}
+.estado{margin-top:12px;font-size:14px;opacity:.95}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:end}
+.filtros label{display:grid;gap:4px;font-size:13px}
+.filtros select{background:var(--bg);color:var(--ink);min-width:12em}
+</style>
+<header class="band hero"><div class="wrap">
+  <h1>Observatorio emocional</h1>
+  <p>Furia, miedo y antipatía en noticias y foros públicos de México y Estados Unidos, por tema y subtema. Un job de GitHub Actions lo alimenta cada mañana; cada emoción se categoriza con la oración donde aparece.</p>
+  <div class="estado" id="estado">Cargando datos…</div>
+  <div class="filtros">
+    <label for="fPais">País<select id="fPais"><option value="">México y Estados Unidos</option><option value="MX">México</option><option value="US">Estados Unidos</option></select></label>
+    <label for="fEmo">Emoción<select id="fEmo"><option value="">Las tres</option><option value="furia">Furia</option><option value="miedo">Miedo</option><option value="antipatia">Antipatía</option></select></label>
+  </div>
+</div></header>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:10px}
+.fg{border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.fg .k{font-size:13px;color:var(--mute)}.fg .v{font-family:"Space Grotesk",sans-serif;font-size:clamp(24px,3vw,32px);line-height:1.1}
+.fg .v span{font-size:14px;color:var(--mute);font-family:Inter,sans-serif}
+.main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;margin-top:18px;align-items:start}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;font-size:13px;color:var(--mute)}
+.mx tr.t td{font-family:"Space Grotesk",sans-serif;font-weight:600;background:var(--panel)}
+.mx tr.s{cursor:pointer}.mx tr.s td:first-child{padding-left:20px}
+.mx tr.s:hover td{background:color-mix(in srgb,var(--panel) 70%,transparent)}
+.mx tr.sel td{box-shadow:inset 0 2px 0 var(--ink),inset 0 -2px 0 var(--ink)}
+.mx td.c{position:relative}
+.mx td.c b{position:relative;font-weight:500}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.det{position:sticky;top:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+@media(max-width:900px){.det{position:static}}
+.det ol{list-style:none;padding:0;margin:8px 0 14px;display:grid;gap:8px}
+.det li{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.35}
+.det li a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.det .m{font-size:12px;color:var(--mute);margin-top:3px}
+.chip{display:inline-block;border-radius:999px;padding:1px 8px;font-size:12px;margin:3px 4px 0 0;color:#fff}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:520px){.dos{grid-template-columns:minmax(0,1fr)}}
+.vacio{color:var(--mute);font-size:14px}
+</style>
+<section class="band"><div class="wrap">
+  <h2 id="hallazgo">Qué emoción domina en cada tema</h2>
+  <p class="small" id="ventana"></p>
+  <div class="figs" id="figs"></div>
+  <div class="main">
+    <div>
+      <div class="scroll"><table class="mx" id="mx"></table></div>
+      <p class="small">Cada celda cuenta emociones detectadas (intensidad ≥ 0.5) en el subtema; el sombreado es relativo a la columna. "Con emoción" es la parte de los textos del subtema que expresan alguna. Toca un subtema para ver su detalle.</p>
+    </div>
+    <aside class="det" id="det" aria-live="polite"></aside>
+  </div>
+</div></section>
+
+<style>
+.alt{background:var(--panel)}
+.dosg{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;margin-top:14px}
+@media(max-width:900px){.dosg{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px}
+.fig{position:relative;min-height:260px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg text{font:12px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.leg{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin:6px 0}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;border-radius:6px;padding:6px 9px;white-space:nowrap;display:none;z-index:2}
+.bars{display:grid;gap:6px;margin-top:8px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 2.6em;gap:8px;align-items:center;font-size:14px}
+.bar .t{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bar .f{height:100%;background:var(--ink)}
+.bar span:first-child{overflow-wrap:anywhere}
+</style>
+<section class="band alt"><div class="wrap">
+  <h2>Cómo se mueve día a día</h2>
+  <div class="dosg">
+    <div class="box"><h3>Emociones detectadas por día</h3><div class="leg" id="leg"></div><div class="fig" id="serie"><svg></svg><div class="tip"></div></div></div>
+    <div class="box"><h3>Contra quién se dirige</h3><p class="small">Grupos e instituciones que aparecen como objetivo de antipatía o furia en los titulares.</p><div class="bars" id="obj"></div></div>
+  </div>
+</div></section>
+
+<style>
+.fu td:nth-child(2){text-align:center}
+.ok{color:light-dark(#0a7d34,#3fcf75)}.er{color:var(--bad)}
+.cargar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Fuentes de la última corrida</h2>
+  <p class="small">Si una fuente falla, el job sigue con las demás. Reddit suele bloquear peticiones sin credenciales desde servidores en la nube; con un app de Reddit y los secretos REDDIT_CLIENT_ID y REDDIT_CLIENT_SECRET en el repo, entra por la API oficial.</p>
+  <div class="scroll"><table class="fu" id="fu"></table></div>
+  <div class="cargar"><label for="arch" class="small">¿Abriste este panel fuera de GitHub Pages? Carga un resumen.json:</label><input id="arch" type="file" accept=".json,application/json"></div>
+  <p class="small" id="nota"></p>
+</div></section>
+
+<script type="application/json" id="embebido">null</script>
+<script type="application/json" id="embebido-corrida">null</script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const EMO = [["furia", "Furia"], ["miedo", "Miedo"], ["antipatia", "Antipatía"]];
+const NEC = { furia: "acción", miedo: "certeza", antipatia: "contacto" };
+const PAIS = { MX: "México", US: "Estados Unidos" };
+let R = null, C = null, sel = null;
+const fmt = n => Number(n || 0).toLocaleString("es-MX");
+const fecha = iso => { try { return new Date(iso).toLocaleString("es-MX", { dateStyle: "medium", timeStyle: "short", timeZone: "America/Mexico_City" }); } catch (e) { return iso; } };
+
+function suma(pp) {
+  const p = $("fPais").value, out = { items: 0, furia: 0, miedo: 0, antipatia: 0 };
+  for (const [k, v] of Object.entries(pp || {})) if (!p || k === p) for (const c in out) out[c] += v[c] || 0;
+  return out;
+}
+const emos = () => $("fEmo").value ? EMO.filter(([k]) => k === $("fEmo").value) : EMO;
+const chips = e => Object.entries(e || {}).map(([k, v]) => `<span class="chip" style="background:var(--${esc(k)})">${esc((EMO.find(x => x[0] === k) || [k, k])[1])} ${Number(v).toFixed(2)}</span>`).join("");
+const pasaPais = t => !$("fPais").value || t.pais === $("fPais").value;
+
+function pintar() {
+  if (!R) return;
+  const E = emos();
+  // matriz
+  const filas = [];
+  let maxCol = {}; E.forEach(([k]) => maxCol[k] = 1);
+  for (const t of R.temas) for (const s of t.subtemas) { const v = suma(s.por_pais); E.forEach(([k]) => maxCol[k] = Math.max(maxCol[k], v[k])); }
+  let totalEmo = { furia: 0, miedo: 0, antipatia: 0 }, totalItems = 0, mejor = null;
+  for (const t of R.temas) {
+    const subs = t.subtemas.map(s => ({ s, v: suma(s.por_pais) })).filter(x => x.v.items || E.some(([k]) => x.v[k]));
+    if (!subs.length) continue;
+    const tv = subs.reduce((a, x) => { for (const c in a) a[c] += x.v[c]; return a; }, { items: 0, furia: 0, miedo: 0, antipatia: 0 });
+    filas.push(`<tr class="t"><td>${esc(t.tema)}</td>${E.map(([k]) => `<td class="num">${fmt(tv[k])}</td>`).join("")}<td class="num">${fmt(tv.items)}</td></tr>`);
+    for (const { s, v } of subs) {
+      const id = t.tema + "|" + s.subtema;
+      const conEmo = v.items ? Math.min(1, Math.max(...E.map(([k]) => v[k])) / v.items) : 0;
+      filas.push(`<tr class="s${sel === id ? " sel" : ""}" tabindex="0" data-id="${esc(id)}"><td>${esc(s.subtema)}</td>${E.map(([k]) => { const a = v[k] / maxCol[k]; return `<td class="c num" style="background:color-mix(in srgb,var(--${k}) ${Math.round(a * 70)}%,transparent)"><b>${fmt(v[k])}</b></td>`; }).join("")}<td class="num">${v.items ? Math.round(conEmo * 100) + "%" : "–"}</td></tr>`);
+      E.forEach(([k]) => totalEmo[k] += v[k]); totalItems += v.items;
+      const peso = E.reduce((a, [k]) => a + v[k], 0);
+      if (!mejor || peso > mejor.peso) mejor = { peso, id, t: t.tema, s, v };
+    }
+  }
+  $("mx").innerHTML = `<thead><tr><th>Tema / subtema</th>${E.map(([k, n]) => `<th><span class="sw" style="background:var(--${k})"></span>${n}</th>`).join("")}<th>Textos</th></tr></thead><tbody>${filas.join("") || `<tr><td colspan="5" class="vacio">Sin datos para este filtro.</td></tr>`}</tbody>`;
+  // hallazgo y cifras
+  if (mejor && mejor.peso) {
+    const dom = E.reduce((a, [k]) => (mejor.v[k] > mejor.v[a] ? k : a), E[0][0]);
+    $("hallazgo").textContent = `${mejor.s.subtema} (${mejor.t}) concentra más emoción: sobre todo ${(EMO.find(x => x[0] === dom) || [, dom])[1].toLowerCase()}`;
+  } else $("hallazgo").textContent = "Todavía no hay emociones detectadas para este filtro";
+  const tot = R.totales || {};
+  $("figs").innerHTML = [["Textos analizados", fmt(totalItems)], ...E.map(([k, n]) => [n, `${fmt(totalEmo[k])} <span>registros</span>`]), ["Con alguna emoción", tot.items ? Math.round(100 * tot.con_emocion / tot.items) + "% <span>del total</span>" : "–"]]
+    .map(([k, v]) => `<div class="fg"><div class="k">${k}</div><div class="v num">${v}</div></div>`).join("");
+  $("ventana").textContent = `Últimos ${R.ventana_dias} días · ${fmt(tot.items)} textos (${Object.entries(tot.por_tipo || {}).map(([k, v]) => `${fmt(v)} ${k === "noticia" ? "noticias" : "de foros"}`).join(", ")}) · resumen generado ${fecha(R.generado)}`;
+  if (!sel && mejor) sel = mejor.id;
+  detalle(); serie(); objetivos();
+}
+
+function detalle() {
+  const [tema, sub] = (sel || "|").split("|");
+  const s = R.temas.find(t => t.tema === tema)?.subtemas.find(x => x.subtema === sub);
+  if (!s) { $("det").innerHTML = `<p class="vacio">Elige un subtema.</p>`; return; }
+  const v = suma(s.por_pais);
+  const lista = (arr, vacio) => { const a = (arr || []).filter(pasaPais); return a.length ? `<ol>${a.map(t => `<li><a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.titulo)}</a><div class="m">${esc(t.fuente)} · ${esc(PAIS[t.pais] || t.pais)} · ${esc(t.fecha)}</div>${chips(t.emociones)}</li>`).join("")}</ol>` : `<p class="vacio">${vacio}</p>`; };
+  const dom = s.emocion_dominante;
+  $("det").innerHTML = `<h3>${esc(sub)}</h3><div class="small">${esc(tema)} · ${fmt(v.items)} textos · ${EMO.map(([k, n]) => `${n} ${fmt(v[k])}`).join(" · ")}${s.intensidad_media ? " · intensidad media " + EMO.filter(([k]) => s.intensidad_media[k]).map(([k]) => Number(s.intensidad_media[k]).toFixed(2)).join(" / ") : ""}</div>
+  <h3 style="margin-top:14px;font-size:15px">Titulares con más carga emocional</h3>${lista(s.titulares, "Ningún titular con emoción en esta ventana.")}
+  ${dom ? `<h3 style="font-size:15px">Con estos titulares, cada política serviría…</h3><p class="small">Emoción dominante: ${esc((EMO.find(x => x[0] === dom) || [, dom])[1])} → necesidad de ${NEC[dom]}. A usa el puntaje de producción con un proxy léxico de "contenido que resuelve"; B ordena por reacciones predichas.</p>
+  <div class="dos"><div><b style="color:var(--miedo)">A · satisface</b>${lista(s.a_serviria, "Ningún titular ayuda a actuar o verificar; A preferiría no mostrar nada de aquí.")}</div><div><b style="color:var(--furia)">B · maximiza</b>${lista(s.b_serviria, "Sin candidatos.")}</div></div>` : ""}`;
+}
+
+function serie() {
+  const fig = $("serie"), svg = fig.querySelector("svg"), tip = fig.querySelector(".tip"), E = emos();
+  $("leg").innerHTML = E.map(([k, n]) => `<span><span class="sw" style="background:var(--${k})"></span>${n}</span>`).join("");
+  const dias = {}; for (const d of R.serie_diaria || []) { if ($("fPais").value && d.pais !== $("fPais").value) continue; const x = dias[d.fecha] ||= { furia: 0, miedo: 0, antipatia: 0, items: 0 }; for (const c in x) x[c] += d[c] || 0; }
+  const fechas = Object.keys(dias).sort();
+  const draw = () => {
+    const W = svg.clientWidth, H = svg.clientHeight; if (!W || !H) return;
+    if (fechas.length < 2) { svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">La tendencia aparece desde el segundo día de datos</text>`; return; }
+    const ml = 40, mr = 12, mt = 10, mb = 26, n = fechas.length;
+    const mx = Math.max(1, ...fechas.flatMap(f => E.map(([k]) => dias[f][k])));
+    const paso = Math.pow(10, Math.floor(Math.log10(mx))); const top = Math.ceil(mx / paso) * paso;
+    const X = i => ml + i * (W - ml - mr) / (n - 1), Y = v => mt + (1 - v / top) * (H - mt - mb);
+    let h = [0, top / 2, top].map(t => `<line x1="${ml}" x2="${W - mr}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${ml - 6}" y="${Y(t) + 4}" text-anchor="end">${fmt(t)}</text>`).join("");
+    const cada = Math.ceil(n / (W < 520 ? 3 : 6));
+    fechas.forEach((f, i) => { if (i % cada === 0 || i === n - 1) h += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${f.slice(5).replace("-", "/")}</text>`; });
+    for (const [k] of E) h += `<path d="${fechas.map((f, i) => (i ? "L" : "M") + X(i).toFixed(1) + "," + Y(dias[f][k]).toFixed(1)).join("")}" fill="none" stroke="var(--${k})" stroke-width="2" stroke-linejoin="round"/>`;
+    h += `<line class="cx" y1="${mt}" y2="${H - mb}" stroke="var(--mute)" stroke-dasharray="3 3" visibility="hidden"/><rect x="${ml}" y="0" width="${W - ml - mr}" height="${H}" fill="transparent"/>`;
+    svg.innerHTML = h;
+    svg.onpointermove = ev => {
+      const b = svg.getBoundingClientRect(), i = Math.max(0, Math.min(n - 1, Math.round((ev.clientX - b.left - ml) / (W - ml - mr) * (n - 1))));
+      const cx = svg.querySelector(".cx"); cx.setAttribute("x1", X(i)); cx.setAttribute("x2", X(i)); cx.setAttribute("visibility", "visible");
+      tip.innerHTML = `<b>${fechas[i]}</b><div>${fmt(dias[fechas[i]].items)} textos</div>` + E.map(([k, nn]) => `<div>${nn}: ${fmt(dias[fechas[i]][k])}</div>`).join("");
+      tip.style.display = "block"; const w = tip.offsetWidth; tip.style.left = (X(i) + 12 + w > W ? X(i) - w - 12 : X(i) + 12) + "px"; tip.style.top = "8px";
+    };
+    svg.onpointerleave = () => { tip.style.display = "none"; };
+  };
+  if (!fig._ro) { fig._ro = new ResizeObserver(() => fig._draw && fig._draw()); fig._ro.observe(svg); }
+  fig._draw = draw; draw();
+}
+
+function objetivos() {
+  const o = R.objetivos || [], mx = Math.max(1, ...o.map(x => x.n));
+  $("obj").innerHTML = o.length ? o.slice(0, 10).map(x => `<div class="bar"><span>${esc(x.objetivo)}</span><span class="t"><span class="f" style="display:block;width:${(100 * x.n / mx).toFixed(1)}%"></span></span><span class="num">${fmt(x.n)}</span></div>`).join("") : `<p class="vacio">Todavía sin objetivos detectados.</p>`;
+}
+
+function fuentes() {
+  const e = (C && C.estado) || [];
+  $("fu").innerHTML = e.length ? `<thead><tr><th>Fuente</th><th>Estado</th><th>Textos</th></tr></thead><tbody>${e.map(x => `<tr><td>${esc(x.fuente)}</td><td class="${x.ok ? "ok" : "er"}">${x.ok ? "✓ bien" : "✕ " + esc((x.error || "").slice(0, 70))}</td><td class="num">${fmt(x.items)}</td></tr>`).join("")}</tbody>` : `<tbody><tr><td class="vacio">Sin detalle de fuentes.</td></tr></tbody>`;
+}
+
+function cargar(r, c) {
+  R = r; C = c || C;
+  const k = R.corrida || {};
+  $("estado").textContent = k.fecha ? `Última corrida: ${fecha(k.fecha)} · ${fmt(k.recolectados)} recolectados · ${fmt(k.nuevos)} nuevos · ${fmt(k.fuentes_ok)} fuentes bien, ${fmt(k.fuentes_error)} con error` : "Datos cargados";
+  $("nota").textContent = R.nota || "";
+  pintar(); fuentes();
+}
+function embebido(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+
+$("mx").addEventListener("click", ev => { const tr = ev.target.closest("tr.s"); if (tr) { sel = tr.dataset.id; pintar(); } });
+$("mx").addEventListener("keydown", ev => { const tr = ev.target.closest("tr.s"); if (tr && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); sel = tr.dataset.id; pintar(); } });
+["fPais", "fEmo"].forEach(id => $(id).addEventListener("change", pintar));
+$("arch").addEventListener("change", async ev => { const f = ev.target.files[0]; if (!f) return; try { cargar(JSON.parse(await f.text())); } catch (e) { $("estado").textContent = "Ese archivo no es un resumen.json válido."; } });
+
+(async () => {
+  try {
+    const [r, c] = await Promise.all([fetch("data/resumen.json", { cache: "no-store" }), fetch("data/ultima_corrida.json", { cache: "no-store" }).catch(() => null)]);
+    if (!r.ok) throw new Error(r.status);
+    cargar(await r.json(), c && c.ok ? await c.json() : null);
+  } catch (e) {
+    const r = embebido("embebido");
+    if (r) cargar(r, embebido("embebido-corrida"));
+    else $("estado").textContent = "Todavía no hay datos: el job escribe data/resumen.json después de su primera corrida.";
+  }
+})();
+}
+</script>
+</body>
+</html>

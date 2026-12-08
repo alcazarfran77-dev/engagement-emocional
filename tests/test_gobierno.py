@@ -189,7 +189,10 @@ def test_accion_util_mueve_la_escalera():
 
 
 def test_el_paquete_de_produccion_no_importa_el_simulador():
-    codigo = "import sys, engagement.servicio, engagement.api; print(any(m.startswith('simulador') for m in sys.modules))"
+    import importlib.util
+
+    modulos = "engagement.servicio" + (", engagement.api" if importlib.util.find_spec("fastapi") else "")
+    codigo = f"import sys, {modulos}; print(any(m.startswith('simulador') for m in sys.modules))"
     out = subprocess.run([sys.executable, "-c", codigo], cwd=RAIZ, capture_output=True, text=True, check=True)
     assert out.stdout.strip() == "False"
     for f in (RAIZ / "engagement").rglob("*.py"):
