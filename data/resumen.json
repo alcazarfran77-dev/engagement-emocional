@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T18:09:05+00:00",
+ "generado": "2026-12-08T18:10:01+00:00",
  "ventana_dias": 30,
  "emociones": [
   "furia",
@@ -7,19 +7,19 @@
   "antipatia"
  ],
  "totales": {
-  "items": 2408,
+  "items": 2491,
   "con_emocion": 58,
   "registros": 58,
   "por_pais": {
-   "MX": 921,
-   "US": 1487
+   "MX": 938,
+   "US": 1553
   },
   "por_tipo": {
-   "noticia": 2408
+   "noticia": 2491
   },
   "por_idioma": {
-   "es": 1226,
-   "en": 1182
+   "es": 1263,
+   "en": 1228
   }
  },
  "temas": [
@@ -30,7 +30,7 @@
      "subtema": "Agua",
      "por_pais": {
       "MX": {
-       "items": 46,
+       "items": 49,
        "furia": 1,
        "miedo": 1,
        "antipatia": 0,
@@ -39,7 +39,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 56,
+       "items": 57,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -142,7 +142,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 66,
+       "items": 68,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -306,6 +306,15 @@
     {
      "subtema": "Calles y drenaje",
      "por_pais": {
+      "MX": {
+       "items": 1,
+       "furia": 0,
+       "miedo": 0,
+       "antipatia": 0,
+       "peso_furia": 0.0,
+       "peso_miedo": 0.0,
+       "peso_antipatia": 0.0
+      },
       "US": {
        "items": 2,
        "furia": 0,
@@ -340,7 +349,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 48,
+       "items": 52,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -686,7 +695,7 @@
      "subtema": "Hospitales y medicinas",
      "por_pais": {
       "MX": {
-       "items": 81,
+       "items": 82,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -695,7 +704,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 125,
+       "items": 127,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -747,7 +756,7 @@
      "subtema": "Precios e inflación",
      "por_pais": {
       "MX": {
-       "items": 93,
+       "items": 94,
        "furia": 1,
        "miedo": 0,
        "antipatia": 0,
@@ -756,7 +765,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 181,
+       "items": 186,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -855,7 +864,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 5,
+       "items": 6,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -929,7 +938,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 86,
+       "items": 89,
        "furia": 1,
        "miedo": 1,
        "antipatia": 0,
@@ -1014,7 +1023,7 @@
      "subtema": "Impuestos y aranceles",
      "por_pais": {
       "MX": {
-       "items": 4,
+       "items": 5,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1023,7 +1032,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 4,
+       "items": 7,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1056,7 +1065,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 105,
+       "items": 114,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1128,7 +1137,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 20,
+       "items": 23,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1209,7 +1218,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 8,
+       "items": 9,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1319,7 +1328,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 107,
+       "items": 110,
        "furia": 1,
        "miedo": 3,
        "antipatia": 0,
@@ -1425,7 +1434,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 73,
+       "items": 76,
        "furia": 0,
        "miedo": 2,
        "antipatia": 0,
@@ -1582,7 +1591,7 @@
      "subtema": "Transporte público",
      "por_pais": {
       "MX": {
-       "items": 65,
+       "items": 67,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1591,7 +1600,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 104,
+       "items": 110,
        "furia": 1,
        "miedo": 0,
        "antipatia": 0,
@@ -1718,7 +1727,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 7,
+       "items": 8,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1742,7 +1751,7 @@
      "subtema": "Clima extremo y desastres",
      "por_pais": {
       "MX": {
-       "items": 86,
+       "items": 87,
        "furia": 0,
        "miedo": 1,
        "antipatia": 0,
@@ -1751,7 +1760,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 129,
+       "items": 131,
        "furia": 0,
        "miedo": 3,
        "antipatia": 0,
@@ -1932,7 +1941,7 @@
      "subtema": "Conflictos vecinales",
      "por_pais": {
       "MX": {
-       "items": 3,
+       "items": 4,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -2144,7 +2153,7 @@
      "subtema": "Sin clasificar",
      "por_pais": {
       "MX": {
-       "items": 145,
+       "items": 151,
        "furia": 1,
        "miedo": 1,
        "antipatia": 0,
@@ -2153,7 +2162,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 246,
+       "items": 263,
        "furia": 1,
        "miedo": 2,
        "antipatia": 0,
@@ -2357,7 +2366,7 @@
   {
    "fecha": "2026-12-07",
    "pais": "MX",
-   "items": 432,
+   "items": 438,
    "furia": 15,
    "miedo": 7,
    "antipatia": 0,
@@ -2368,7 +2377,7 @@
   {
    "fecha": "2026-12-07",
    "pais": "US",
-   "items": 475,
+   "items": 485,
    "furia": 0,
    "miedo": 4,
    "antipatia": 4,
@@ -2379,7 +2388,7 @@
   {
    "fecha": "2026-12-08",
    "pais": "MX",
-   "items": 484,
+   "items": 495,
    "furia": 2,
    "miedo": 6,
    "antipatia": 0,
@@ -2390,7 +2399,7 @@
   {
    "fecha": "2026-12-08",
    "pais": "US",
-   "items": 1007,
+   "items": 1063,
    "furia": 4,
    "miedo": 7,
    "antipatia": 7,
@@ -2401,9 +2410,9 @@
  ],
  "objetivos": [],
  "corrida": {
-  "fecha": "2026-12-08T18:01:51+00:00",
-  "recolectados": 3069,
-  "nuevos": 2408,
+  "fecha": "2026-12-08T18:10:01+00:00",
+  "recolectados": 3070,
+  "nuevos": 83,
   "fuentes_ok": 39,
   "fuentes_error": 9
  },

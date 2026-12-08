@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-08T18:01:51+00:00",
- "recolectados": 3069,
- "nuevos": 2408,
- "con_emocion": 46,
+ "fecha": "2026-12-08T18:10:01+00:00",
+ "recolectados": 3070,
+ "nuevos": 83,
+ "con_emocion": 0,
  "fuentes_ok": 39,
  "fuentes_error": 9,
  "purgados": [],
@@ -10,12 +10,12 @@
   {
    "fuente": "google-news MX-es · portada",
    "ok": true,
-   "items": 32
+   "items": 33
   },
   {
    "fuente": "google-news MX-es · falta de agua",
    "ok": true,
-   "items": 58
+   "items": 59
   },
   {
    "fuente": "google-news MX-es · apagón",
@@ -25,7 +25,7 @@
   {
    "fuente": "google-news MX-es · inseguridad",
    "ok": true,
-   "items": 68
+   "items": 67
   },
   {
    "fuente": "google-news MX-es · precios",
@@ -80,7 +80,7 @@
   {
    "fuente": "google-news US-en · water outage",
    "ok": true,
-   "items": 60
+   "items": 59
   },
   {
    "fuente": "google-news US-en · power outage",
@@ -145,17 +145,17 @@
   {
    "fuente": "google-news US-es · falta de agua",
    "ok": true,
-   "items": 59
+   "items": 60
   },
   {
    "fuente": "google-news US-es · apagón",
    "ok": true,
-   "items": 52
+   "items": 53
   },
   {
    "fuente": "google-news US-es · inseguridad",
    "ok": true,
-   "items": 69
+   "items": 68
   },
   {
    "fuente": "google-news US-es · precios",
