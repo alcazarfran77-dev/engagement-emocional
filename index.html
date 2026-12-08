@@ -165,7 +165,7 @@ function pintar() {
     for (const { s, v } of subs) {
       const id = t.tema + "|" + s.subtema;
       const conEmo = v.items ? Math.min(1, Math.max(...E.map(([k]) => v[k])) / v.items) : 0;
-      filas.push(`<tr class="s${sel === id ? " sel" : ""}" tabindex="0" data-id="${esc(id)}"><td>${esc(s.subtema)}</td>${E.map(([k]) => { const a = v[k] / maxCol[k]; return `<td class="c num" style="background:color-mix(in srgb,var(--${k}) ${Math.round(a * 70)}%,transparent)"><b>${fmt(v[k])}</b></td>`; }).join("")}<td class="num">${v.items ? Math.round(conEmo * 100) + "%" : "–"}</td></tr>`);
+      filas.push(`<tr class="s${sel === id ? " sel" : ""}" tabindex="0" data-id="${esc(id)}"><td>${esc(s.subtema)}</td>${E.map(([k]) => { const a = v[k] / maxCol[k]; return `<td class="c num" style="background:color-mix(in srgb,var(--${k}) ${Math.round(a * 70)}%,transparent)"><b>${fmt(v[k])}</b></td>`; }).join("")}<td class="num">${v.items ? (conEmo > 0 && conEmo < 0.01 ? "<1%" : Math.round(conEmo * 100) + "%") : "–"}</td></tr>`);
       E.forEach(([k]) => totalEmo[k] += v[k]); totalItems += v.items;
       const peso = E.reduce((a, [k]) => a + v[k], 0);
       if (!mejor || peso > mejor.peso) mejor = { peso, id, t: t.tema, s, v };
