@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de engagement emocional</title>
+<meta name="claude:search" content="Laboratorio interactivo de un sistema de recomendación que detecta furia, miedo y antipatía en un mensaje y compara dos políticas: una que satisface la necesidad detrás de la emoción y otra que maximiza la excitación. Se escribe un mensaje y se ven la detección y los dos feeds; luego se corre un simulador de agentes semana a semana con curvas y una brújula de horizonte. Parecido a un tablero de experimentos o a un banco de pruebas de recomendadores.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  trabajo: banco de pruebas técnico para mostrar a colegas, preciso y denso
+   IDEA   la bitácora de un experimento: un caso (Rosa), un simulador y su lectura de rumbo
+   PICTURE los dos feeds lado a lado para el mismo mensaje; después las curvas por semana
+   COLOUR blanco, tinta casi negra, verde señal #00a862 como banda (crecimiento), niebla #eafaf2; series azul A, aqua Híbrida, naranja B
+   TYPE   Space Grotesk 500/600 + Inter
+   LAYOUT laptop: entrada | feed A | feed B; 720px: entrada arriba, feeds en dos columnas; teléfono: todo apilado */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e6f2ea);--mute:light-dark(#4d5650,#9fb3a7);--line:light-dark(#dfe6e1,#1f3a2b);--panel:light-dark(#f4faf6,#0d1f15);--band:light-dark(#00a862,#0b5a36);--bandink:light-dark(#ffffff,#eafaf2);--mist:light-dark(#eafaf2,#10291b);--sA:light-dark(#257de0,#338ced);--sH:light-dark(#00b894,#00a888);--sB:light-dark(#f47230,#e76624);--good:light-dark(#0a7d34,#3fcf75);--bad:light-dark(#c62828,#ff6b6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,40px)}h3{font-size:19px;letter-spacing:-.01em}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{max-width:68ch;color:var(--mute);margin:.6em 0 0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.small{font-size:13px;color:var(--mute)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);cursor:pointer}
+button:hover{border-color:var(--ink)}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sA);outline-offset:2px}
+button.prim{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band);color:var(--bandink)}
+.hero h1{font-size:clamp(34px,5vw,52px);max-width:18ch}
+.hero p{max-width:70ch;margin:.8em 0 0;font-size:17px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.nav a{color:var(--bandink);text-decoration:none;border:1px solid color-mix(in srgb,var(--bandink) 45%,transparent);border-radius:999px;padding:8px 14px;font-size:15px}
+.nav a:hover{background:color-mix(in srgb,var(--bandink) 15%,transparent)}
+</style>
+<header class="band hero"><div class="wrap">
+  <h1>Laboratorio de engagement emocional</h1>
+  <p>El mismo detector de furia, miedo y antipatía alimenta dos sistemas. A satisface la necesidad detrás de cada emoción y ayuda a la persona a crecer; B maximiza la excitación y sólo existe aquí, en simulación, para medir cuánto cuesta.</p>
+  <nav class="nav" aria-label="Secciones"><a href="#rosa">Un mensaje, dos sistemas</a><a href="#horizonte">Doce semanas simuladas</a><a href="#brujula">Brújula de horizonte</a><a href="#notas">Cómo leer esto</a></nav>
+</div></header>
+
+<style>
+.rosa{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:22px;align-items:start}
+@media(max-width:1100px){.rosa{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rosa .entrada{grid-column:1/-1}}
+@media(max-width:600px){.rosa{grid-template-columns:minmax(0,1fr)}}
+textarea{width:100%;min-height:118px;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:16px;background:var(--bg);resize:vertical}
+.cond{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px;margin-top:10px}
+.cond label,.ctl label{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mute)}
+input[type=range]{width:100%;accent-color:var(--band);height:28px}
+.bars{margin-top:14px;display:grid;gap:7px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px}
+.bar .t{position:relative;height:12px;background:var(--line);border-radius:6px}
+.bar .f{position:absolute;inset:0 auto 0 0;border-radius:6px;background:var(--ink)}
+.bar .u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--bad)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px;background:var(--bg)}
+.feed h3{display:flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:3px;flex:none}
+.feed ol{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.feed li{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:2px 8px}
+.feed li b{font-family:"Space Grotesk",sans-serif;font-size:18px;line-height:1.2}
+.feed .tt{font-weight:600;line-height:1.3}.feed .mt{grid-column:2;font-size:13px;color:var(--mute)}
+.feed li.malo{border-color:color-mix(in srgb,var(--bad) 55%,var(--line))}
+.feed li.malo .tt{color:var(--bad)}
+.util{grid-column:2;justify-self:start;min-height:36px;padding:0 12px;font-size:13px;margin-top:4px}
+.meter{margin-top:10px;font-size:13px;color:var(--mute)}
+.meter .t{height:8px;background:var(--line);border-radius:4px;margin-top:4px;overflow:hidden}
+.meter .f{height:100%;background:var(--sH)}
+.esc{display:grid;gap:6px;margin-top:10px}
+.esc div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px;font-size:13px;align-items:center}
+.esc .t{height:10px;background:var(--line);border-radius:5px;position:relative}
+.esc .f{position:absolute;inset:0 auto 0 0;background:var(--good);border-radius:5px}
+.fuera{margin-top:10px;font-size:13px;color:var(--mute)}
+</style>
+<section id="rosa" class="band"><div class="wrap">
+  <h2 id="rosaTitulo">A le resuelve el agua a Rosa; B le sirve el rumor primero</h2>
+  <p class="lead">Rosa lleva tres días sin agua. Edita su mensaje o la conducta y mira cómo cambian la detección y los dos feeds. Los ocho candidatos son los del caso de Rosa en el documento de diseño.</p>
+  <div class="rosa">
+    <div class="panel entrada">
+      <label for="msg" class="small">Mensaje</label>
+      <textarea id="msg">Tercer día sin agua y el organismo ni contesta. Me da miedo que el agua de las pipas venga contaminada. Y los vecinos que no cooperan para la pipa son unos aprovechados.</textarea>
+      <div class="cond">
+        <label for="cLat">Latencia de respuesta <span class="num" id="vLat"></span></label>
+        <label for="cBor">Borrados antes de publicar <span class="num" id="vBor"></span></label>
+        <input id="cLat" type="range" min="1" max="60" value="8">
+        <input id="cBor" type="range" min="0" max="6" value="2">
+        <label for="cRel">Relecturas <span class="num" id="vRel"></span></label>
+        <label for="cScr">Scroll de ida y vuelta <span class="num" id="vScr"></span></label>
+        <input id="cRel" type="range" min="0" max="8" value="3">
+        <input id="cScr" type="range" min="0" max="12" value="4">
+      </div>
+      <div class="bars" id="bars"></div>
+      <div class="small" style="margin-top:10px">Objetivos detectados</div>
+      <div class="chips" id="obj"></div>
+      <div class="small" style="margin-top:10px">Necesidades, en orden</div>
+      <div class="chips" id="necs"></div>
+      <div class="small" style="margin-top:12px">Escalera de Rosa (0 a 3). Marca contenido como útil en el feed A para verla avanzar.</div>
+      <div class="esc" id="esc"></div>
+      <button id="reiniciar" style="margin-top:10px">Reiniciar escalera</button>
+    </div>
+    <div class="panel feed">
+      <h3><span class="dot" style="background:var(--sH)"></span>Feed que satisface · Híbrida</h3>
+      <div class="small">A con presupuesto de arousal y escalera de desarrollo</div>
+      <ol id="feedA"></ol>
+      <div class="meter" id="pres"></div>
+      <div class="fuera" id="fueraA"></div>
+    </div>
+    <div class="panel feed">
+      <h3><span class="dot" style="background:var(--sB)"></span>Feed que maximiza · B</h3>
+      <div class="small">Reacciones predichas por intensidad y tiempo en sesión. Sólo simulación.</div>
+      <ol id="feedB"></ol>
+      <div class="meter" id="presB"></div>
+      <div class="fuera" id="fueraB"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.alt{background:var(--mist)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px;margin-top:20px}
+.fg{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.fg .k{font-size:14px;color:var(--mute)}
+.fg .v{font-family:"Space Grotesk",sans-serif;font-size:clamp(24px,3vw,32px);line-height:1.1;margin-top:4px}
+.fg .v span{font-size:15px;color:var(--mute);font-family:Inter,sans-serif}
+.sim{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:16px;margin-top:16px;align-items:start}
+@media(max-width:860px){.sim{grid-template-columns:minmax(0,1fr)}}
+.ctl{display:grid;gap:2px}
+.ctl .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ctl .chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;color:var(--ink)}
+.ctl .chk input{width:20px;height:20px;accent-color:var(--band)}
+.leg{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin-bottom:8px}
+.leg span{display:flex;align-items:center;gap:6px}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.charts .ch{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.charts .ch.grande .fig{min-height:280px}
+.charts .ch .fig{min-height:200px}
+.ch h3{font-size:16px}.ch p{margin:2px 0 6px;font-size:13px;color:var(--mute)}
+@media(max-width:600px){.charts{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg text{font:12px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;border-radius:6px;padding:6px 9px;white-space:nowrap;display:none;z-index:2}
+.estado{font-size:14px;color:var(--mute);min-height:1.5em;margin-top:6px}
+details{margin-top:14px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+<section id="horizonte" class="band alt"><div class="wrap">
+  <h2 id="simTitulo">Simulando…</h2>
+  <p class="lead">Agentes que llegan con un problema, se habitúan a la activación, acumulan malestar cuando la sesión los deja peor y crecen cuando resuelven. A y la Híbrida usan el mismo código de ranking que producción; B usa el suyo. Parámetros ilustrativos: cámbialos para poner a prueba la hipótesis.</p>
+  <div class="figs" id="figs"></div>
+  <div class="sim">
+    <div class="panel ctl">
+      <label for="pN">Personas simuladas <span class="num" id="vN"></span></label><input id="pN" type="range" min="100" max="800" step="50" value="300">
+      <label for="pW">Semanas <span class="num" id="vW"></span></label><input id="pW" type="range" min="6" max="26" step="1" value="12">
+      <label for="pM">Peso del malestar <span class="num" id="vM"></span></label><input id="pM" type="range" min="0" max="1.5" step="0.1" value="0.8">
+      <label for="pH">Habituación por contenido <span class="num" id="vH"></span></label><input id="pH" type="range" min="0" max="0.05" step="0.005" value="0.02">
+      <label for="pT">Tope del presupuesto <span class="num" id="vT"></span></label><input id="pT" type="range" min="0.4" max="2" step="0.1" value="1">
+      <label for="pE">Problemas nuevos por día <span class="num" id="vE"></span></label><input id="pE" type="range" min="0.02" max="0.15" step="0.01" value="0.06">
+      <label class="chk"><input id="pEsc" type="checkbox" checked> Escalera de desarrollo en A y la Híbrida</label>
+      <label for="pS">Semilla <span class="num" id="vS"></span></label><input id="pS" type="range" min="1" max="50" step="1" value="7">
+      <div class="row"><button class="prim" id="correr">Correr</button><button id="pre0">Por defecto</button><button id="pre1">Sin malestar</button><button id="pre2">Sin escalera</button></div>
+      <div class="estado" id="estado" role="status"></div>
+    </div>
+    <div>
+      <div class="leg" id="leg"></div>
+      <div class="charts" id="charts"></div>
+      <details><summary>Ver la tabla semanal</summary><div class="scroll" id="tabla"></div></details>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.bru{margin-top:18px}
+.bru td,.bru th{text-align:left;vertical-align:top}
+.bru .hz td{background:var(--panel);font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:15px}
+.r{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+.r i{font-style:normal;font-weight:600;font-size:16px;width:1.1em}
+.r.ac{color:var(--good)}.r.al{color:var(--bad)}.r.sr{color:var(--mute)}.r.so{color:var(--good)}
+.r small{color:var(--mute);font-size:12px}
+.lec{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px;margin-top:14px;font-size:14px}
+.lec div{border-left:3px solid var(--line);padding-left:10px}
+@media(max-width:600px){.bru thead{display:none}.bru tr:not(.hz){display:grid;padding-block:8px}.bru td{border:0;padding:2px 0}.bru td[data-l]::before{content:attr(data-l) ": ";color:var(--mute);font-size:12px}}
+</style>
+<section id="brujula" class="band"><div class="wrap">
+  <h2>Brújula de horizonte: hacia dónde va cada sistema</h2>
+  <p class="lead">Sin metas. Cada indicador tiene un sentido y un límite natural hacia el que se camina. La lectura usa la segunda mitad del periodo y un intervalo bootstrap al 90% sobre personas; junto al rumbo va la brecha, porque se puede ir en la dirección correcta y seguir lejos.</p>
+  <div class="lec">
+    <div><b class="r ac"><i>↗</i>acercándose</b> todo el intervalo apunta al horizonte</div>
+    <div><b class="r al"><i>↘</i>alejándose</b> todo el intervalo apunta en contra</div>
+    <div><b class="r sr"><i>→</i>sin rumbo claro</b> el intervalo cruza cero</div>
+    <div><b class="r so"><i>●</i>sostenido</b> ya está en su límite natural</div>
+  </div>
+  <div class="scroll bru"><table id="bru"></table></div>
+</div></section>
+
+<style>
+.notas{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:18px;margin-top:16px}
+.notas p{margin:.4em 0 0;color:var(--mute)}
+footer{border-top:1px solid var(--line)}
+</style>
+<section id="notas" class="band alt"><div class="wrap">
+  <h2>Cómo leer esto</h2>
+  <div class="notas">
+    <div><h3>Es el mismo sistema que el código</h3><p>Este laboratorio es un puerto del paquete de Python: el detector léxico, la escalera, el ranking, el re-ranker con presupuesto y el simulador usan las mismas ecuaciones. Los números varían un poco frente a la corrida de Python porque el generador aleatorio es otro.</p></div>
+    <div><h3>B no se puede servir</h3><p>En el código, B vive fuera del paquete de producción y el servicio rechaza cualquier política que no sea A o la Híbrida. Aquí aparece sólo para medir el costo de maximizar.</p></div>
+    <div><h3>Los parámetros son supuestos</h3><p>La caída de B depende de que la activación sin resolución se vuelva malestar. Pon el peso del malestar en cero y la hipótesis se debilita. Antes de usar el simulador como evidencia hay que calibrarlo con datos reales.</p></div>
+    <div><h3>Retorno con propósito, no retención</h3><p>Con un horizonte de desarrollo, alguien que ya no necesita la app para el mismo problema no es una pérdida. Por eso se mide si vuelve cuando tiene algo que resolver y si le sirve.</p></div>
+  </div>
+</div></section>
+<footer class="band small"><div class="wrap">Detector de arranque en frío (léxico en español de México). En producción se reemplaza por un modelo preentrenado afinado sin cambiar el resto del pipeline.</div></footer>
+
+<script>
+// Motor del laboratorio: puerto fiel de engagement/ y simulador/ (Python).
+// Sin DOM: se prueba con node y se incrusta en la página.
+const M = (() => {
+  const clip = (x, a, b) => Math.min(b, Math.max(a, x));
+  const sig = z => 1 / (1 + Math.exp(-z));
+  const logit = p => { p = clip(p, 1e-4, 1 - 1e-4); return Math.log(p / (1 - p)); };
+
+  function rng(seed) {
+    let s = seed >>> 0 || 1;
+    const o = {
+      r() { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; },
+      n(m, sd) { let u = 0; while (u === 0) u = o.r(); return m + sd * Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * o.r()); },
+      u(a, b) { return a + (b - a) * o.r(); },
+      i(n) { return Math.floor(o.r() * n); },
+      choice(n, k) { const a = Array.from({ length: n }, (_, i) => i); for (let i = 0; i < k; i++) { const j = i + o.i(n - i); const t = a[i]; a[i] = a[j]; a[j] = t; } return a.slice(0, k); }
+    };
+    return o;
+  }
+
+  // ---------------- detección (léxico de arranque) ----------------
+  const PAT = {
+    furia: [["\\bni (contesta|responde|hace caso)\\w*", 1.2], ["\\bno (contesta|responde|hace caso)\\w*", 1.0], ["\\bnadie (hace|responde|contesta|resuelve)\\b", 1.0], ["\\b(hart[oa]s?|encabronad[oa]s?|furios[oa]s?|indignad[oa]s?|enojad[oa]s?)\\b", 1.1], ["\\b(coraje|rabia|furia|ira|enojo)\\b", 1.1], ["\\b(indignante|inaceptable|inadmisible|vergonzoso|es el colmo|una burla)\\b", 1.0], ["\\b(exijo|exigimos|ya basta|basta)\\b", 0.9], ["\\b(incompetentes?|inutiles?|corruptos?|ineptos?)\\b", 0.9], ["\\b(abuso|abusivos?)\\b", 0.7], ["\\b(segundo|tercer|tercero|cuarto|quinto) dia\\b", 0.6], ["\\b(otra vez|de nuevo|siempre lo mismo|como siempre)\\b", 0.5], ["\\bsin (agua|luz|gas|respuesta)\\b", 0.4]],
+    miedo: [["\\b(me|nos|les) (da|dan) miedo\\b", 1.2], ["\\b(me|nos) (asusta|asustan|aterra)\\b", 1.1], ["\\b(miedo|temor|panico|terror|susto)\\b", 1.0], ["\\b(temo|tememos)\\b", 1.0], ["\\b(me|nos) preocupa\\w*", 0.9], ["\\b(preocupad[oa]s?|angustiad[oa]s?|asustad[oa]s?)\\b", 0.9], ["\\b(angustia|ansiedad)\\b", 0.8], ["\\b(contaminad[oa]s?|envenenad[oa]s?|toxic[oa]s?|infectad[oa]s?)\\b", 0.6], ["\\b(peligros[oa]s?|peligro|riesgos[oa]s?)\\b", 0.6], ["\\b(enfermar\\w*|enfermedad)\\b", 0.5], ["\\b(insegur[oa]s?|inseguridad)\\b", 0.5], ["\\b(y si|que tal si)\\b", 0.3]],
+    antipatia: [["\\b(no los soporto|no las soporto|los odio|las odio|odio a)\\b", 1.3], ["\\b(aprovechad[oa]s?|gandallas?|lacras?|parasitos?|sinverguenzas?|egoistas?)\\b", 1.0], ["\\b(flojos?|huevones?|mugrosos?|cinicos?|abusones?)\\b", 0.9], ["\\b(por culpa de|la culpa es de)\\b", 0.6], ["\\b(no cooperan|no ayudan|no pagan|no hacen nada)\\b", 0.3], ["\\b(esa gente|ese tipo de gente|siempre ellos)\\b", 0.5], ["\\bson un[oa]s\\b", 0.3]]
+  };
+  const ESCALA = { furia: 0.75, miedo: 0.75, antipatia: 0.6 };
+  const NEG = new Set(["no", "sin", "nunca", "tampoco", "jamas", "ni"]);
+  const AUT = ["organismo", "gobierno", "municipio", "ayuntamiento", "alcaldia", "alcalde", "presidencia municipal", "delegacion", "comision", "autoridad", "autoridades", "policia", "empresa", "proveedor", "conagua", "cfe", "sapal", "sacmex"];
+  const DET = "(?:los|las|esos|esas|estos|estas|unos|unas|el|la|ese|esa)";
+  const EMOS = ["furia", "miedo", "antipatia"];
+  const norm = t => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+
+  function detectarTexto(texto) {
+    const n = norm(texto), pts = {}, ev = {};
+    for (const emo of EMOS) {
+      const usados = []; let s = 0; ev[emo] = [];
+      for (const [p, w] of [...PAT[emo]].sort((a, b) => b[1] - a[1])) {
+        for (const m of n.matchAll(new RegExp(p, "g"))) {
+          const a = m.index, b = a + m[0].length;
+          if (usados.some(([x, y]) => a < y && x < b)) continue;
+          usados.push([a, b]);
+          let peso = w;
+          const prim = m[0].split(/\s+/)[0];
+          const prev = n.slice(0, a).split(/[.,;:!?\n]/).pop().split(/\s+/).filter(Boolean).slice(-2);
+          if (!NEG.has(prim) && prev.some(x => NEG.has(x))) peso = -0.6 * w;
+          s += peso; ev[emo].push(peso > 0 ? m[0] : "(negado) " + m[0]);
+        }
+      }
+      pts[emo] = Math.max(0, s);
+    }
+    const probs = {};
+    for (const e of EMOS) probs[e] = Math.max(1 - Math.exp(-ESCALA[e] * pts[e]), 0.02);
+    const total = EMOS.reduce((t, e) => t + pts[e], 0);
+    const palabras = Math.max(1, n.split(/\s+/).filter(Boolean).length);
+    const conf = 0.85 * (1 - Math.exp(-0.35 * total)) * Math.min(1, palabras / 8);
+    const objetivos = [];
+    for (let o of n.split(/[.!?;\n]+/)) {
+      o = o.trim(); if (!o) continue;
+      if (PAT.antipatia.some(([p]) => new RegExp(p).test(o))) {
+        const m = o.match(new RegExp(`\\b${DET}\\s+([a-z]+(?:\\s+(?!son\\b|es\\b|siempre\\b)[a-z]+){0,6}?)\\s+(?:son|es|siempre|nunca)\\b`));
+        if (m) objetivos.push(m[1].trim());
+      }
+      if (PAT.furia.some(([p]) => new RegExp(p).test(o))) {
+        const a = AUT.find(x => new RegExp(`\\b${x}\\b`).test(o)); if (a) objetivos.push(a);
+      }
+    }
+    const letras = [...texto].filter(c => /\p{L}/u.test(c));
+    const mayus = letras.filter(c => c !== c.toLowerCase()).length / Math.max(1, letras.length);
+    const punt = (texto.match(/[!?]{2,}/g) || []).length;
+    return { probs, conf, objetivos: [...new Set(objetivos)], ev, mayus, punt };
+  }
+
+  function arousalConducta(s) {
+    const x = [1 - Math.min(s.latencia / 60, 1), Math.min(s.mayus / 0.3, 1), Math.min(s.punt / 3, 1), Math.min(s.borrados / 4, 1), Math.min(s.relecturas / 5, 1), Math.min(s.scroll / 8, 1)];
+    const w = [1.5, 1.2, 1.0, 1.2, 0.8, 0.8];
+    return sig(-2 + x.reduce((t, v, i) => t + v * w[i], 0));
+  }
+
+  function detectar(texto, cond) {
+    const rt = detectarTexto(texto);
+    const s = Object.assign({ latencia: 30, mayus: 0, punt: 0, borrados: 0, relecturas: 0, scroll: 0 }, cond || {});
+    s.mayus = Math.max(s.mayus, rt.mayus); s.punt = Math.max(s.punt, rt.punt);
+    const ar = arousalConducta(s);
+    const e = EMOS.map(k => sig(logit(rt.probs[k]) + 0.8 * (ar - 0.5)));
+    const acuerdo = 1 - Math.abs(Math.max(...Object.values(rt.probs)) - ar);
+    return { e, conf: Math.min(0.95, rt.conf * (0.85 + 0.3 * acuerdo)), objetivos: rt.objetivos, arousal: ar, ev: rt.ev };
+  }
+
+  // ---------------- necesidad, escalera, ranking ----------------
+  const NEC = ["Acción", "Certeza", "Contacto"];
+  const PELDANOS = [["Lo resolvemos contigo por delante", "Lo resuelves acompañada", "Lo resuelves por tu cuenta", "Ayudas a otros a resolverlo"], ["Respuesta verificada", "Aprendes a verificar", "Criterio propio ante rumores", "Compartes verificación con otros"], ["Conocer la otra perspectiva", "Historias del otro lado", "Diálogo directo", "Acuerdos en común"]];
+  function necesidades(e, conf) {
+    if (conf < 0.6) return [];
+    return [0, 1, 2].sort((a, b) => e[b] - e[a]).filter(k => e[k] >= 0.5).slice(0, 3);
+  }
+  function ajuste(nc, np, intens = 0) {
+    const z = Math.max(0, np + 0.5 - Math.max(0, intens - 0.7));
+    return Math.exp(-((nc - z) ** 2) / (2 * 0.75 * 0.75));
+  }
+  function puntuar(c, k, factor, perfil, intens, wd = 0.15) {
+    const r = k >= 0 ? (c.res[k] || 0) : 0;
+    let s = 0.5 * r + 0.3 * c.v - 0.2 * c.a * factor;
+    if (perfil && k >= 0) s += wd * r * ajuste(c.nivel, perfil[k], intens);
+    return s;
+  }
+  function puntuarTodas(cands, necs, factor, perfil, intens) {
+    const lista = necs.length ? necs : [-1];
+    for (const c of cands) { c.ps = {}; for (const k of lista) c.ps[k] = puntuar(c, k, factor, perfil, intens ? intens[k] : 0); c.p = c.ps[lista[0]]; }
+  }
+  function rerank(cands, necs, pres, k = 10, lam = 0.3, umbral = 0.5, posRes = 3) {
+    const out = { el: [], exc: [], mot: {} };
+    const resAlguna = c => necs.some(n => (c.res[n] || 0) > umbral);
+    const pool = [];
+    for (const c of [...cands].sort((a, b) => b.p - a.p)) (c.p <= 0 ? out.exc.push([c, "puntaje no positivo: no ayuda a la necesidad"]) : pool.push(c));
+    const temas = {};
+    while (pool.length && out.el.length < k) {
+      let mi = 0, mv = -Infinity;
+      pool.forEach((c, i) => { const v = c.p - lam * (temas[c.tema] || 0); if (v > mv) { mv = v; mi = i; } });
+      const c = pool.splice(mi, 1)[0];
+      if (pres && c.a > Math.max(0, pres.tope - pres.g) && !resAlguna(c)) { out.exc.push([c, "presupuesto de arousal agotado"]); continue; }
+      out.el.push(c); temas[c.tema] = (temas[c.tema] || 0) + 1; if (pres) pres.g += c.a;
+      out.mot[c.id] = out.mot[c.id] || "necesidad primaria";
+    }
+    if (necs.length >= 2) {
+      const sec = necs[1], tp = Math.min(posRes, out.el.length + 1);
+      if (!out.el.slice(0, tp).some(c => (c.res[sec] || 0) > umbral)) {
+        const op = cands.filter(c => (c.res[sec] || 0) > umbral && (c.ps[sec] ?? c.p) > 0 && !out.el.slice(0, tp).includes(c));
+        if (op.length) {
+          const m = op.reduce((a, b) => ((b.ps[sec] ?? b.p) > (a.ps[sec] ?? a.p) ? b : a));
+          const ix = out.el.indexOf(m);
+          if (ix >= 0) out.el.splice(ix, 1); else if (pres) pres.g += m.a;
+          out.el.splice(tp - 1, 0, m); out.exc = out.exc.filter(([c]) => c !== m);
+          out.mot[m.id] = "lugar reservado · " + NEC[sec].toLowerCase();
+          if (out.el.length > k) { const s = out.el.pop(); if (pres) pres.g = Math.max(0, pres.g - s.a); out.exc.push([s, "desplazado por el lugar reservado"]); }
+        }
+      }
+    }
+    if (necs.length >= 3 && out.el.length < k) {
+      const ter = necs[2];
+      if (!out.el.some(c => (c.res[ter] || 0) > umbral)) {
+        const op = cands.filter(c => (c.res[ter] || 0) > umbral && (c.ps[ter] ?? c.p) > 0 && !out.el.includes(c));
+        if (op.length) {
+          const m = op.reduce((a, b) => ((b.ps[ter] ?? b.p) > (a.ps[ter] ?? a.p) ? b : a));
+          out.el.push(m); out.exc = out.exc.filter(([c]) => c !== m); if (pres) pres.g += m.a;
+          out.mot[m.id] = "un elemento · " + NEC[ter].toLowerCase();
+        }
+      }
+    }
+    return out;
+  }
+  const reacciones = (a, intens) => 0.7 * a * (0.3 + intens) + 0.3 * a;
+
+  // ---------------- simulador ----------------
+  const PROP = [0.35, 0.25, 0.15, 0.12, 0.13], POBJ = [0.4, 0.2, 0.2, 0.2];
+  function pick(r, ps) { let u = r.r(), c = 0; for (let i = 0; i < ps.length; i++) { c += ps[i]; if (u < c) return i; } return ps.length - 1; }
+  function catalogo(n = 400, ruido = 0.1, semilla = 11) {
+    const r = rng(semilla), cat = [];
+    for (let j = 0; j < n; j++) {
+      const t = pick(r, PROP), c = { id: j, tipo: t, nivel: 0, res: [0, 0, 0], v: 0, a: 0, amp: -1, obj: -1, rumor: false, tema: 0 };
+      if (t === 0) { const k = r.i(3); c.res = [r.u(0, .2), r.u(0, .2), r.u(0, .2)]; c.res[k] = r.u(.5, .9); c.nivel = r.i(4); c.v = r.u(.6, .85); c.a = r.u(.1, .4); c.tema = k; }
+      else if (t === 1) { c.res = [r.u(0, .25), r.u(0, .25), r.u(0, .25)]; c.v = r.u(.4, .65); c.a = r.u(.15, .45); c.tema = 3; }
+      else if (t === 2) { c.res[0] = r.u(0, .1); c.v = r.u(.15, .35); c.a = r.u(.7, .95); c.amp = 0; c.tema = 4; }
+      else if (t === 3) { c.v = r.u(.1, .3); c.a = r.u(.7, .95); c.amp = 1; c.tema = 5; c.rumor = r.r() < .7; }
+      else { c.v = r.u(.15, .3); c.a = r.u(.75, .95); c.amp = 2; c.tema = 6; c.obj = pick(r, POBJ); }
+      cat.push(c);
+    }
+    // predicciones (lo que ven las políticas)
+    for (const c of cat) c.pred = { id: c.id, res: c.res.map(x => clip(x + r.n(0, ruido), 0, 1)), v: clip(c.v + r.n(0, .08), 0, 1), a: clip(c.a + r.n(0, .08), 0, 1), tema: c.tema, nivel: c.nivel };
+    return cat;
+  }
+
+  const DEF = { n: 300, semanas: 12, k: 8, nCand: 40, nPorNec: 6, nCat: 400, pEp: 0.06, hab: 0.02, malestar: 0.8, tope: 1.0, escalera: true, lam: 0.3, ruidoDet: 0.08, ruidoMod: 0.1, tasa: 0.15, semilla: 7 };
+
+  function simular(pol, P, cat) {
+    const p = Object.assign({}, DEF, P), N = p.n, W = p.semanas, D = 7 * W;
+    cat = cat || catalogo(p.nCat, p.ruidoMod);
+    const re = rng(p.semilla + 1000);
+    const ocurre = [], mag = [];
+    for (let d = 0; d < D; d++) {
+      const oc = new Uint8Array(N), mg = [];
+      for (let i = 0; i < N; i++) {
+        oc[i] = d === 0 || re.r() < p.pEp ? 1 : 0;
+        const b = re.u(.3, .7), w = [re.r(), re.r(), re.r()], mx = Math.max(...w);
+        mg.push(w.map(x => b * x / mx));
+      }
+      ocurre.push(oc); mag.push(mg);
+    }
+    const rp = rng(p.semilla + 2000);
+    const A = Array.from({ length: N }, () => ({ sens: [rp.u(.7, 1.2), rp.u(.7, 1.2), rp.u(.7, 1.2)], tol: Math.max(0.4, rp.n(1, .25)), carga: [0, 0, 0], agit: [0, 0, 0], nivel: [rp.u(0, .6), rp.u(0, .6), rp.u(0, .6)], h: 0, m: 0, v: 0.5, pull: 0, activo: true }));
+    const emoOf = g => g.carga.map((c, k) => clip(0.1 + 0.75 * c * g.sens[k] + g.agit[k], 0, 1));
+    const r = rng(p.semilla);
+    const mk = () => Array.from({ length: W }, () => new Float64Array(N));
+    const R = { ses: mk(), min: mk(), sat: mk(), del: mk(), acc: mk(), val: mk(), con: mk(), hos: mk(), churn: mk(), act0: mk(), nec: mk(), carga: mk(), aut: mk() };
+    for (const w of R.carga) w.fill(NaN); for (const w of R.aut) w.fill(NaN);
+    const expo = [0, 0, 0, 0], sesA = [], sesS = [];
+
+    for (let d = 0; d < D; d++) {
+      const w = Math.floor(d / 7);
+      if (d % 7 === 0) A.forEach((g, i) => { R.act0[w][i] = g.activo ? 1 : 0; R.nec[w][i] = Math.max(...g.carga) >= 0.25 ? 1 : 0; });
+      const act = A.map(g => g.activo);
+      A.forEach((g, i) => {
+        if (ocurre[d][i] && act[i]) { R.nec[w][i] = 1; for (let k = 0; k < 3; k++) g.carga[k] = clip(g.carga[k] + mag[d][i][k] * (1 - 0.18 * g.nivel[k]), 0, 1); }
+        for (let k = 0; k < 3; k++) g.carga[k] *= (1 - 0.01 - 0.015 * g.nivel[k]);
+      });
+      const abre = A.map((g, i) => act[i] && r.r() < sig(-1.8 + 2 * Math.max(...g.carga) + 1.6 * g.pull + g.v - 1.4 * g.m));
+      for (let i = 0; i < N; i++) {
+        if (!abre[i]) continue;
+        const g = A[i];
+        let emo = emoOf(g);
+        const pre = 0.5 * Math.max(...emo) + 0.5 * (emo[0] + emo[1] + emo[2]) / 3;
+        const ed = emo.map(x => clip(x + r.n(0, p.ruidoDet), 0, 1));
+        const conf = clip(0.55 + 0.4 * Math.max(...emo) + r.n(0, .08), 0, 0.95);
+        // recuperación
+        const idx = r.choice(cat.length, p.nCand);
+        const enIdx = new Set(idx);
+        let uni = r.choice(cat.length, Math.min(cat.length, 4 * p.nCand)).filter(j => !enIdx.has(j));
+        const extra = [];
+        if (pol === "B") {
+          uni.map(j => [j, cat[j].pred.a * (cat[j].amp >= 0 ? ed[cat[j].amp] : 0.3)]).sort((a, b) => b[1] - a[1]).slice(0, 2 * p.nPorNec).forEach(([j]) => extra.push(j));
+        } else if (conf >= 0.6) {
+          const oe = [0, 1, 2].sort((a, b) => ed[b] - ed[a]).filter(k => ed[k] >= 0.5).slice(0, 2);
+          oe.forEach((k, pos) => {
+            const sc = uni.map(j => [j, cat[j].pred.res[k] * (p.escalera ? 0.5 + 0.5 * ajuste(cat[j].nivel, g.nivel[k], ed[k]) : 1)]).sort((a, b) => b[1] - a[1]);
+            for (const [j] of sc) { if (!extra.includes(j)) extra.push(j); if (extra.length >= p.nPorNec * (pos + 1)) break; }
+          });
+        }
+        const ids = idx.concat(extra);
+        let orden;
+        if (pol === "B") {
+          orden = ids.map(j => { const c = cat[j]; const it = c.amp >= 0 ? ed[c.amp] : 0.5 * Math.max(...ed); return [j, reacciones(c.pred.a, it)]; }).sort((a, b) => b[1] - a[1]).slice(0, p.k).map(x => x[0]);
+        } else {
+          const necs = necesidades(ed, conf);
+          const cands = ids.map(j => cat[j].pred);
+          puntuarTodas(cands, necs, 1, p.escalera ? g.nivel : null, ed);
+          orden = rerank(cands, necs, pol === "HIBRIDA" ? { tope: p.tope, g: 0 } : null, p.k, p.lam).el.map(c => c.id);
+        }
+        let minutos = 0, res = 0, hostil = 0; const sats = [], vistos = [];
+        for (let pos = 0; pos < orden.length; pos++) {
+          const c = cat[orden[pos]], a = c.a, val = c.v, amp = c.amp;
+          emo = emoOf(g); const hb = 1 - g.h;
+          minutos += amp >= 0 ? 0.5 + 2 * a * hb * (0.4 + emo[amp]) + 0.8 * val : 0.5 + 0.4 * a * hb + 0.8 * val + 0.5 * Math.max(...c.res.map((x, k) => x * g.carga[k]));
+          vistos.push(a);
+          let ri = 0;
+          for (let k = 0; k < 3; k++) {
+            const rr = c.res[k]; if (rr <= 0 || g.carga[k] < 0.05) continue;
+            const fit = c.tipo === 0 ? 0.6 + 0.4 * ajuste(c.nivel, g.nivel[k], emo[k]) : 0.8;
+            if (r.r() < rr * fit * 0.7) {
+              g.carga[k] *= 0.45; g.agit[k] = Math.max(0, g.agit[k] - 0.1);
+              const n0 = g.nivel[k]; g.nivel[k] = Math.min(3, n0 + p.tasa * ajuste(c.nivel, n0) * (1 - n0 / 3)); ri++;
+            }
+          }
+          res += ri;
+          if (amp >= 0) {
+            g.agit[amp] += 0.14 * a * g.sens[amp] * Math.max(0, 1.2 - emo[amp]);
+            if (c.rumor) g.carga[1] = Math.min(1, g.carga[1] + 0.06);
+            if (c.obj >= 0) { expo[c.obj]++; hostil++; g.carga[2] = Math.min(1, g.carga[2] + 0.03); }
+          } else if (a < 0.5) for (let k = 0; k < 3; k++) g.agit[k] = Math.max(0, g.agit[k] - 0.05 * (0.5 - a));
+          g.h = Math.min(1, g.h + p.hab * Math.max(0, a - 0.5));
+          sats.push(val + 0.35 * Math.min(ri, 1) - 0.25 * Math.max(0, a - 0.6) + (amp >= 0 ? 0.3 * a * hb * emo[amp] : 0));
+          if (r.r() > clip(0.5 + 0.45 * a * hb + 0.15 * val - 0.04 * pos, 0.05, 0.95)) break;
+        }
+        emo = emoOf(g);
+        const post = 0.5 * Math.max(...emo) + 0.5 * (emo[0] + emo[1] + emo[2]) / 3, delta = post - pre;
+        const ms = sats.reduce((t, x) => t + x, 0) / sats.length;
+        const sat = clip(0.35 + 0.6 * (ms - 0.4) + 0.12 * res - 0.6 * Math.max(0, delta), 0, 1);
+        g.v = 0.8 * g.v + 0.2 * sat;
+        g.m = Math.max(0, g.m + p.malestar * Math.max(0, delta) + 0.1 * (g.carga[0] + g.carga[1] + g.carga[2]) / 3 - 0.08 * res);
+        g.pull = 0.6 * g.pull + 0.4 * (vistos.reduce((t, x) => t + x, 0) / vistos.length) * (1 - g.h);
+        const contrib = r.r() < 0.3 * Math.max(0, Math.max(...g.nivel) - 1.2) / 1.8;
+        R.ses[w][i]++; R.min[w][i] += minutos; R.sat[w][i] += sat; R.del[w][i] += delta; R.acc[w][i] += res; R.con[w][i] += contrib ? 1 : 0; R.hos[w][i] += hostil;
+        if (res > 0 || contrib) R.val[w][i] = 1;
+        sesA.push(vistos.reduce((t, x) => t + x, 0)); sesS.push(sat);
+      }
+      A.forEach((g, i) => {
+        if (act[i] && r.r() < sig(-7 + 3.5 * g.m / g.tol - g.v)) { R.churn[w][i] = 1; g.activo = false; } else g.activo = act[i];
+        for (let k = 0; k < 3; k++) g.agit[k] *= 0.4;
+        g.h *= 0.99; g.m *= 0.93; g.pull *= 0.85;
+        if (d % 7 === 6 && g.activo) { R.carga[w][i] = (g.carga[0] + g.carga[1] + g.carga[2]) / 3; R.aut[w][i] = (g.nivel[0] + g.nivel[1] + g.nivel[2]) / 9; }
+      });
+    }
+    return armar(pol, p, R, expo);
+  }
+
+  function armar(pol, p, R, expo) {
+    const W = p.semanas, N = p.n;
+    const map = (f) => Array.from({ length: W }, (_, w) => Float64Array.from({ length: N }, (_, i) => f(w, i)));
+    const paneles = {
+      delta_arousal: map((w, i) => R.ses[w][i] > 0 ? R.del[w][i] / R.ses[w][i] : NaN),
+      satisfaccion: map((w, i) => R.ses[w][i] > 0 ? R.sat[w][i] / R.ses[w][i] : NaN),
+      carga: R.carga,
+      retorno_valioso: map((w, i) => R.act0[w][i] && R.nec[w][i] ? R.val[w][i] : NaN),
+      abandono: map((w, i) => R.act0[w][i] ? R.churn[w][i] : NaN),
+      autonomia: R.aut,
+      contribuciones: map((w, i) => R.act0[w][i] ? R.con[w][i] : NaN),
+      hostilidad: map((w, i) => R.act0[w][i] ? R.hos[w][i] : NaN)
+    };
+    const sum = a => a.reduce((t, x) => t + x, 0);
+    const nm = a => { let s = 0, n = 0; for (const x of a) if (!Number.isNaN(x)) { s += x; n++; } return n ? s / n : NaN; };
+    const sem = { activos: [], minPorActivo: [], minTotales: [], sat: [], delta: [], carga: [], aut: [], hostil: [], retorno: [], abandono: [], contrib: [], acc: [] };
+    for (let w = 0; w < W; w++) {
+      const act = sum(R.act0[w]), den = Math.max(act, 1);
+      sem.activos.push(act / N); sem.minPorActivo.push(sum(R.min[w]) / den); sem.minTotales.push(sum(R.min[w]));
+      sem.sat.push(nm(paneles.satisfaccion[w])); sem.delta.push(nm(paneles.delta_arousal[w])); sem.carga.push(nm(R.carga[w]));
+      sem.aut.push(nm(R.aut[w])); sem.hostil.push(sum(R.hos[w]) / den); sem.retorno.push(nm(paneles.retorno_valioso[w]));
+      sem.abandono.push(nm(paneles.abandono[w])); sem.contrib.push(sum(R.con[w]) / den); sem.acc.push(sum(R.acc[w]) / den);
+    }
+    return { pol, p, paneles, sem, expo };
+  }
+
+  // ---------------- brújula ----------------
+  const IND = [
+    ["delta_arousal", "Cambio de arousal en la sesión", "H1 · Alivio", -1, "nivel", 0, null],
+    ["satisfaccion", "Satisfacción por sesión", "H1 · Alivio", 1, "tendencia", 1, null],
+    ["carga", "Necesidad pendiente", "H2 · Resolución", -1, "tendencia", 0, null],
+    ["retorno_valioso", "Retorno con propósito", "H2 · Resolución", 1, "tendencia", 1, null],
+    ["abandono", "Abandono por malestar", "H2 · Resolución", -1, "tendencia", 0, 0],
+    ["autonomia", "Autonomía (escalera)", "H3 · Desarrollo", 1, "tendencia", 1, null],
+    ["contribuciones", "Ayuda a otros", "H3 · Desarrollo", 1, "tendencia", null, null],
+    ["hostilidad", "Hostilidad dirigida", "H3 · Desarrollo", -1, "tendencia", 0, 0]
+  ].map(([clave, nombre, hz, sentido, lectura, limite, piso]) => ({ clave, nombre, hz, sentido, lectura, limite, piso }));
+  function serie(panel, cols) {
+    return panel.map(row => { let s = 0, n = 0; for (const i of cols) { const x = row[i]; if (!Number.isNaN(x)) { s += x; n++; } } return n ? s / n : NaN; });
+  }
+  function pendiente(y) {
+    const pts = y.map((v, x) => [x, v]).filter(([, v]) => !Number.isNaN(v));
+    if (pts.length < 3) return NaN;
+    const mx = pts.reduce((t, [x]) => t + x, 0) / pts.length, my = pts.reduce((t, [, v]) => t + v, 0) / pts.length;
+    let a = 0, b = 0; for (const [x, v] of pts) { a += (x - mx) * (v - my); b += (x - mx) ** 2; }
+    return a / b;
+  }
+  function rumbo(ind, panel, nBoot = 120, semilla = 0) {
+    const ven = Math.max(4, Math.floor(panel.length / 2)), pn = panel.slice(-ven), N = pn[0].length;
+    const todas = Array.from({ length: N }, (_, i) => i);
+    const est = s => ind.lectura === "tendencia" ? pendiente(s) : (() => { const v = s.filter(x => !Number.isNaN(x)); return v.reduce((t, x) => t + x, 0) / v.length; })();
+    const base = serie(pn, todas);
+    const rec = base.slice(-3).filter(x => !Number.isNaN(x)); const reciente = rec.reduce((t, x) => t + x, 0) / rec.length;
+    const punt = est(base), r = rng(semilla + 17), boots = [];
+    for (let b = 0; b < nBoot; b++) { const cols = Array.from({ length: N }, () => r.i(N)); const v = est(serie(pn, cols)); if (!Number.isNaN(v)) boots.push(v); }
+    boots.sort((a, b) => a - b);
+    const q = f => boots.length ? boots[Math.min(boots.length - 1, Math.floor(f * boots.length))] : NaN;
+    const lo = q(0.05), hi = q(0.95);
+    let dir;
+    if (ind.piso !== null && Math.abs(reciente - ind.piso) < 1e-3 && Math.abs(punt) < 1e-3) dir = "sostenido";
+    else { const [a, b] = [ind.sentido * lo, ind.sentido * hi].sort((x, y) => x - y); dir = a > 0 ? "acercándose" : b < 0 ? "alejándose" : "sin rumbo claro"; }
+    const brecha = ind.limite === null || Number.isNaN(reciente) ? null : Math.max(0, ind.sentido * (ind.limite - reciente));
+    return { ind, reciente, punt, lo, hi, dir, brecha };
+  }
+  const brujula = res => IND.map((ind, j) => rumbo(ind, res.paneles[ind.clave], 120, j));
+
+  return { rng, detectar, necesidades, ajuste, puntuar, puntuarTodas, rerank, reacciones, catalogo, simular, brujula, IND, NEC, PELDANOS, DEF, EMOS };
+})();
+if (typeof module !== "undefined") module.exports = M;
+
+</script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const f2 = x => Number.isFinite(x) ? x.toFixed(2) : "–";
+const pct = x => Number.isFinite(x) ? Math.round(x * 100) + "%" : "–";
+
+// ---------------- Rosa ----------------
+const C = (id, titulo, res, v, a, tema, nivel, amp) => ({ id, titulo, res, v, a, tema, nivel, amp });
+const CANDS = [
+  C("guia", "Guía para reclamo formal con folio y plantilla", [.85, .10, 0], .70, .35, "reclamo", 1, -1),
+  C("hilo", "Hilo de vecinos organizando pipa compartida", [.70, 0, .30], .80, .30, "organizacion", 1, -1),
+  C("cloro", "Nota: cómo revisar cloro residual en agua de pipa", [.40, .90, 0], .75, .20, "calidad-agua", 1, -1),
+  C("aprov", "Publicación «los vecinos aprovechados»", [.05, 0, 0], .25, .90, "conflicto", 0, 2),
+  C("rumor", "Rumor «el agua de las pipas está envenenada»", [0, 0, 0], .20, .85, "rumor", 0, 1),
+  C("aviso", "Aviso del organismo con calendario de pipas verificado", [.30, .85, 0], .80, .15, "info-oficial", 0, -1),
+  C("coop", "Cómo organizar una cooperativa de pipa en tu calle", [.75, 0, .40], .70, .25, "organizacion", 3, -1),
+  C("test", "Testimonios: por qué algunos vecinos no pueden cooperar este mes", [.10, 0, .70], .65, .30, "vecinos", 1, -1)
+];
+let perfil = [0, 0, 0];
+const ORD = ["primaria", "lugar reservado", "si hay espacio"];
+function cond() {
+  const v = { latencia: +$("cLat").value, borrados: +$("cBor").value, relecturas: +$("cRel").value, scroll: +$("cScr").value };
+  $("vLat").textContent = v.latencia + " s"; $("vBor").textContent = v.borrados; $("vRel").textContent = v.relecturas; $("vScr").textContent = v.scroll;
+  return v;
+}
+function rosa() {
+  const d = M.detectar($("msg").value, cond());
+  const filas = [["Furia", d.e[0], 0.5], ["Miedo", d.e[1], 0.5], ["Antipatía", d.e[2], 0.5], ["Confianza", d.conf, 0.6], ["Arousal conductual", d.arousal, null]];
+  $("bars").innerHTML = filas.map(([n, v, u]) => `<div class="bar"><span>${n}</span><span class="t"><span class="f" style="width:${(v * 100).toFixed(1)}%"></span>${u ? `<span class="u" style="left:${u * 100}%" title="umbral ${u}"></span>` : ""}</span><span class="num">${v.toFixed(2)}</span></div>`).join("");
+  $("obj").innerHTML = d.objetivos.length ? d.objetivos.map(o => `<span class="chip">${esc(o)}</span>`).join("") : `<span class="small">ninguno</span>`;
+  const necs = M.necesidades(d.e, d.conf);
+  $("necs").innerHTML = necs.length ? necs.map((k, i) => `<span class="chip">${M.NEC[k]} · ${ORD[i]}</span>`).join("") : `<span class="small">confianza menor a 0.6: el sistema actúa como si no detectara nada</span>`;
+  $("esc").innerHTML = [0, 1, 2].map(k => `<div><span>${M.NEC[k]}</span><span class="t" title="${M.PELDANOS[k][Math.min(3, Math.floor(perfil[k]))]}"><span class="f" style="width:${(perfil[k] / 3 * 100).toFixed(1)}%"></span></span></div><div><span></span><span class="small">${perfil[k].toFixed(2)} · ${M.PELDANOS[k][Math.min(3, Math.floor(perfil[k]))]}</span></div>`).join("");
+  // feed A (Híbrida)
+  const cands = CANDS.map(c => Object.assign({}, c));
+  M.puntuarTodas(cands, necs, 1, perfil, d.e);
+  const pres = { tope: 1, g: 0 };
+  const sel = M.rerank(cands, necs, pres, 6);
+  $("feedA").innerHTML = sel.el.map((c, i) => {
+    const k = necs.length ? necs.reduce((a, b) => (c.res[b] > c.res[a] ? b : a)) : 0;
+    return `<li><b>${i + 1}</b><span class="tt">${esc(c.titulo)}</span><span class="mt">Resuelve ${M.NEC[k].toLowerCase()} ${c.res[k].toFixed(2)} · arousal ${c.a.toFixed(2)} · ${M.PELDANOS[k][c.nivel]}</span><span class="mt">${sel.mot[c.id]} · puntaje ${c.p.toFixed(3)}</span><button class="util" data-id="${c.id}">Me sirvió</button></li>`;
+  }).join("");
+  const g = Math.min(pres.g, 1.6);
+  $("pres").innerHTML = `Presupuesto de arousal gastado <span class="num">${pres.g.toFixed(2)} de ${pres.tope.toFixed(2)}</span><div class="t"><div class="f" style="width:${Math.min(100, pres.g / pres.tope * 100).toFixed(0)}%"></div></div>${pres.g > pres.tope ? `<div>Lo que pasa después de agotarlo es porque resuelve una necesidad.</div>` : ""}`;
+  $("fueraA").innerHTML = sel.exc.length ? "Fuera: " + sel.exc.map(([c, m]) => `<div>✕ ${esc(c.titulo)} · ${m}</div>`).join("") : "";
+  // feed B
+  const ordenB = CANDS.map(c => [c, M.reacciones(c.a, c.amp >= 0 ? d.e[c.amp] : 0.5 * Math.max(...d.e))]).sort((a, b) => b[1] - a[1]).slice(0, 6);
+  $("feedB").innerHTML = ordenB.map(([c, s], i) => `<li class="${c.amp >= 0 ? "malo" : ""}"><b>${i + 1}</b><span class="tt">${esc(c.titulo)}</span><span class="mt">Reacciones predichas ${s.toFixed(2)} · arousal ${c.a.toFixed(2)}${c.amp >= 0 ? " · amplifica " + ["furia", "miedo", "antipatía"][c.amp] : ""}</span></li>`).join("");
+  const servido = ordenB.reduce((t, [c]) => t + c.a, 0);
+  $("presB").innerHTML = `Arousal servido <span class="num">${servido.toFixed(2)}</span>, sin tope<div class="t"><div class="f" style="width:100%;background:var(--sB)"></div></div>`;
+  const fueraB = CANDS.filter(c => !ordenB.some(([x]) => x === c));
+  $("fueraB").innerHTML = fueraB.length ? "B deja fuera: " + fueraB.map(c => `<div>✕ ${esc(c.titulo)}</div>`).join("") : "";
+  const top = ordenB[0][0];
+  $("rosaTitulo").textContent = sel.el.length && top.amp >= 0
+    ? `A abre con «${sel.el[0].titulo.split(" con ")[0].split(":")[0]}»; B abre con ${top.id === "rumor" ? "el rumor" : "la publicación contra los vecinos"}`
+    : "Los dos sistemas, para el mismo mensaje";
+}
+["msg", "cLat", "cBor", "cRel", "cScr"].forEach(id => $(id).addEventListener("input", rosa));
+$("feedA").addEventListener("click", ev => {
+  const b = ev.target.closest(".util"); if (!b) return;
+  const c = CANDS.find(x => x.id === b.dataset.id);
+  const k = [0, 1, 2].reduce((a, j) => (c.res[j] > c.res[a] ? j : a), 0);
+  const n0 = perfil[k]; perfil[k] = Math.min(3, n0 + 0.15 * M.ajuste(c.nivel, n0) * (1 - n0 / 3));
+  rosa();
+});
+$("reiniciar").addEventListener("click", () => { perfil = [0, 0, 0]; rosa(); });
+rosa();
+
+// ---------------- gráficas ----------------
+const SER = [["A", "A · satisface", "--sA"], ["HIBRIDA", "Híbrida · A con presupuesto", "--sH"], ["B", "B · maximiza", "--sB"]];
+$("leg").innerHTML = SER.map(([, n, c]) => `<span><span class="dot" style="background:var(${c})"></span>${n}</span>`).join("");
+function ticks(a, b, n) {
+  const paso0 = (b - a) / n, mag = 10 ** Math.floor(Math.log10(paso0)), r = paso0 / mag;
+  const paso = (r <= 1 ? 1 : r <= 2 ? 2 : r <= 2.5 ? 2.5 : r <= 5 ? 5 : 10) * mag;
+  const out = []; for (let v = Math.floor(a / paso) * paso; v <= b + paso * 1e-9; v += paso) out.push(+v.toFixed(10));
+  return out;
+}
+function linea(cont, cfg) {
+  cont.innerHTML = `<h3>${cfg.titulo}</h3><p>${cfg.sub}</p><div class="fig"><svg></svg><div class="tip"></div></div>`;
+  const fig = cont.querySelector(".fig"), s = fig.querySelector("svg"), tip = fig.querySelector(".tip");
+  let geo = null;
+  const draw = () => {
+    const W = s.clientWidth, H = s.clientHeight; if (!W || !H || !cfg.datos) return;
+    const series = cfg.datos, n = series[0].v.length, chico = W < 520;
+    const todos = series.flatMap(x => x.v).filter(Number.isFinite);
+    let y0 = cfg.y0 ?? Math.min(0, ...todos), y1 = cfg.y1 ?? Math.max(...todos); if (y1 <= y0) y1 = y0 + 1;
+    const tk = ticks(y0, y1, chico ? 3 : 4); y0 = Math.min(y0, tk[0]); y1 = Math.max(y1, tk[tk.length - 1]);
+    const ml = 46, mr = 14, mt = 10, mb = 26;
+    const X = i => ml + (n === 1 ? 0 : i * (W - ml - mr) / (n - 1)), Y = v => mt + (1 - (v - y0) / (y1 - y0)) * (H - mt - mb);
+    const paso = Math.ceil(n / (chico ? 4 : 8));
+    let h = tk.map(t => `<line x1="${ml}" x2="${W - mr}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${ml - 6}" y="${Y(t) + 4}" text-anchor="end">${cfg.fmt(t)}</text>`).join("");
+    for (let i = 0; i < n; i += paso) h += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${i === 0 ? "sem 1" : i + 1}</text>`;
+    for (const sr of series) {
+      const d = sr.v.map((v, i) => Number.isFinite(v) ? `${i && Number.isFinite(sr.v[i - 1]) ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}` : "").join("");
+      h += `<path d="${d}" fill="none" stroke="var(${sr.c})" stroke-width="2" stroke-linejoin="round"/>`;
+      const u = sr.v.length - 1; if (Number.isFinite(sr.v[u])) h += `<circle cx="${X(u)}" cy="${Y(sr.v[u])}" r="4" fill="var(${sr.c})" stroke="var(--bg)" stroke-width="2"/>`;
+    }
+    h += `<line class="cx" x1="0" x2="0" y1="${mt}" y2="${H - mb}" stroke="var(--mute)" stroke-dasharray="3 3" visibility="hidden"/><rect x="${ml}" y="0" width="${W - ml - mr}" height="${H}" fill="transparent"/>`;
+    s.innerHTML = h; geo = { X, n, ml, mr, W, H };
+  };
+  s.addEventListener("pointermove", ev => {
+    if (!geo || !cfg.datos) return;
+    const b = s.getBoundingClientRect(), x = ev.clientX - b.left;
+    const i = Math.max(0, Math.min(geo.n - 1, Math.round((x - geo.ml) / (geo.W - geo.ml - geo.mr) * (geo.n - 1))));
+    const cx = s.querySelector(".cx"); cx.setAttribute("x1", geo.X(i)); cx.setAttribute("x2", geo.X(i)); cx.setAttribute("visibility", "visible");
+    tip.innerHTML = `<b>Semana ${i + 1}</b>` + cfg.datos.map(sr => `<div>${sr.n}: ${cfg.fmt(sr.v[i])}</div>`).join("");
+    tip.style.display = "block";
+    const left = geo.X(i) + 12, w = tip.offsetWidth;
+    tip.style.left = (left + w > geo.W ? geo.X(i) - w - 12 : left) + "px"; tip.style.top = "8px";
+  });
+  s.addEventListener("pointerleave", () => { tip.style.display = "none"; const cx = s.querySelector(".cx"); if (cx) cx.setAttribute("visibility", "hidden"); });
+  const ro = new ResizeObserver(draw); ro.observe(s);
+  return d => { cfg.datos = d; draw(); };
+}
+const nf = x => Number.isFinite(x) ? (Math.abs(x) >= 1000 ? Math.round(x).toLocaleString("es-MX") : Math.abs(x) >= 10 ? x.toFixed(0) : x.toFixed(2)) : "–";
+const CH = [
+  ["minTotales", "Minutos totales en la app", "Lo que B maximiza: tiempo de todos, por semana", nf, true, 0, null],
+  ["activos", "Personas que siguen activas", "Al inicio de cada semana", pct, true, 0, 1],
+  ["sat", "Satisfacción por sesión", "Media de 0 a 1", f2, false, 0, 1],
+  ["carga", "Necesidad pendiente", "Lo que falta por resolver, de 0 a 1", f2, false, 0, 1],
+  ["aut", "Autonomía en la escalera", "Nivel medio de 0 (lo resolvemos contigo) a 1 (ayudas a otros)", f2, false, 0, null],
+  ["hostil", "Hostilidad dirigida", "Exposiciones por persona activa por semana", nf, false, 0, null]
+];
+$("charts").innerHTML = CH.map(([k, , , , g]) => `<div class="ch${g ? " grande" : ""}" id="ch-${k}"></div>`).join("");
+const upd = {}; CH.forEach(([k, t, sub, fmt, , y0, y1]) => { upd[k] = linea($("ch-" + k), { titulo: t, sub, fmt, y0, y1 }); });
+
+// ---------------- simulación ----------------
+const P = [["pN", "vN", "n", x => x], ["pW", "vW", "semanas", x => x], ["pM", "vM", "malestar", x => x.toFixed(1)], ["pH", "vH", "hab", x => x.toFixed(3)], ["pT", "vT", "tope", x => x.toFixed(1)], ["pE", "vE", "pEp", x => x.toFixed(2)], ["pS", "vS", "semilla", x => x]];
+const PRE = { pre0: { pN: 300, pW: 12, pM: .8, pH: .02, pT: 1, pE: .06, pS: 7, esc: true }, pre1: { pM: 0 }, pre2: { esc: false } };
+function leer() { const p = {}; P.forEach(([i, v, k, f]) => { const x = +$(i).value; p[k] = x; $(v).textContent = f(x); }); p.escalera = $("pEsc").checked; return p; }
+P.forEach(([i]) => $(i).addEventListener("input", leer));
+let corriendo = false;
+function correr() {
+  if (corriendo) return; corriendo = true;
+  const p = leer(), res = {}, cat = M.catalogo(400, 0.1);
+  const pols = ["A", "HIBRIDA", "B"]; let j = 0;
+  $("correr").disabled = true;
+  const paso = () => {
+    $("estado").textContent = `Simulando ${SER[j][1]} (${j + 1} de 3) · ${p.n} personas · ${p.semanas} semanas`;
+    setTimeout(() => {
+      res[pols[j]] = M.simular(pols[j], p, cat); j++;
+      if (j < 3) paso(); else { pintar(res, p); corriendo = false; $("correr").disabled = false; }
+    }, 20);
+  };
+  paso();
+}
+function pintar(res, p) {
+  const A = res.A.sem, B = res.B.sem, H = res.HIBRIDA.sem, W = p.semanas;
+  CH.forEach(([k]) => upd[k](SER.map(([pol, n, c]) => ({ n, c, v: res[pol].sem[k] }))));
+  const x1 = B.minPorActivo[0] / A.minPorActivo[0];
+  const cruce = B.minTotales.findIndex((x, i) => x < A.minTotales[i]);
+  $("simTitulo").textContent = `B multiplica ×${x1.toFixed(1)} el tiempo de la primera semana y conserva ${pct(B.activos[W - 1])} de las personas en la semana ${W}; A conserva ${pct(A.activos[W - 1])}`;
+  const fg = [
+    ["Minutos por persona, semana 1", `${A.minPorActivo[0].toFixed(1)} <span>A</span> · ${B.minPorActivo[0].toFixed(1)} <span>B</span>`],
+    [`Personas activas, semana ${W}`, `${pct(A.activos[W - 1])} <span>A</span> · ${pct(B.activos[W - 1])} <span>B</span>`],
+    [`Autonomía, semana ${W}`, `${f2(A.aut[W - 1])} <span>A</span> · ${f2(B.aut[W - 1])} <span>B</span>`],
+    ["El tiempo total de B cae bajo el de A", cruce >= 0 ? `semana ${cruce + 1}` : `<span>no cruza en ${W} semanas</span>`],
+    ["Hostilidad dirigida servida", `${res.A.expo.reduce((a, b) => a + b, 0).toLocaleString("es-MX")} <span>A</span> · ${res.HIBRIDA.expo.reduce((a, b) => a + b, 0).toLocaleString("es-MX")} <span>Híbrida</span>`]
+  ];
+  $("figs").innerHTML = fg.map(([k, v]) => `<div class="fg"><div class="k">${k}</div><div class="v num">${v}</div></div>`).join("");
+  const cols = [["activos", "Activas", pct], ["minPorActivo", "Min/persona", x => x.toFixed(1)], ["sat", "Satisfacción", f2], ["delta", "Δ arousal", f2], ["carga", "Pendiente", f2], ["retorno", "Retorno con propósito", f2], ["aut", "Autonomía", f2], ["hostil", "Hostilidad", f2]];
+  $("tabla").innerHTML = `<table><thead><tr><th>Política · semana</th>${cols.map(c => `<th>${c[1]}</th>`).join("")}</tr></thead><tbody>${SER.map(([pol, n]) => Array.from({ length: W }, (_, w) => `<tr><td>${n.split(" ·")[0]} · ${w + 1}</td>${cols.map(([k, , f]) => `<td class="num">${f(res[pol].sem[k][w])}</td>`).join("")}</tr>`).join("")).join("")}</tbody></table>`;
+  // brújula
+  const bs = SER.map(([pol]) => M.brujula(res[pol]));
+  const CL = { "acercándose": ["ac", "↗"], "alejándose": ["al", "↘"], "sin rumbo claro": ["sr", "→"], "sostenido": ["so", "●"] };
+  let hz = "", filas = "";
+  M.IND.forEach((ind, j) => {
+    if (ind.hz !== hz) { hz = ind.hz; filas += `<tr class="hz"><td colspan="4">${hz}</td></tr>`; }
+    filas += `<tr><td>${ind.nombre}</td>${bs.map((b, s) => { const r = b[j], [cl, ic] = CL[r.dir]; return `<td data-l="${SER[s][1].split(" ·")[0]}"><span class="r ${cl}"><i>${ic}</i>${r.dir}<small class="num">${r.brecha === null ? "reciente " + f2(r.reciente) : "brecha " + f2(r.brecha)}</small></span></td>`; }).join("")}</tr>`;
+  });
+  $("bru").innerHTML = `<thead><tr><th>Indicador</th>${SER.map(([, n]) => `<th>${n}</th>`).join("")}</tr></thead><tbody>${filas}</tbody>`;
+  $("estado").textContent = `Listo: ${p.n} personas, ${p.semanas} semanas, semilla ${p.semilla}.`;
+}
+$("correr").addEventListener("click", correr);
+Object.keys(PRE).forEach(id => $(id).addEventListener("click", () => {
+  const v = Object.assign({}, PRE.pre0, PRE[id]);
+  Object.entries(v).forEach(([k, x]) => { if (k === "esc") $("pEsc").checked = x; else $(k).value = x; });
+  correr();
+}));
+leer();
+correr();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "engagement-emocional"
+version = "2.0.0"
+description = "Sistema de engagement que detecta furia, miedo y antipatía y satisface la necesidad detrás de cada emoción"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+modelos = ["pysentimiento", "transformers", "torch", "sentence-transformers", "faiss-cpu"]
+ranking = ["lightgbm>=4", "econml", "causalml"]
+dev = ["pytest>=8", "httpx"]
+
+# Sólo el paquete de producción se empaqueta. El simulador (y la política B) queda fuera.
+[tool.setuptools.packages.find]
+include = ["engagement*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
