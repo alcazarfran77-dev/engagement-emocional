@@ -28,6 +28,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main   # siempre la última versión, con los datos que dejó la corrida anterior
 
       - uses: actions/setup-python@v6
         with:
@@ -51,8 +53,8 @@ jobs:
 
       - name: Recolectar, detectar, categorizar y comparar
         env:
-          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
-          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}             # opcionales: sólo si Bluesky
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }} # deja de responder sin sesión
         working-directory: ${{ github.workspace }}
         run: python -m ingesta.job --config config/fuentes.json --datos data
 

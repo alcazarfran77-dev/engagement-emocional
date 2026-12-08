@@ -1,4 +1,7 @@
-"""Recolección de textos públicos: Google News (RSS) y Reddit (OAuth o Atom).
+"""Recolección de textos públicos: Google News (RSS), Bluesky y Mastodon.
+
+Reddit queda implementado pero fuera de la configuración: desde noviembre de 2025
+su API exige aprobación manual y el acceso sin credenciales responde 429.
 
 Sólo biblioteca estándar. ``obtener`` se inyecta para poder probar sin red.
 """
@@ -14,7 +17,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from typing import Callable
 
@@ -138,6 +141,60 @@ def parsear_reddit_atom(xml_bytes: bytes, pais: str, idioma: str, sub: str) -> l
     return items
 
 
+# --- Bluesky ---------------------------------------------------------------------------------
+BSKY_PUBLICO = "https://api.bsky.app"          # public.api.bsky.app responde 403 a búsquedas
+BSKY_PDS = "https://bsky.social"
+ETIQUETAS_ADULTAS = {"porn", "sexual", "nudity", "graphic-media", "gore"}
+
+
+def sesion_bluesky(handle: str, app_password: str, user_agent: str, obtener: Obtener = obtener_http) -> str:
+    cuerpo = obtener(f"{BSKY_PDS}/xrpc/com.atproto.server.createSession", user_agent,
+                     datos=json.dumps({"identifier": handle, "password": app_password}).encode(),
+                     cabeceras={"Content-Type": "application/json"})
+    return json.loads(cuerpo)["accessJwt"]
+
+
+def url_bluesky(termino: str, idioma: str, desde: str, limite: int, base: str = BSKY_PUBLICO) -> str:
+    q = urllib.parse.urlencode({"q": termino, "lang": idioma, "sort": "latest", "since": desde, "limit": limite})
+    return f"{base}/xrpc/app.bsky.feed.searchPosts?{q}"
+
+
+def parsear_bluesky(cuerpo: bytes, pais: str, idioma: str) -> list[Item]:
+    items = []
+    for p in json.loads(cuerpo).get("posts", []):
+        if {l.get("val") for l in p.get("labels", [])} & ETIQUETAS_ADULTAS:
+            continue
+        rec = p.get("record", {})
+        texto = _limpiar(rec.get("text", ""))[:2000]
+        if not texto:
+            continue
+        try:
+            fecha = datetime.fromisoformat(rec.get("createdAt", "").replace("Z", "+00:00"))
+        except ValueError:
+            fecha = None
+        items.append(Item(_id("bluesky", p.get("uri", "")), "foro", "Bluesky", pais, idioma, "", texto, None, _iso(fecha)))
+    return items
+
+
+# --- Mastodon --------------------------------------------------------------------------------
+def parsear_mastodon(cuerpo: bytes, pais: str, idioma: str, instancia: str) -> list[Item]:
+    items = []
+    for st in json.loads(cuerpo):
+        st = st.get("reblog") or st
+        if st.get("sensitive") or st.get("visibility") not in (None, "public"):
+            continue
+        texto = _limpiar(st.get("content", ""))[:2000]
+        if not texto:
+            continue
+        try:
+            fecha = datetime.fromisoformat(st.get("created_at", "").replace("Z", "+00:00"))
+        except ValueError:
+            fecha = None
+        items.append(Item(_id("mastodon", st.get("uri") or st.get("id", "")), "foro", "Mastodon", pais,
+                          st.get("language") or idioma, "", texto, None, _iso(fecha)))
+    return items
+
+
 def recolectar(config: dict, obtener: Obtener = obtener_http, credenciales: dict | None = None,
                pausa: float | None = None) -> tuple[list[Item], list[dict]]:
     """Devuelve (items, estado por fuente). Una fuente que falla no detiene a las demás."""
@@ -164,8 +221,35 @@ def recolectar(config: dict, obtener: Obtener = obtener_http, credenciales: dict
             nombre = f"google-news {ed['pais']}-{ed['idioma']} · {q or 'portada'}"
             registrar(nombre, lambda url=url, ed=ed, q=q: parsear_google_news(obtener(url, ua), ed["pais"], ed["idioma"], q))
 
-    reddit = config.get("foros", {}).get("reddit", {})
+    foros = config.get("foros", {})
     credenciales = credenciales or {}
+
+    bsky = foros.get("bluesky", {})
+    if bsky:
+        desde = _iso(datetime.now(timezone.utc) - timedelta(days=1)).replace("+00:00", "Z")
+        base, cab = BSKY_PUBLICO, None
+        if credenciales.get("BLUESKY_HANDLE") and credenciales.get("BLUESKY_APP_PASSWORD"):
+            try:
+                jwt = sesion_bluesky(credenciales["BLUESKY_HANDLE"], credenciales["BLUESKY_APP_PASSWORD"], ua, obtener)
+                base, cab = BSKY_PDS, {"Authorization": f"Bearer {jwt}"}
+            except Exception as e:  # noqa: BLE001
+                estado.append({"fuente": "bluesky sesión", "ok": False, "items": 0, "error": str(e)[:200]})
+        for grupo in bsky.get("consultas", []):
+            for t in grupo["terminos"]:
+                url = url_bluesky(t, grupo["idioma"], desde, bsky.get("limite", 100), base)
+                registrar(f"bluesky {grupo['pais']}-{grupo['idioma']} · {t}",
+                          lambda url=url, g=grupo: parsear_bluesky(obtener(url, ua, cabeceras=cab), g["pais"], g["idioma"]))
+
+    masto = foros.get("mastodon", {})
+    if masto:
+        inst = masto.get("instancia", "mastodon.social")
+        for grupo in masto.get("hashtags", []):
+            for tag in grupo["tags"]:
+                url = f"https://{inst}/api/v1/timelines/tag/{urllib.parse.quote(tag)}?limit={masto.get('limite', 40)}"
+                registrar(f"mastodon {grupo['pais']} · #{tag}",
+                          lambda url=url, g=grupo: parsear_mastodon(obtener(url, ua), g["pais"], g["idioma"], inst))
+
+    reddit = foros.get("reddit", {})
     token = None
     if reddit and credenciales.get("REDDIT_CLIENT_ID") and credenciales.get("REDDIT_CLIENT_SECRET"):
         try:

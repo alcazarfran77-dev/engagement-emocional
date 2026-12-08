@@ -28,6 +28,14 @@ def falso_obtener(url, ua, datos=None, cabeceras=None, **kw):
         return (FIX / "reddit_mexico.atom").read_bytes()
     if "reddit.com" in url:
         raise RuntimeError("403 Blocked")
+    if "app.bsky.feed.searchPosts" in url:
+        if "lang=es" in url:
+            return (FIX / "bluesky_es.json").read_bytes()
+        raise RuntimeError("HTTP Error 403: Forbidden")
+    if "/api/v1/timelines/tag/mexico" in url:
+        return (FIX / "mastodon_mexico.json").read_bytes()
+    if "/api/v1/timelines/tag/" in url:
+        raise RuntimeError("HTTP Error 404: Not Found")
     if "ceid=MX" in url:
         return (FIX / "gn_mx.xml").read_bytes()
     if "ceid=US%3Aen" in url:
@@ -38,6 +46,8 @@ def falso_obtener(url, ua, datos=None, cabeceras=None, **kw):
 def config_chica(detector="lexico"):
     c = json.loads(json.dumps(CONFIG))
     c["noticias"]["consultas"] = {"es": ["falta de agua"], "en": ["water outage"]}
+    c["foros"]["bluesky"]["consultas"] = [dict(g, terminos=g["terminos"][:1]) for g in c["foros"]["bluesky"]["consultas"]]
+    c["foros"]["mastodon"]["hashtags"] = [dict(g, tags=g["tags"][:1]) for g in c["foros"]["mastodon"]["hashtags"]]
     c["detector"] = {"principal": detector, "registrar": ["lexico", detector]}
     return c
 
@@ -55,6 +65,17 @@ def test_parsea_google_news_y_quita_el_medio_del_titular():
     assert len(items) == 5
     assert items[0].titulo == "Vecinos exigen agua tras cinco días sin servicio en Iztapalapa"
     assert items[0].fuente == "Diario Ejemplo" and items[0].fecha_pub == "2026-12-08T14:00:00+00:00"
+
+
+def test_parsea_bluesky_y_mastodon_sin_autores_ni_contenido_sensible():
+    from ingesta.recolector import parsear_bluesky, parsear_mastodon, url_bluesky
+
+    b = parsear_bluesky((FIX / "bluesky_es.json").read_bytes(), "MX", "es")
+    assert len(b) == 1 and b[0].fuente == "Bluesky" and "ficticio" not in b[0].texto   # el etiquetado adulto se descarta
+    m = parsear_mastodon((FIX / "mastodon_mexico.json").read_bytes(), "MX", "es", "mastodon.social")
+    assert len(m) == 1 and m[0].texto.startswith("Los vecinos que no cooperan")         # el sensible se descarta
+    u = url_bluesky("agua CDMX", "es", "2026-12-07T18:00:00Z", 100)
+    assert u.startswith("https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?") and "lang=es" in u
 
 
 def test_parsea_reddit_sin_firma_de_autor():
@@ -119,7 +140,7 @@ def test_reddit_con_oauth():
 
 
 def test_job_de_punta_a_punta(tmp_path):
-    cred = {}   # sin credenciales: feed Atom público (r/mexico responde, los demás devuelven 403)
+    cred = {}   # sin credenciales: Bluesky en español responde, en inglés 403; Mastodon #mexico responde
     c = correr(config_chica(), tmp_path, falso_obtener, AHORA, cred, pausa=0)
     assert c["fuentes_error"] >= 1 and c["fuentes_ok"] >= 3     # una edición falla y el job sigue
     assert c["nuevos"] < c["recolectados"]                       # el titular repetido entre ediciones no se duplica
@@ -129,8 +150,8 @@ def test_job_de_punta_a_punta(tmp_path):
     noticias = [o for o in obs if o["fuente_tipo"] == "noticia"]
     assert foros and noticias
     for o in foros:   # de los foros sólo queda lo derivado
-        assert not {"titulo", "url", "texto", "objetivos", "autor"} & set(o)
-        assert "usuario_ficticio" not in json.dumps(o)
+        assert not {"url", "texto", "objetivos", "autor"} & set(o) and not o.get("titulo")
+        assert "ficticio" not in json.dumps(o)
     assert all(o["titulo"] for o in noticias)
     assert all(o["url"] for o in noticias if o["registros"] or o.get("resolutivo"))   # liga sólo si se muestra
     assert any("url" not in o for o in noticias if not o["registros"])

@@ -1,0 +1,6 @@
+{"posts": [
+ {"uri": "at://did:plc:ficticio1/app.bsky.feed.post/aaa1", "author": {"handle": "usuario-ficticio.bsky.social", "displayName": "Usuario Ficticio"},
+  "record": {"text": "Otra vez sin agua en mi colonia. Tercer día sin agua y el organismo ni contesta. Me da miedo que el agua de las pipas venga contaminada.", "createdAt": "2026-12-08T15:10:00.000Z", "langs": ["es"]}, "labels": []},
+ {"uri": "at://did:plc:ficticio2/app.bsky.feed.post/aaa2", "author": {"handle": "otra-cuenta.bsky.social"},
+  "record": {"text": "Contenido etiquetado para adultos", "createdAt": "2026-12-08T15:20:00.000Z"}, "labels": [{"val": "porn"}]}
+]}

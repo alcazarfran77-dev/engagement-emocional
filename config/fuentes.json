@@ -58,26 +58,68 @@
     }
   },
   "foros": {
-    "reddit": {
+    "bluesky": {
       "limite": 100,
-      "subreddits": [
+      "consultas": [
         {
           "pais": "MX",
           "idioma": "es",
-          "subs": [
-            "mexico",
-            "MexicoCity",
-            "Monterrey",
-            "Guadalajara"
+          "terminos": [
+            "agua CDMX",
+            "sin agua México",
+            "apagón México",
+            "inseguridad México",
+            "precios México",
+            "metro CDMX",
+            "migrantes México",
+            "corrupción México",
+            "hospital México",
+            "inundaciones México",
+            "vecinos CDMX",
+            "renta CDMX"
           ]
         },
         {
           "pais": "US",
           "idioma": "en",
-          "subs": [
-            "news",
-            "LosAngeles",
-            "houston",
+          "terminos": [
+            "water outage",
+            "power outage",
+            "crime",
+            "grocery prices",
+            "public transit",
+            "immigration",
+            "deportation",
+            "corruption",
+            "hospital",
+            "flooding",
+            "neighbors",
+            "rent"
+          ]
+        }
+      ]
+    },
+    "mastodon": {
+      "instancia": "mastodon.social",
+      "limite": 40,
+      "hashtags": [
+        {
+          "pais": "MX",
+          "idioma": "es",
+          "tags": [
+            "mexico",
+            "cdmx",
+            "monterrey",
+            "guadalajara"
+          ]
+        },
+        {
+          "pais": "US",
+          "idioma": "en",
+          "tags": [
+            "usnews",
+            "uspol",
+            "losangeles",
             "chicago",
             "nyc"
           ]

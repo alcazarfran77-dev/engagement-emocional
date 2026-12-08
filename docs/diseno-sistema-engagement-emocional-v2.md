@@ -340,7 +340,7 @@ Sin fechas de entrega ni metas por fase. Cada horizonte abre capacidades nuevas 
 
 ## 14. Ingesta automática: emociones de internet por tema y subtema
 
-El sistema se alimenta solo. Un job diario en GitHub Actions recolecta titulares de Google News de México y Estados Unidos (español e inglés) y publicaciones de foros públicos, los pasa por el mismo detector y categoriza **cada emoción detectada** en una taxonomía de 10 temas y 34 subtemas con claves en ambos idiomas (servicios públicos, seguridad, salud, economía y precios, gobierno y política, migración y frontera, movilidad, medio ambiente y desastres, educación, convivencia y comunidad).
+El sistema se alimenta solo. Un job diario en GitHub Actions recolecta titulares de Google News de México y Estados Unidos (español e inglés) y publicaciones públicas de Bluesky y Mastodon, los pasa por el detector preentrenado (pysentimiento) y guarda también el puntaje del léxico y categoriza **cada emoción detectada** en una taxonomía de 10 temas y 34 subtemas con claves en ambos idiomas (servicios públicos, seguridad, salud, economía y precios, gobierno y política, migración y frontera, movilidad, medio ambiente y desastres, educación, convivencia y comunidad).
 
 La categorización se hace por emoción y no por texto, porque un mismo mensaje puede enojar por una cosa y asustar por otra. Cada emoción toma el tema de las oraciones donde aparece; la antipatía, además, toma el tema del grupo al que se dirige ("vecinos que no cooperan" → Conflictos vecinales).
 
@@ -348,7 +348,9 @@ El resultado alimenta dos cosas: un **observatorio** (qué emoción domina en ca
 
 **Privacidad.** De los foros sólo se guarda lo derivado, nunca texto ni usuarios; de las noticias, el titular y su liga solo cuando se muestra. Retención de 12 meses.
 
-**Lo que mostró la primera corrida.** 2 408 titulares nuevos, 58 con emoción (2.4%). Los titulares periodísticos son mayormente neutros y el léxico de arranque solo reconoce emoción explícita: el horizonte inmediato es poner el detector preentrenado en el job y medir el acuerdo con una muestra anotada a mano.
+**Lo que mostró la primera corrida.** 2 408 titulares nuevos, 58 con emoción (2.4%) según el léxico, que sólo reconoce emoción explícita. Por eso el detector principal pasó a ser el modelo preentrenado, con el léxico como línea base.
+
+**Medición contra personas.** El job crea una muestra estratificada de 300 titulares (por idioma y por acuerdo entre detectores, con pesos de Horvitz-Thompson) que se anota a ciegas con `anotar.html`. Con las etiquetas calcula precisión, recall y F1 ponderados, kappa de Cohen, el mejor umbral por emoción y el acuerdo entre anotadores. Si el kappa entre personas es bajo, el problema está en la definición de la etiqueta, no en el detector.
 
 ---
 
