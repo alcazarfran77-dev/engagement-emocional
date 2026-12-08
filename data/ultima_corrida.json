@@ -1,16 +1,16 @@
 {
- "fecha": "2026-12-08T18:32:40+00:00",
+ "fecha": "2026-12-08T19:05:24+00:00",
  "detector": "pysentimiento",
  "detectores": [
   "pysentimiento",
   "lexico"
  ],
- "recolectados": 3068,
- "nuevos": 174,
- "con_emocion": 15,
- "rellenados": 2491,
- "fuentes_ok": 39,
- "fuentes_error": 9,
+ "recolectados": 4395,
+ "nuevos": 1525,
+ "con_emocion": 424,
+ "rellenados": 0,
+ "fuentes_ok": 72,
+ "fuentes_error": 0,
  "purgados": [],
  "estado": [
   {
@@ -26,12 +26,12 @@
   {
    "fuente": "google-news MX-es · falta de agua",
    "ok": true,
-   "items": 59
+   "items": 61
   },
   {
    "fuente": "google-news MX-es · apagón",
    "ok": true,
-   "items": 53
+   "items": 55
   },
   {
    "fuente": "google-news MX-es · inseguridad",
@@ -56,7 +56,7 @@
   {
    "fuente": "google-news MX-es · deportaciones",
    "ok": true,
-   "items": 24
+   "items": 25
   },
   {
    "fuente": "google-news MX-es · corrupción",
@@ -76,12 +76,12 @@
   {
    "fuente": "google-news MX-es · vecinos protestan",
    "ok": true,
-   "items": 59
+   "items": 62
   },
   {
    "fuente": "google-news MX-es · rentas vivienda",
    "ok": true,
-   "items": 41
+   "items": 40
   },
   {
    "fuente": "google-news US-en · portada",
@@ -156,17 +156,17 @@
   {
    "fuente": "google-news US-es · falta de agua",
    "ok": true,
-   "items": 62
+   "items": 60
   },
   {
    "fuente": "google-news US-es · apagón",
    "ok": true,
-   "items": 53
+   "items": 55
   },
   {
    "fuente": "google-news US-es · inseguridad",
    "ok": true,
-   "items": 66
+   "items": 63
   },
   {
    "fuente": "google-news US-es · precios",
@@ -186,7 +186,7 @@
   {
    "fuente": "google-news US-es · deportaciones",
    "ok": true,
-   "items": 25
+   "items": 24
   },
   {
    "fuente": "google-news US-es · corrupción",
@@ -206,68 +206,179 @@
   {
    "fuente": "google-news US-es · vecinos protestan",
    "ok": true,
-   "items": 59
+   "items": 60
   },
   {
    "fuente": "google-news US-es · rentas vivienda",
    "ok": true,
-   "items": 42
+   "items": 41
   },
   {
-   "fuente": "reddit MX · r/mexico",
-   "ok": false,
-   "items": 0,
-   "error": "https://www.reddit.com/r/mexico/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+   "fuente": "bluesky MX-es · agua CDMX",
+   "ok": true,
+   "items": 0
   },
   {
-   "fuente": "reddit MX · r/MexicoCity",
-   "ok": false,
-   "items": 0,
-   "error": "https://www.reddit.com/r/MexicoCity/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+   "fuente": "bluesky MX-es · sin agua México",
+   "ok": true,
+   "items": 0
   },
   {
-   "fuente": "reddit MX · r/Monterrey",
-   "ok": false,
-   "items": 0,
-   "error": "https://www.reddit.com/r/Monterrey/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+   "fuente": "bluesky MX-es · apagón México",
+   "ok": true,
+   "items": 0
   },
   {
-   "fuente": "reddit MX · r/Guadalajara",
-   "ok": false,
-   "items": 0,
-   "error": "https://www.reddit.com/r/Guadalajara/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+   "fuente": "bluesky MX-es · inseguridad México",
+   "ok": true,
+   "items": 1
   },
   {
-   "fuente": "reddit US · r/news",
-   "ok": false,
-   "items": 0,
-   "error": "https://www.reddit.com/r/news/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+   "fuente": "bluesky MX-es · precios México",
+   "ok": true,
+   "items": 0
   },
   {
-   "fuente": "reddit US · r/LosAngeles",
-   "ok": false,
-   "items": 0,
-   "error": "https://www.reddit.com/r/LosAngeles/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+   "fuente": "bluesky MX-es · metro CDMX",
+   "ok": true,
+   "items": 1
   },
   {
-   "fuente": "reddit US · r/houston",
-   "ok": false,
-   "items": 0,
-   "error": "https://www.reddit.com/r/houston/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+   "fuente": "bluesky MX-es · migrantes México",
+   "ok": true,
+   "items": 3
   },
   {
-   "fuente": "reddit US · r/chicago",
-   "ok": false,
-   "items": 0,
-   "error": "https://www.reddit.com/r/chicago/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+   "fuente": "bluesky MX-es · corrupción México",
+   "ok": true,
+   "items": 1
   },
   {
-   "fuente": "reddit US · r/nyc",
-   "ok": false,
-   "items": 0,
-   "error": "https://www.reddit.com/r/nyc/new/.rss?limit=100: HTTP Error 404: Not Found"
+   "fuente": "bluesky MX-es · hospital México",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "fuente": "bluesky MX-es · inundaciones México",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "fuente": "bluesky MX-es · vecinos CDMX",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "fuente": "bluesky MX-es · renta CDMX",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "fuente": "bluesky US-en · water outage",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "fuente": "bluesky US-en · power outage",
+   "ok": true,
+   "items": 99
+  },
+  {
+   "fuente": "bluesky US-en · crime",
+   "ok": true,
+   "items": 97
+  },
+  {
+   "fuente": "bluesky US-en · grocery prices",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "fuente": "bluesky US-en · public transit",
+   "ok": true,
+   "items": 99
+  },
+  {
+   "fuente": "bluesky US-en · immigration",
+   "ok": true,
+   "items": 99
+  },
+  {
+   "fuente": "bluesky US-en · deportation",
+   "ok": true,
+   "items": 96
+  },
+  {
+   "fuente": "bluesky US-en · corruption",
+   "ok": true,
+   "items": 96
+  },
+  {
+   "fuente": "bluesky US-en · hospital",
+   "ok": true,
+   "items": 97
+  },
+  {
+   "fuente": "bluesky US-en · flooding",
+   "ok": true,
+   "items": 98
+  },
+  {
+   "fuente": "bluesky US-en · neighbors",
+   "ok": true,
+   "items": 97
+  },
+  {
+   "fuente": "bluesky US-en · rent",
+   "ok": true,
+   "items": 98
+  },
+  {
+   "fuente": "mastodon MX · #mexico",
+   "ok": true,
+   "items": 29
+  },
+  {
+   "fuente": "mastodon MX · #cdmx",
+   "ok": true,
+   "items": 29
+  },
+  {
+   "fuente": "mastodon MX · #monterrey",
+   "ok": true,
+   "items": 32
+  },
+  {
+   "fuente": "mastodon MX · #guadalajara",
+   "ok": true,
+   "items": 25
+  },
+  {
+   "fuente": "mastodon US · #usnews",
+   "ok": true,
+   "items": 38
+  },
+  {
+   "fuente": "mastodon US · #uspol",
+   "ok": true,
+   "items": 38
+  },
+  {
+   "fuente": "mastodon US · #losangeles",
+   "ok": true,
+   "items": 36
+  },
+  {
+   "fuente": "mastodon US · #chicago",
+   "ok": true,
+   "items": 39
+  },
+  {
+   "fuente": "mastodon US · #nyc",
+   "ok": true,
+   "items": 39
   }
  ],
- "muestra": "creada (300 titulares)",
+ "muestra": "existente",
  "comparacion": null
 }
