@@ -1,0 +1,260 @@
+{
+ "fecha": "2026-12-08T18:01:51+00:00",
+ "recolectados": 3069,
+ "nuevos": 2408,
+ "con_emocion": 46,
+ "fuentes_ok": 39,
+ "fuentes_error": 9,
+ "purgados": [],
+ "estado": [
+  {
+   "fuente": "google-news MX-es · portada",
+   "ok": true,
+   "items": 32
+  },
+  {
+   "fuente": "google-news MX-es · falta de agua",
+   "ok": true,
+   "items": 58
+  },
+  {
+   "fuente": "google-news MX-es · apagón",
+   "ok": true,
+   "items": 52
+  },
+  {
+   "fuente": "google-news MX-es · inseguridad",
+   "ok": true,
+   "items": 68
+  },
+  {
+   "fuente": "google-news MX-es · precios",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news MX-es · transporte público",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news MX-es · migrantes",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news MX-es · deportaciones",
+   "ok": true,
+   "items": 24
+  },
+  {
+   "fuente": "google-news MX-es · corrupción",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news MX-es · hospital",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news MX-es · inundaciones",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news MX-es · vecinos protestan",
+   "ok": true,
+   "items": 59
+  },
+  {
+   "fuente": "google-news MX-es · rentas vivienda",
+   "ok": true,
+   "items": 42
+  },
+  {
+   "fuente": "google-news US-en · portada",
+   "ok": true,
+   "items": 38
+  },
+  {
+   "fuente": "google-news US-en · water outage",
+   "ok": true,
+   "items": 60
+  },
+  {
+   "fuente": "google-news US-en · power outage",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · crime",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · prices",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · public transit",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · immigration",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · deportation",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · corruption",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · hospital",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · flooding",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · neighbors",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-en · rent housing",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-es · portada",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "fuente": "google-news US-es · falta de agua",
+   "ok": true,
+   "items": 59
+  },
+  {
+   "fuente": "google-news US-es · apagón",
+   "ok": true,
+   "items": 52
+  },
+  {
+   "fuente": "google-news US-es · inseguridad",
+   "ok": true,
+   "items": 69
+  },
+  {
+   "fuente": "google-news US-es · precios",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-es · transporte público",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-es · migrantes",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-es · deportaciones",
+   "ok": true,
+   "items": 24
+  },
+  {
+   "fuente": "google-news US-es · corrupción",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-es · hospital",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-es · inundaciones",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "fuente": "google-news US-es · vecinos protestan",
+   "ok": true,
+   "items": 59
+  },
+  {
+   "fuente": "google-news US-es · rentas vivienda",
+   "ok": true,
+   "items": 43
+  },
+  {
+   "fuente": "reddit MX · r/mexico",
+   "ok": false,
+   "items": 0,
+   "error": "https://www.reddit.com/r/mexico/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fuente": "reddit MX · r/MexicoCity",
+   "ok": false,
+   "items": 0,
+   "error": "https://www.reddit.com/r/MexicoCity/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fuente": "reddit MX · r/Monterrey",
+   "ok": false,
+   "items": 0,
+   "error": "https://www.reddit.com/r/Monterrey/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fuente": "reddit MX · r/Guadalajara",
+   "ok": false,
+   "items": 0,
+   "error": "https://www.reddit.com/r/Guadalajara/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fuente": "reddit US · r/news",
+   "ok": false,
+   "items": 0,
+   "error": "https://www.reddit.com/r/news/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fuente": "reddit US · r/LosAngeles",
+   "ok": false,
+   "items": 0,
+   "error": "https://www.reddit.com/r/LosAngeles/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fuente": "reddit US · r/houston",
+   "ok": false,
+   "items": 0,
+   "error": "https://www.reddit.com/r/houston/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fuente": "reddit US · r/chicago",
+   "ok": false,
+   "items": 0,
+   "error": "https://www.reddit.com/r/chicago/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fuente": "reddit US · r/nyc",
+   "ok": false,
+   "items": 0,
+   "error": "https://www.reddit.com/r/nyc/new/.rss?limit=100: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
