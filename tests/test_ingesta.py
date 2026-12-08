@@ -123,14 +123,16 @@ def test_job_de_punta_a_punta(tmp_path):
     assert c["fuentes_error"] >= 1 and c["fuentes_ok"] >= 3     # una edición falla y el job sigue
     assert c["nuevos"] < c["recolectados"]                       # el titular repetido entre ediciones no se duplica
 
-    obs = [json.loads(x) for x in (tmp_path / "observaciones" / "2026-12.jsonl").read_text().splitlines()]
+    obs = Almacen.leer_archivo(tmp_path / "observaciones" / "2026-12-08.jsonl.gz")
     foros = [o for o in obs if o["fuente_tipo"] == "foro"]
     noticias = [o for o in obs if o["fuente_tipo"] == "noticia"]
     assert foros and noticias
     for o in foros:   # de los foros sólo queda lo derivado
         assert not {"titulo", "url", "texto", "objetivos", "autor"} & set(o)
         assert "usuario_ficticio" not in json.dumps(o)
-    assert all(o["titulo"] and o["url"] for o in noticias)
+    assert all(o["titulo"] for o in noticias)
+    assert all(o["url"] for o in noticias if o["registros"] or o.get("resolutivo"))   # liga sólo si se muestra
+    assert any("url" not in o for o in noticias if not o["registros"])
 
     r = json.loads((tmp_path / "resumen.json").read_text())
     agua = next(s for t in r["temas"] if t["tema"] == "Servicios públicos" for s in t["subtemas"] if s["subtema"] == "Agua")
@@ -143,11 +145,27 @@ def test_job_de_punta_a_punta(tmp_path):
     assert c2["nuevos"] == 0                                    # segunda corrida: nada repetido
 
 
-def test_retencion_borra_meses_viejos(tmp_path):
+def test_retencion_borra_dias_viejos(tmp_path):
     al = Almacen(tmp_path)
-    for mes in ("2025-10", "2025-12", "2026-11"):
-        (tmp_path / "observaciones" / f"{mes}.jsonl").write_text("")
-    assert al.purgar(12, AHORA) == ["2025-10.jsonl"]
+    for dia in ("2025-10-31", "2025-12-01", "2026-11-15"):
+        al.reescribir(al.archivo(dia), [])
+    assert al.purgar(12, AHORA) == ["2025-10-31.jsonl.gz"]
+
+
+def test_reprocesar_migra_el_formato_mensual(tmp_path):
+    from ingesta.reprocesar import main as reprocesar
+
+    viejo = {"id": "a1", "fecha_pub": "2026-12-08T10:00:00+00:00", "fecha_ingesta": "2026-12-08T18:00:00+00:00",
+             "pais": "MX", "idioma": "es", "fuente_tipo": "noticia", "fuente": "Diario Ejemplo",
+             "titulo": "Vecinos viven con preocupación por la inseguridad", "url": "https://example.org/a1",
+             "emociones": {"furia": 0.02, "miedo": 0.02, "antipatia": 0.02}, "confianza": 0, "tema": "Otros",
+             "subtema": "Sin clasificar", "conf_tema": 0, "registros": []}
+    (tmp_path / "observaciones").mkdir()
+    (tmp_path / "observaciones" / "2026-12.jsonl").write_text(json.dumps(viejo) + "\n")
+    assert reprocesar(["--datos", str(tmp_path), "--config", str(RAIZ / "config" / "fuentes.json"), "--migrar-mensual"]) == 0
+    nuevo = Almacen.leer_archivo(tmp_path / "observaciones" / "2026-12-08.jsonl.gz")[0]
+    assert nuevo["subtema"] == "Robos y delitos" and nuevo["registros"][0]["emocion"] == "miedo"
+    assert not (tmp_path / "observaciones" / "2026-12.jsonl").exists()
 
 
 def test_si_fallan_todas_las_fuentes_el_job_lo_dice(tmp_path, monkeypatch):

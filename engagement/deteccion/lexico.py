@@ -23,6 +23,7 @@ PATRONES: dict[str, list[tuple[str, float]]] = {
         (r"\bsin (agua|luz|gas|respuesta|servicio)\b", 0.4),
         (r"\b(\d+|dos|tres|cuatro|cinco|seis|siete|ocho|varios|varias) (dias|semanas|meses) sin\b", 0.6),
         (r"\b(indignacion|hartazgo)\b", 1.0),
+        (r"\b(exig\w+|reclam\w+|piden) (justicia|respuestas?|seguridad|agua|luz|servicios?|atencion|soluciones?)\b", 1.0),
         (r"\b(exigen|reclaman|denuncian|protestan|bloquean|molestia)\b", 0.8),
     ],
     "miedo": [
@@ -39,6 +40,7 @@ PATRONES: dict[str, list[tuple[str, float]]] = {
         (r"\b(insegur[oa]s?|inseguridad)\b", 0.5),
         (r"\b(y si|que tal si)\b", 0.3),
         (r"\b(temen|alerta|alertan|emergencia|evacuan|amenaza\w*)\b", 0.6),
+        (r"\b(preocupacion|inquietud|zozobra)\b", 1.0),
     ],
     "antipatia": [
         (r"\b(no los soporto|no las soporto|los odio|las odio|odio a)\b", 1.3),
@@ -73,9 +75,9 @@ DETERMINANTES = r"(?:los|las|esos|esas|estos|estas|unos|unas|el|la|ese|esa)"
 PATRONES_EN: dict[str, list[tuple[str, float]]] = {
     "furia": [
         (r"\b(furious|outraged|outrage|enraged|livid|fed up|sick and tired)\b", 1.1),
-        (r"\b(angry|anger|rage|fury|mad at)\b", 1.0),
+        (r"\b(angry|anger|(?<!road )rage|fury|mad at)\b", 1.0),
         (r"\b(unacceptable|disgraceful|shameful|ridiculous|a joke)\b", 1.0),
-        (r"\bdemands? (answers|action|justice|accountability)\b", 0.9),
+        (r"\bdemand(s|ing)? (answers|action|justice|accountability)\b", 1.0),
         (r"\benough is enough\b", 0.9),
         (r"\b(incompetent|corrupt|useless)\b", 0.9),
         (r"\b(still no|no response|nobody (cares|answers|responds)|ignored)\b", 0.8),

@@ -46,8 +46,12 @@ def a_registro(it: Item, analizador: Analizador, ahora: datetime) -> dict:
         "registros": a["registros"],
     }
     if it.fuente_tipo == "noticia":
-        r.update(titulo=it.titulo, url=it.url, objetivos=a["objetivos"], consulta=it.consulta,
-                 resolutivo=resolutivo(it.titulo, idioma))
+        # El titular se guarda siempre (permite reprocesar cuando mejore el léxico). La liga, los
+        # objetivos y la consulta sólo cuando el titular se va a mostrar: con emoción o resolutivo.
+        res = resolutivo(it.titulo, idioma)
+        r["titulo"] = it.titulo
+        if a["registros"] or res > 0:
+            r.update(url=it.url, objetivos=a["objetivos"], consulta=it.consulta, resolutivo=res)
     return r
 
 

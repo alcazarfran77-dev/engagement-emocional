@@ -26,13 +26,15 @@ TAXONOMIA: dict[str, dict[str, dict[str, list[K]]]] = {
         "Agua": {
             "es": ["sin agua", "falta de agua", "escasez de agua", "desabasto de agua", "corte de agua", "pipas?",
                    "tandeo", r"fugas? de agua", "suministro de agua", "agua potable", "conagua", "sacmex",
-                   r"(exigen|piden|reclaman) agua", "servicio de agua", ("agua", 0.5)],
+                   r"(exigen|piden|reclaman) agua", "servicio de agua", ("agua", 0.75)],
             "en": ["water outage", "water shortage", "water main", "no water", "boil water", "water supply",
-                   "drinking water", ("water", 0.5)],
+                   "drinking water", ("water", 0.75)],
         },
         "Electricidad": {
-            "es": [r"apagon\w*", "sin luz", "cfe", "corte de luz", "electricidad", "energia electrica", "tarifas? de luz"],
-            "en": ["power outages?", "blackouts?", "without power", "electricity", "power grid", "utility bills?"],
+            "es": [r"apagon\w*", "sin luz", "cfe", r"cortes? de (luz|energia)", "electricidad", "energia electrica",
+                   "tarifas? de luz"],
+            "en": ["power outages?", "blackouts?", "without power", "electricity", "power grid", "utility bills?",
+                   r"power (cuts|lines?|bills?)"],
         },
         "Gas": {
             "es": ["gas lp", "gas natural", r"cilindros? de gas", "fugas? de gas", "precio del gas"],
@@ -49,8 +51,10 @@ TAXONOMIA: dict[str, dict[str, dict[str, list[K]]]] = {
     },
     "Seguridad": {
         "Robos y delitos": {
-            "es": [r"robo\w*", r"asalt\w*", r"extorsion\w*", r"delincuen\w*", r"secuestr\w*", "fraudes?"],
-            "en": [r"robber\w*", "theft", r"burglar\w*", r"carjack\w*", "fraud", r"scams?", r"kidnap\w*"],
+            "es": ["inseguridad", r"delitos?", r"robo\w*", r"asalt\w*", r"extorsion\w*", r"delincuen\w*",
+                   r"secuestr\w*", "fraudes?", r"estafas?"],
+            "en": [r"crimes?", "insecurity", r"robber\w*", "theft", r"burglar\w*", r"carjack\w*", "fraud", r"scams?",
+                   r"kidnap\w*"],
         },
         "Violencia": {
             "es": [r"homicidios?", r"asesina\w*", r"balacera\w*", "violencia", "ataque armado", r"enfrentamientos?",
@@ -62,8 +66,8 @@ TAXONOMIA: dict[str, dict[str, dict[str, list[K]]]] = {
             "en": [r"missing (person|people|child|children|girl|boy|woman|man)\w*", "disappeared"],
         },
         "Policía y justicia": {
-            "es": [r"policias?", "fiscalia", r"detenid\w*", "impunidad", r"juez\w*", "guardia nacional"],
-            "en": ["police", "officers?", r"arrest\w*", "court", "judge", r"prosecutors?", "sheriff"],
+            "es": [r"policias?", "fiscalia", r"detenid\w*", "impunidad", r"juez\w*", "guardia nacional", "justicia"],
+            "en": ["police", "officers?", r"arrest\w*", "court", "judge", r"prosecutors?", "sheriff", "justice"],
         },
     },
     "Salud": {
@@ -93,8 +97,10 @@ TAXONOMIA: dict[str, dict[str, dict[str, list[K]]]] = {
             "en": [r"layoffs?", "unemployment", "jobs report", "wages?", r"strikes?", "workers"],
         },
         "Vivienda y rentas": {
-            "es": ["rentas?", "vivienda", r"desalojos?", "gentrificacion", r"hipotecas?", "infonavit"],
-            "en": ["rent", "rents", "housing", r"evictions?", r"mortgages?", r"homeless\w*", "landlords?"],
+            "es": ["rentas?", r"alquiler\w*", "arrendamiento", "vivienda", r"desalojos?", "gentrificacion", r"hipotecas?",
+                   "infonavit"],
+            "en": ["rent", "rents", r"renters?", r"rentals?", r"apartments?", "housing", r"evictions?", r"mortgages?",
+                   r"homeless\w*", "landlords?"],
         },
         "Impuestos y aranceles": {
             "es": [r"impuestos?", "sat", r"arancel\w*", "iva"],
@@ -136,8 +142,9 @@ TAXONOMIA: dict[str, dict[str, dict[str, list[K]]]] = {
     },
     "Movilidad": {
         "Transporte público": {
-            "es": ["metro", "metrobus", "transporte publico", r"microbus\w*", "tren", "pasaje", "camiones"],
-            "en": ["subway", "transit", "bus", "buses", r"trains?", "amtrak", r"fares?"],
+            "es": ["metro", "metrobus", "transporte publico", "transporte", r"microbus\w*", r"autobus\w*", "tren",
+                   "pasaje", "camiones", "movilidad"],
+            "en": ["subway", "transit", "bus", "buses", r"trains?", "amtrak", r"fares?", "public transportation"],
         },
         "Tráfico y vialidades": {
             "es": ["trafico", r"congestion\w*", r"vialidad\w*", "obras viales", r"carreteras?", r"casetas?"],
@@ -216,7 +223,7 @@ def _compilar():
 class Categorizador:
     """Elige el subtema con más evidencia léxica; el tema es su padre."""
 
-    def __init__(self, minimo: float = 1.0):
+    def __init__(self, minimo: float = 0.75):
         self.minimo = minimo
         self._reglas = _compilar()
 

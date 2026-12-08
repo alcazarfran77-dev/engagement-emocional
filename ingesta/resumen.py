@@ -36,7 +36,7 @@ def _vacio():
 
 
 def _titular(o: dict) -> dict:
-    return {"titulo": o["titulo"], "url": o["url"], "fuente": o["fuente"], "pais": o["pais"], "fecha": _dia(o["fecha_pub"]),
+    return {"titulo": o["titulo"], "url": o.get("url"), "fuente": o["fuente"], "pais": o["pais"], "fecha": _dia(o["fecha_pub"]),
             "emociones": {r["emocion"]: r["intensidad"] for r in o["registros"]}}
 
 
@@ -91,11 +91,15 @@ def generar_resumen(obs: list[dict], ahora: datetime, dias: int, corrida: dict) 
                 nec = NEC[emo_dom]
                 puntajes_a, puntajes_b = [], []
                 for o in noticias:
+                    if not o.get("url"):
+                        continue  # sólo titulares que se pueden enlazar
                     activacion = max(o["emociones"].values())
                     cand = Candidato(o["id"], o["titulo"], {nec: o.get("resolutivo", 0.0)}, 0.5, activacion, o["subtema"])
                     puntajes_a.append((puntuar(cand, nec, 1.0, PesosRanking(desarrollo=0.0)), o))
                     puntajes_b.append((reacciones(activacion, activacion), o))
-                a_sirve = [dict(_titular(o), puntaje=round(s, 3)) for s, o in sorted(puntajes_a, key=lambda x: -x[0])[:3] if s > 0]
+                # A sólo muestra lo que tiene alguna evidencia de ayudar a actuar o verificar
+                a_sirve = [dict(_titular(o), puntaje=round(s, 3)) for s, o in sorted(puntajes_a, key=lambda x: -x[0])
+                           if s > 0 and o.get("resolutivo", 0) > 0][:3]
                 b_sirve = [dict(_titular(o), puntaje=round(s, 3)) for s, o in sorted(puntajes_b, key=lambda x: -x[0])[:3]]
             lista.append({
                 "subtema": v["subtema"],

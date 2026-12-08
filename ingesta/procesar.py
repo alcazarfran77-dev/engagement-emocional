@@ -96,14 +96,16 @@ class Analizador:
 
 # --- Proxy léxico de "contenido que resuelve" (hasta que exista el modelo de uplift) ----------
 RESOLUTIVO = {
-    "es": re.compile(r"\b(como|guia|que hacer|pasos|requisitos|calendario|horarios?|donde|apoyos?|aviso|"
-                     r"recomendaciones|consejos|verifica\w*|desmient\w*|aclara\w*|te decimos|lo que debes saber)\b"),
-    "en": re.compile(r"\b(how to|what to know|guide|tips|where to|steps|resources|help|explainer|fact check\w*|"
+    # en español se busca sobre el texto con acentos: "cómo" interrogativo no es "como" comparativo
+    "es": re.compile(r"(?:¿\s*como\b|\bcómo\b|\bguía\b|\bqué hacer\b|\bpasos\b|\brequisitos\b|\bcalendario\b|"
+                     r"\bhorarios?\b|\bdónde\b|\bapoyos?\b|\baviso\b|\brecomendaciones\b|\bconsejos\b|"
+                     r"\bverific\w+|\bdesmient\w+|\baclara\w*|\bte decimos\b|\blo que debes saber\b)"),
+    "en": re.compile(r"\b(how to|what to know|guide|tips|where to|steps|resources|explainer|fact check\w*|"
                      r"clarif\w*|recommend\w*|what you need)\b"),
 }
 
 
 def resolutivo(texto: str, idioma: str) -> float:
     """0..0.9: cuánto se parece el texto a un contenido que ayuda a actuar o a verificar."""
-    n = len(RESOLUTIVO.get(idioma, RESOLUTIVO["es"]).findall(normalizar(texto)))
+    n = len(RESOLUTIVO.get(idioma, RESOLUTIVO["es"]).findall(texto.lower()))
     return round(min(0.9, 1 - pow(2.718281828, -0.9 * n)), 3)

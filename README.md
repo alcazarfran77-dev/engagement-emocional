@@ -17,11 +17,35 @@ El núcleo sólo necesita Python 3.10+ y numpy. Funciona en GitHub Codespaces o 
 pip install numpy pytest          # fastapi httpx si quieres la API
 python demo_rosa.py               # Rosa de punta a punta
 python simular.py                 # A, Híbrida y B · 600 agentes · 12 semanas
-python -m pytest                  # 39 pruebas
+python -m pytest                  # 58 pruebas
 uvicorn engagement.api:app        # API (requiere fastapi y uvicorn)
 ```
 
 `simular.py` acepta `--agentes`, `--semanas`, `--tope`, `--peso-malestar`, `--habituacion`, `--sin-escalera` y `--salida`. Escribe `resultados_semanales.csv` y `reporte_horizonte.md`.
+
+## Ingesta automática y observatorio
+
+Un job de GitHub Actions (`.github/workflows/ingesta.yml`) corre todos los días a las 6:47 a.m. de Ciudad de México:
+
+1. Recolecta titulares de Google News (México en español; Estados Unidos en inglés y en español), la portada y 12 consultas temáticas por edición, más las publicaciones nuevas de foros públicos de Reddit.
+2. Detecta furia, miedo y antipatía con el detector bilingüe y categoriza **cada emoción** por tema y subtema con las oraciones donde aparece. En el mensaje de Rosa: furia → Servicios públicos / Agua; miedo → Salud / Calidad del agua; antipatía → Convivencia / Conflictos vecinales.
+3. Guarda un archivo comprimido por día en `data/observaciones/` y regenera `data/resumen.json` (últimos 30 días) y `data/ultima_corrida.json`.
+4. Hace commit de los datos al repositorio.
+
+El panel `index.html` lee `data/resumen.json`. Con GitHub Pages activado queda en `https://alcazarfran77-dev.github.io/engagement-emocional/`.
+
+| Para | Haz esto |
+|---|---|
+| Activar el panel | Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` |
+| Correrlo a mano | Actions → Ingesta diaria → Run workflow |
+| Que entren los foros | Crea un app tipo *script* en reddit.com/prefs/apps y agrega los secretos `REDDIT_CLIENT_ID` y `REDDIT_CLIENT_SECRET` en Settings → Secrets and variables → Actions. Sin ellos Reddit responde 429 desde la nube |
+| Cambiar fuentes o consultas | Edita `config/fuentes.json` |
+| Cambiar temas y subtemas | Edita `ingesta/taxonomia.py` (claves en español e inglés por subtema) |
+| Re-analizar lo guardado tras mejorar el léxico | `python -m ingesta.reprocesar --datos data` |
+
+**Privacidad.** De las noticias se guarda el titular, el medio y lo derivado; la liga sólo si el titular se muestra (tiene emoción o es contenido que ayuda). De los foros sólo lo derivado (emociones, tema, subtema, subreddit, fecha): ni texto, ni título, ni liga, ni usuario. Los días fuera de la retención (12 meses) se borran.
+
+**Primera corrida (8 dic 2026).** 3 069 titulares recolectados, 2 408 nuevos, 58 con alguna emoción (2.4%). El detector léxico es conservador con titulares periodísticos; el siguiente paso natural es cambiarlo por `DetectorPysentimiento` en el job.
 
 ## Laboratorio en el navegador
 
@@ -50,7 +74,11 @@ simulador/                  fuera del paquete de producción
   catalogo.py               contenido sintético con valores verdaderos y predichos
   politica_b.py             la política que maximiza
   motor.py                  agentes con habituación, malestar, abandono y desarrollo
-tests/                      39 pruebas
+ingesta/                    recolector, taxonomía, análisis por emoción, almacén, resumen, job
+config/fuentes.json         fuentes y consultas del job
+data/                       lo escribe el job (no se edita a mano)
+index.html                  panel del observatorio
+tests/                      58 pruebas
 demo_rosa.py · simular.py
 ```
 

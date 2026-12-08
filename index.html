@@ -235,7 +235,7 @@ function objetivos() {
 
 function fuentes() {
   const e = (C && C.estado) || [];
-  $("fu").innerHTML = e.length ? `<thead><tr><th>Fuente</th><th>Estado</th><th>Textos</th></tr></thead><tbody>${e.map(x => `<tr><td>${esc(x.fuente)}</td><td class="${x.ok ? "ok" : "er"}">${x.ok ? "✓ bien" : "✕ " + esc((x.error || "").slice(0, 70))}</td><td class="num">${fmt(x.items)}</td></tr>`).join("")}</tbody>` : `<tbody><tr><td class="vacio">Sin detalle de fuentes.</td></tr></tbody>`;
+  $("fu").innerHTML = e.length ? `<thead><tr><th>Fuente</th><th>Estado</th><th>Textos</th></tr></thead><tbody>${e.map(x => `<tr><td>${esc(x.fuente)}</td><td class="${x.ok ? "ok" : "er"}">${x.ok ? "✓ bien" : "✕ " + esc((x.error || "").replace(/^https?:\/\/\S+?:\s+/, "").slice(0, 60))}</td><td class="num">${fmt(x.items)}</td></tr>`).join("")}</tbody>` : `<tbody><tr><td class="vacio">Sin detalle de fuentes.</td></tr></tbody>`;
 }
 
 function cargar(r, c) {
