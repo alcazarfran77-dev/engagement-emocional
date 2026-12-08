@@ -71,26 +71,30 @@ class Analizador:
     def analizar(self, texto: str, idioma: str | None = None) -> Analisis:
         return self.analizar_lote([(texto, idioma or detectar_idioma(texto))])[0]
 
-    def analizar_lote(self, entradas: list[tuple[str, str]]) -> list[Analisis]:
-        """``entradas``: (texto, idioma). Agrupa por idioma, corre el detector una vez por idioma
-        sobre textos y oraciones, y luego categoriza cada emoción."""
+    def analizar_lote(self, entradas: list[tuple[str, str]], max_oraciones: int = 8) -> list[Analisis]:
+        """``entradas``: (texto, idioma). Agrupa por idioma y corre el detector en dos pasadas:
+        primero sobre los textos completos y después, sólo para los que traen alguna emoción y
+        tienen varias oraciones, sobre sus oraciones (para saber de qué habla cada emoción).
+        Así el costo del modelo no se multiplica por el número de oraciones de cada texto."""
         resultados: list[Analisis | None] = [None] * len(entradas)
         por_idioma: dict[str, list[int]] = {}
         for i, (_, idioma) in enumerate(entradas):
             por_idioma.setdefault(idioma, []).append(i)
         for idioma, indices in por_idioma.items():
-            lote, mapa = [], []
-            for i in indices:
-                texto = entradas[i][0]
-                partes = oraciones(texto)
-                mapa.append((i, len(lote), partes if len(partes) > 1 else []))
-                lote.append(texto)
-                lote.extend(partes if len(partes) > 1 else [])
-            dets = self.detector.detectar_lote(lote, idioma)
-            for i, pos, partes in mapa:
-                rt = dets[pos]
-                por_oracion = list(zip(partes, dets[pos + 1: pos + 1 + len(partes)]))
-                resultados[i] = self._armar(entradas[i][0], idioma, rt, por_oracion)
+            globales = self.detector.detectar_lote([entradas[i][0] for i in indices], idioma)
+            partes = {i: oraciones(entradas[i][0])[:max_oraciones] for i in indices}
+            con_emocion = [i for i, rt in zip(indices, globales)
+                           if len(partes[i]) > 1 and max(rt.probs.values()) >= self.umbral]
+            lote = [o for i in con_emocion for o in partes[i]]
+            dets = self.detector.detectar_lote(lote, idioma) if lote else []
+            por_oracion: dict[int, list] = {}
+            pos = 0
+            for i in con_emocion:
+                n = len(partes[i])
+                por_oracion[i] = list(zip(partes[i], dets[pos:pos + n]))
+                pos += n
+            for i, rt in zip(indices, globales):
+                resultados[i] = self._armar(entradas[i][0], idioma, rt, por_oracion.get(i, []))
         return resultados  # type: ignore[return-value]
 
     def _armar(self, texto, idioma, rt, por_oracion) -> Analisis:

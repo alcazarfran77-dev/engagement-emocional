@@ -132,3 +132,18 @@ def test_metricas_y_consenso():
     et = {"a": {"x": {"e": ["furia"]}}, "b": {"x": {"e": []}}, "c": {"x": {"omitido": True}}}
     assert consenso(et, "x")["e"] == ["furia"]      # empate 1 a 1: cuenta como positivo
     assert consenso({"a": {"x": {"omitido": True}}}, "x") is None
+
+
+def test_idiomas_fuera_de_es_en_no_llegan_al_modelo():
+    from ingesta.job import analizar_items
+    from ingesta.procesar import Analizador
+    from ingesta.recolector import Item
+
+    def estricta(task, lang):
+        assert lang in ("es", "en"), lang
+        return Falso(task, lang)
+
+    det = DetectorPysentimiento(fabrica=estricta)
+    it = Item("x", "foro", "Mastodon", "MX", "ja", "", "日本語のテキスト", None, "2026-12-08T10:00:00+00:00")
+    r = analizar_items([it], Analizador(det), {"pysentimiento": det}, "pysentimiento", ["2026-12-08T18:00:00+00:00"])
+    assert r[0]["idioma"] in ("es", "en")

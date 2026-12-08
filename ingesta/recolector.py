@@ -183,6 +183,8 @@ def parsear_mastodon(cuerpo: bytes, pais: str, idioma: str, instancia: str) -> l
         st = st.get("reblog") or st
         if st.get("sensitive") or st.get("visibility") not in (None, "public"):
             continue
+        if st.get("language") and st["language"] != idioma:
+            continue  # los hashtags son internacionales: sólo el idioma de la consulta
         texto = _limpiar(st.get("content", ""))[:2000]
         if not texto:
             continue
@@ -191,7 +193,7 @@ def parsear_mastodon(cuerpo: bytes, pais: str, idioma: str, instancia: str) -> l
         except ValueError:
             fecha = None
         items.append(Item(_id("mastodon", st.get("uri") or st.get("id", "")), "foro", "Mastodon", pais,
-                          st.get("language") or idioma, "", texto, None, _iso(fecha)))
+                          idioma, "", texto, None, _iso(fecha)))
     return items
 
 
@@ -202,13 +204,22 @@ def recolectar(config: dict, obtener: Obtener = obtener_http, credenciales: dict
     pausa = config.get("pausa_segundos", 1.0) if pausa is None else pausa
     items: list[Item] = []
     estado: list[dict] = []
+    fallos: dict[str, int] = {}
 
     def registrar(nombre, f):
+        # Si una familia de fuentes (google-news, bluesky, mastodon, reddit) falla dos veces seguidas,
+        # se omite el resto en esta corrida: evita minutos de reintentos contra un servicio caído.
+        familia = nombre.split()[0]
+        if fallos.get(familia, 0) >= 2:
+            estado.append({"fuente": nombre, "ok": False, "items": 0, "error": "omitida: la fuente falló dos veces seguidas"})
+            return
         try:
             nuevos = f()
             items.extend(nuevos)
+            fallos[familia] = 0
             estado.append({"fuente": nombre, "ok": True, "items": len(nuevos)})
         except Exception as e:  # noqa: BLE001
+            fallos[familia] = fallos.get(familia, 0) + 1
             estado.append({"fuente": nombre, "ok": False, "items": 0, "error": str(e)[:200]})
         if pausa:
             time.sleep(pausa)

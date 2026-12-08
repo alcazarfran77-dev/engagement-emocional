@@ -74,6 +74,7 @@ def test_parsea_bluesky_y_mastodon_sin_autores_ni_contenido_sensible():
     assert len(b) == 1 and b[0].fuente == "Bluesky" and "ficticio" not in b[0].texto   # el etiquetado adulto se descarta
     m = parsear_mastodon((FIX / "mastodon_mexico.json").read_bytes(), "MX", "es", "mastodon.social")
     assert len(m) == 1 and m[0].texto.startswith("Los vecinos que no cooperan")         # el sensible se descarta
+    assert parsear_mastodon((FIX / "mastodon_mexico.json").read_bytes(), "US", "en", "mastodon.social") == []
     u = url_bluesky("agua CDMX", "es", "2026-12-07T18:00:00Z", 100)
     assert u.startswith("https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?") and "lang=es" in u
 

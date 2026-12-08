@@ -38,6 +38,8 @@ from .procesar import Analisis, Analizador, resolutivo
 from .recolector import Item, obtener_http, recolectar
 from .resumen import generar_resumen
 
+IDIOMAS = ("es", "en")
+
 
 def _iso(dt: datetime) -> str:
     return dt.astimezone(timezone.utc).replace(microsecond=0).isoformat()
@@ -92,7 +94,9 @@ def analizar_items(items: list[Item], analizador: Analizador, detectores: dict, 
                    fechas_ingesta: list[str]) -> list[dict]:
     if not items:
         return []
-    entradas = [(it.texto, detectar_idioma(it.texto, por_defecto=it.idioma)) for it in items]
+    # sólo español e inglés: es lo que cubren el léxico, la taxonomía y los modelos
+    entradas = [(it.texto, detectar_idioma(it.texto, por_defecto=it.idioma if it.idioma in IDIOMAS else "es"))
+                for it in items]
     analisis = analizador.analizar_lote(entradas)
     otros = {n: puntajes_lote(d, entradas) for n, d in detectores.items() if n != principal}
     return [construir_registro(it, entradas[i][1], analisis[i], {n: otros[n][i] for n in otros}, principal,
