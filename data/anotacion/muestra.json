@@ -1,0 +1,2469 @@
+{
+ "n": 300,
+ "umbral_estratos": 0.5,
+ "detectores": [
+  "lexico",
+  "pysentimiento"
+ ],
+ "estratos": [
+  {
+   "idioma": "en",
+   "estrato": "L+M+",
+   "N": 6,
+   "n": 6,
+   "peso": 1.0
+  },
+  {
+   "idioma": "en",
+   "estrato": "L+M-",
+   "N": 18,
+   "n": 18,
+   "peso": 1.0
+  },
+  {
+   "idioma": "en",
+   "estrato": "L-M+",
+   "N": 211,
+   "n": 30,
+   "peso": 7.0333
+  },
+  {
+   "idioma": "en",
+   "estrato": "L-M-",
+   "N": 1086,
+   "n": 96,
+   "peso": 11.3125
+  },
+  {
+   "idioma": "es",
+   "estrato": "L+M+",
+   "N": 6,
+   "n": 6,
+   "peso": 1.0
+  },
+  {
+   "idioma": "es",
+   "estrato": "L+M-",
+   "N": 28,
+   "n": 28,
+   "peso": 1.0
+  },
+  {
+   "idioma": "es",
+   "estrato": "L-M+",
+   "N": 18,
+   "n": 18,
+   "peso": 1.0
+  },
+  {
+   "idioma": "es",
+   "estrato": "L-M-",
+   "N": 1292,
+   "n": 98,
+   "peso": 13.1837
+  }
+ ],
+ "items": [
+  {
+   "id": "78da72fef3dc5977",
+   "titulo": "The Olympics’ good-governance hypocrisy just reached a new low",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Zeus Files",
+   "peso": 7.0333
+  },
+  {
+   "id": "cc3964b7efec316f",
+   "titulo": "Protestan por agresión a menor en RUTA y exigen personal capacitado",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "e-consulta.com",
+   "peso": 1.0
+  },
+  {
+   "id": "22ddf849f87125bc",
+   "titulo": "Why a school expansion matters for Jackson residents",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Clarion-Ledger",
+   "peso": 11.3125
+  },
+  {
+   "id": "5a2dde8940273c32",
+   "titulo": "Mississippi man pleads guilty to traveling to Oregon to commit sex crime with minor",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WJTV",
+   "peso": 11.3125
+  },
+  {
+   "id": "fe6e8ad9fa4557b1",
+   "titulo": "Atlixco apoya a migrantes; Ariadna Ayala impulsa Jornada Integral de Servicios",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Primera Plana Puebla",
+   "peso": 13.1837
+  },
+  {
+   "id": "3040f7a338b1b2d4",
+   "titulo": "CAIR-Chicago calls for hate crime probe after threat against mosque in Urbana, Illinois",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "ABC7 Chicago",
+   "peso": 1.0
+  },
+  {
+   "id": "978c98cd9604797e",
+   "titulo": "El temor a perder sus derechos inquieta a los migrantes en España",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Diario El Día de La Plata",
+   "peso": 1.0
+  },
+  {
+   "id": "47d35c0bd091a293",
+   "titulo": "Inseguridad aleja rutas de transporte de carga en Puebla: robos aumentan hasta un 150%. Esta es la nueva zona de peligro",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Azteca Puebla",
+   "peso": 1.0
+  },
+  {
+   "id": "4c967616d3c7a301",
+   "titulo": "Nicolás Maduro: ONG lo vincula a red de corrupción en 73 países",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Cadena Noticias",
+   "peso": 13.1837
+  },
+  {
+   "id": "a91ba56fc24c6a20",
+   "titulo": "Corrupción: un fenómeno complejo",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Parabolica.mx",
+   "peso": 13.1837
+  },
+  {
+   "id": "611b7f561628b6bd",
+   "titulo": "Graphic Packaging Holding Company: precio objetivo a 12 meses sube a $12.49; potencial subida del 9%",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "TradingView",
+   "peso": 13.1837
+  },
+  {
+   "id": "eb311b464bebf8a9",
+   "titulo": "La rupia india sube ante la caída de los precios del petróleo, a la espera de la decisión de política monetaria de la Fed",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "www.tmgm.com",
+   "peso": 13.1837
+  },
+  {
+   "id": "8b896d80afd94fdb",
+   "titulo": "Morena exige destitución de la secretaria de Seguridad de Irapuato por violencia",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Periódico Correo",
+   "peso": 13.1837
+  },
+  {
+   "id": "5a0cb659b9be7dc1",
+   "titulo": "Chicago-area hospitals rank among best for maternity care by U.S. News & World Report",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "NBC 5 Chicago",
+   "peso": 11.3125
+  },
+  {
+   "id": "84828c7601de2f98",
+   "titulo": "Jury ends first full day of deliberations in Sheng Thao corruption trial without verdict",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "NBC Bay Area",
+   "peso": 11.3125
+  },
+  {
+   "id": "9b2ccaefe33358e9",
+   "titulo": "Conmemoran atención a migrantes",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Diario de Chiapas",
+   "peso": 13.1837
+  },
+  {
+   "id": "e4fdc9ee15b49fed",
+   "titulo": "Vecinos de Malvas en Irapuato exigen seguridad y rehabilitación en acceso al Parque Industrial Apolo",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Periódico AM",
+   "peso": 1.0
+  },
+  {
+   "id": "c22b2b9ecf9260f3",
+   "titulo": "Village road 'like a river' as flooding 'gets worse'",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "BBC",
+   "peso": 11.3125
+  },
+  {
+   "id": "28dee3242458263d",
+   "titulo": "Chedraui: precios del Martimiércoles del 8 y 9 aún no verificados",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Novedades de Campeche",
+   "peso": 13.1837
+  },
+  {
+   "id": "904a11213f6843f1",
+   "titulo": "Protestan vecinos de Rosarito por más de 7 días sin luz y recibos de hasta 23 mil pesos",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "VerazInforma.com",
+   "peso": 1.0
+  },
+  {
+   "id": "fc981181495b51af",
+   "titulo": "Denuncian que Nicolás Maduro y Cilia Flores lideraron una red de corrupción de más de 36.000 millones de dólares",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Clarin.com",
+   "peso": 13.1837
+  },
+  {
+   "id": "bd8a03322a6fca29",
+   "titulo": "Rescatan a hombre y su mascota atrapados por las inundaciones",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Telemundo",
+   "peso": 13.1837
+  },
+  {
+   "id": "68513b0db98d3435",
+   "titulo": "Relentless atmospheric river storms target Pacific Northwest with flooding rain, heavy snow and strong winds",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "FOX Weather",
+   "peso": 7.0333
+  },
+  {
+   "id": "e655be184148ddb4",
+   "titulo": "Ley de Ingresos de León: nuevos costos en Hospital Veterinario y contratación policial",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Periódico AM",
+   "peso": 13.1837
+  },
+  {
+   "id": "9cc5c3f8098c2cd9",
+   "titulo": "Russian attack causes large-scale power outage in Dnipropetrovsk region",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Ukrinform",
+   "peso": 7.0333
+  },
+  {
+   "id": "11c3839b9a8d36f3",
+   "titulo": "French billionaire offered a handshake. Watch what happened next",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Sarasota Herald-Tribune",
+   "peso": 11.3125
+  },
+  {
+   "id": "96fc56f81415408d",
+   "titulo": "Manning Family Children's Opens First Hospital-Attached Children's Museum",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "American Hospital Association",
+   "peso": 11.3125
+  },
+  {
+   "id": "d31a52b0f3ee4bbc",
+   "titulo": "¡Ocho días a oscuras! Vecinos de Playas de Rosarito exigen respuesta por falta de luz",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "TV Azteca Baja California",
+   "peso": 1.0
+  },
+  {
+   "id": "2369142a116269d4",
+   "titulo": "Stifel inicia la cobertura de Snap con «mantener» y fija un precio objetivo de $5",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "TradingView",
+   "peso": 13.1837
+  },
+  {
+   "id": "50736dcf09bbc8b6",
+   "titulo": "ABQ RIDE Expands Service Along San Mateo Corridor Beginning Dec. 12",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "96.3 KKOB",
+   "peso": 11.3125
+  },
+  {
+   "id": "6d9b1d632b718d9e",
+   "titulo": "Vecinos de Nuevo Amanecer bloquean Colosio por falta de agua y electricidad",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Sol de Nayarit",
+   "peso": 1.0
+  },
+  {
+   "id": "6ca858e560f5c710",
+   "titulo": "These Fresno Co. leaders bet big on Measure S sales tax. Their neighbors resoundingly said \"No.\"",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The San Joaquin Valley Sun",
+   "peso": 11.3125
+  },
+  {
+   "id": "27cbbbf7a5d1cdca",
+   "titulo": "🚧 ¿Los vecinos tienen que pagar por las fugas que la autoridad no atiende?⁣ ⁣ En la colonia Ismael García, en Progreso, una fuga sobre la calle 62 entre 29 y 27 ya provoca baches. Ante la falta de solución, los habitantes han comprado cemento y tuberías",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Instagram",
+   "peso": 1.0
+  },
+  {
+   "id": "63636eed9465a61b",
+   "titulo": "A Swiss first: Basel children’s hospital deploys Microsoft Dragon Copilot to give clinicians more time with young patients",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Microsoft Source",
+   "peso": 11.3125
+  },
+  {
+   "id": "80dfcad1cbbeebc5",
+   "titulo": "Indian Woman Jailed In UK Murder Case Faces Deportation",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Rediff.com",
+   "peso": 11.3125
+  },
+  {
+   "id": "cad399de6a0fe5ff",
+   "titulo": "Exigen justicia para Valeria vecinos de los Héroes y madres de familia donde la menor estudiaba la primaria",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Acento 21",
+   "peso": 1.0
+  },
+  {
+   "id": "580e54ec807f9d7e",
+   "titulo": "Seminole, Volusia flood victims can now apply for FEMA disaster aid",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WKMG",
+   "peso": 11.3125
+  },
+  {
+   "id": "72d199b0c9eadaaf",
+   "titulo": "VOX exige a Moriyón más policías en las calles ante las quejas vecinales por la inseguridad en Gijón",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Gijón Radio TV",
+   "peso": 13.1837
+  },
+  {
+   "id": "c5a5ec1622dcf9a4",
+   "titulo": "Rescued seal pup 'Kittle' recovering after wandering through San Rafael neighborhood, golf course",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "ABC7 Bay Area",
+   "peso": 11.3125
+  },
+  {
+   "id": "cd7c7725381628c0",
+   "titulo": "Capitol Hill Hate Crime Arrest in Alleged Trans Women Attack",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Gayety",
+   "peso": 1.0
+  },
+  {
+   "id": "7813ab99d43e2080",
+   "titulo": "Supreme Court will not review case of Illinois political leader convicted of corruption",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "PBS",
+   "peso": 11.3125
+  },
+  {
+   "id": "df2f8798ebf7d3ce",
+   "titulo": "‘The Murder of JonBenet Ramsey’ and 6 More Shows to Watch on TV This Week",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The New York Times",
+   "peso": 11.3125
+  },
+  {
+   "id": "91237e7b01bbe497",
+   "titulo": "Guanajuatenses Viven Preocupados por la Inseguridad y Bajos Salarios en el Estado",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "N+",
+   "peso": 1.0
+  },
+  {
+   "id": "429ff5a53dc7b925",
+   "titulo": "Gilbert home prices hold as market weakens",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "gilbertsunnews.com",
+   "peso": 11.3125
+  },
+  {
+   "id": "353dff9c3c0970b0",
+   "titulo": "El 73% de los hogares de seis países de América Latina y el Caribe sufre inseguridad alimentaria, según World Vision",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Diario Estrategia",
+   "peso": 13.1837
+  },
+  {
+   "id": "3b89afd6abbbd0a2",
+   "titulo": "Negligencia en hospital del IMSS provocó la muerte de cinco bebés en Durango: CNDH - Callejero",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Howl.Link",
+   "peso": 13.1837
+  },
+  {
+   "id": "fbae8a917f6499cb",
+   "titulo": "Así fue la bofetada que recibió un multimillonario francés que enfrenta un juicio por corrupción",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Telemundo",
+   "peso": 13.1837
+  },
+  {
+   "id": "bf03a02fe26cc648",
+   "titulo": "Rock Hill neighbors complain of strong odors near recycling plant",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WSOC TV",
+   "peso": 11.3125
+  },
+  {
+   "id": "770b5927fe9b8890",
+   "titulo": "JP Morgan mantiene a Ally Financial en «sobreponderar» y recorta su precio objetivo de $44 a $40",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "TradingView",
+   "peso": 13.1837
+  },
+  {
+   "id": "8f898c8627783f03",
+   "titulo": "Fab 40s neighbors plan traffic changes as holiday crowds return for Sacramento tradition",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "CBS News",
+   "peso": 11.3125
+  },
+  {
+   "id": "420ddc9b7643e867",
+   "titulo": "Springfield wants residents to report flooding problems",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Springfield News-Leader",
+   "peso": 7.0333
+  },
+  {
+   "id": "16fc0de8aa6e427e",
+   "titulo": "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Ars Technica",
+   "peso": 11.3125
+  },
+  {
+   "id": "7c300b7c9349b588",
+   "titulo": "As Buffalo mass shooter faces hate crime trial, a look at the history of the federal death penalty",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WKBW",
+   "peso": 1.0
+  },
+  {
+   "id": "b45de6869216fcf6",
+   "titulo": "Utah renters could lose generous apartment deals as construction slows across Salt Lake City",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Yahoo",
+   "peso": 11.3125
+  },
+  {
+   "id": "dd8015a1553b2e03",
+   "titulo": "Drones, asesinatos, heridos y miedo paralizan actividades en zonas de Guadalupe y Calvo",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Revista Espejo",
+   "peso": 1.0
+  },
+  {
+   "id": "e66236119970f272",
+   "titulo": "Cathedral Hill, San Francisco, CA",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "U.S. News Real Estate",
+   "peso": 11.3125
+  },
+  {
+   "id": "34b25d08bbed143f",
+   "titulo": "España: la incertidumbre crece entre los migrantes tras el avance del PP y Vox",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "France 24",
+   "peso": 13.1837
+  },
+  {
+   "id": "5fbe92d3a00f3223",
+   "titulo": "Kyiv authorities warned of risks of free public transportation and proposed targeted payments to city residents",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Цензор.НЕТ",
+   "peso": 7.0333
+  },
+  {
+   "id": "3fdf431ca21f3c97",
+   "titulo": "Layoffs hit Weiss Memorial Hospital, West Suburban Medical Center, both of which are closed",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "CBS News",
+   "peso": 11.3125
+  },
+  {
+   "id": "6857b7e5b16ba5bf",
+   "titulo": "Restoring Britain’s rainforests may be a natural flood defense",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "CNN",
+   "peso": 11.3125
+  },
+  {
+   "id": "1215a5ae248e211c",
+   "titulo": "Ajuste fiscal, inseguridad y pulso salarial tienen en alerta al sector transportador",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Nuevo Siglo",
+   "peso": 1.0
+  },
+  {
+   "id": "791bcedb8a281558",
+   "titulo": "Advierten riesgo de inundaciones en partes bajas de Tijuana",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Imparcial",
+   "peso": 13.1837
+  },
+  {
+   "id": "27797e0e8df56dca",
+   "titulo": "California Home Prices Climb in Bay Area Despite National Housing Slowdown",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "edhat",
+   "peso": 11.3125
+  },
+  {
+   "id": "0519c9ab90156053",
+   "titulo": "Mother of Henry Nowak’s killer detained as Government attempts to deport her",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "London Evening Standard",
+   "peso": 11.3125
+  },
+  {
+   "id": "bbb4d19124355647",
+   "titulo": "BART App Drops Carpool Parking in December Update",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "deeparrival.com",
+   "peso": 11.3125
+  },
+  {
+   "id": "07d8520d6f5032cc",
+   "titulo": "Mexicana se declara culpable en EU tras muerte de siete migrantes",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Diario de Morelos",
+   "peso": 13.1837
+  },
+  {
+   "id": "42f69d41b0c7e959",
+   "titulo": "Michigan football coaching search 2026: Candidates, hot board, names to watch from Wolverines insiders",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "CBS Sports",
+   "peso": 11.3125
+  },
+  {
+   "id": "f201822808f90e83",
+   "titulo": "Pintadas de protesta en el casco antiguo de Arcos: “Casas vacías, casas en ruina”",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Andalucía Información",
+   "peso": 13.1837
+  },
+  {
+   "id": "1eaa87ad4b3b203a",
+   "titulo": "Neighbors in north Charlotte say they want more security after rise in car break-ins",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WCNC",
+   "peso": 11.3125
+  },
+  {
+   "id": "9410db4e95d88f2d",
+   "titulo": "Damaging Winds Up To 60 MPH Knock Out Power In NY After Overnight Rainfall",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "DailyVoice.com",
+   "peso": 7.0333
+  },
+  {
+   "id": "dff55791d64f07ca",
+   "titulo": "Give the gift of peace of mind: How to choose the right backup power this winter season",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "KTVN",
+   "peso": 11.3125
+  },
+  {
+   "id": "34e50a8b6f5edc4c",
+   "titulo": "El temor a perder sus derechos inquieta a los migrantes en España",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Diario El Día de La Plata",
+   "peso": 1.0
+  },
+  {
+   "id": "da9befdaff915984",
+   "titulo": "Ribchester and Whalley residents fear more flooding devastation",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "BBC",
+   "peso": 1.0
+  },
+  {
+   "id": "b02b3821ae977fdd",
+   "titulo": "Semiconductor supply race, Used-car prices edge up, McCoy Ford prioritizes daily training",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "CBT News",
+   "peso": 11.3125
+  },
+  {
+   "id": "e8f48fd99a8e41fb",
+   "titulo": "Hong Kong Probes Hospital Data Breach as Cyber Safeguards Expand",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Health Data Management",
+   "peso": 7.0333
+  },
+  {
+   "id": "cf21074a1ad6f7d2",
+   "titulo": "Sherman Medical Center files for bankruptcy, puts historic hospital’s future in limbo",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WFAA",
+   "peso": 11.3125
+  },
+  {
+   "id": "4c951a8ea0b38252",
+   "titulo": "Leo Augsburger participará en una exhibición a beneficio del Hospital de Pediatría Dr. Fernando Barreyro",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "De la Tribuna TV",
+   "peso": 13.1837
+  },
+  {
+   "id": "1d7e34060153b7de",
+   "titulo": "GRAVE OLA DE INSEGURIDAD EN USHUAIA: UPSRA EXIGE MAYOR PROTECCIÓN PARA LOS VIGILADORES ANTE EL AUMENTO DE LOS ROBOS Y LA VIOLENCIA",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "La Voz del Vigilador",
+   "peso": 1.0
+  },
+  {
+   "id": "642000fe6cad5183",
+   "titulo": "Delaware County neighbors \"scared to death\" as 2025 gas leak remains unresolved",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "CBS News",
+   "peso": 1.0
+  },
+  {
+   "id": "8a30ad90125cd5c9",
+   "titulo": "SkyTrain service suspended across Metro Vancouver over police incident",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "CityNews Vancouver",
+   "peso": 7.0333
+  },
+  {
+   "id": "1cbf78d6d6c0f5d1",
+   "titulo": "Las inundaciones de El Niño afectan a Ecuador y Perú mientras crecen los riesgos de desplazamiento en América Latina",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "International Organization for Migration",
+   "peso": 13.1837
+  },
+  {
+   "id": "748af040abfaccca",
+   "titulo": "“Canelones se mueve seguro”: buscan implementar paradas a demanda en ómnibus",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "El Megáfono",
+   "peso": 13.1837
+  },
+  {
+   "id": "28dede8cc8179e14",
+   "titulo": "Revelan lo PRECIOS de los BOLETOS de Luis Miguel en el Estadio GNP Seguros 2027",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "MILENIO",
+   "peso": 13.1837
+  },
+  {
+   "id": "32b906226039b8f6",
+   "titulo": "Misioneras Scalabrinianas renuevan su compromiso con los migrantes y refugiados en Panamá",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Infobae",
+   "peso": 13.1837
+  },
+  {
+   "id": "1a382dee2b1d3ef7",
+   "titulo": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Washington Post",
+   "peso": 7.0333
+  },
+  {
+   "id": "164f9870c8905443",
+   "titulo": "El desgaste por los precios abusivos terminó pasando factura a Tulum con mil habitaciones de hotel cerradas y menos vuelos llegando a su aeropuerto, un golpe que obligó a bajar costos y estrenar nuevas tarifas para viajeros",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Imparcial",
+   "peso": 1.0
+  },
+  {
+   "id": "c57efff125860f9c",
+   "titulo": "Bellingham man charged with hate crime for threats against rabbi, congregation",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Bellingham Herald",
+   "peso": 1.0
+  },
+  {
+   "id": "8c0a2ac892c9ebfa",
+   "titulo": "Stockton householder 'lives in fear' of a fifth house flood",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "BBC",
+   "peso": 1.0
+  },
+  {
+   "id": "74b7a93ed19085ca",
+   "titulo": "Empresarios advierten aumento en la percepción de inseguridad en Yucatán",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Yucatán a la mano",
+   "peso": 13.1837
+  },
+  {
+   "id": "1268910dd4557b3a",
+   "titulo": "Deterioro en el mercado laboral, mayor informalidad y aumento de precios provocará el incremento al salario mínimo",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "88.9 Noticias | Noticias en Vivo | Información Que Sirve",
+   "peso": 13.1837
+  },
+  {
+   "id": "a30c6c66ae5708cf",
+   "titulo": "Aumentan entre 15 y 20% cirugías en Hospital General de Cancún por accidentes en Motocicleta",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Heraldo de México",
+   "peso": 13.1837
+  },
+  {
+   "id": "e851ab1465187af2",
+   "titulo": "Farm Prices Fall While Production Costs Keep Rising",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "RFD-TV",
+   "peso": 11.3125
+  },
+  {
+   "id": "bffb862a555e20f8",
+   "titulo": "UPMC Children’s Hospital postpones internal meeting on finances amid fears of steep budget cuts",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "TribLIVE.com",
+   "peso": 1.0
+  },
+  {
+   "id": "973603fbd8914853",
+   "titulo": "Siguen con el pendiente por canal deficiente",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Vigía",
+   "peso": 1.0
+  },
+  {
+   "id": "0b6f47a749c296cb",
+   "titulo": "Bozeman tenants unionize at Nelson Court over rent, utility fears",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Fairfield Sun Times",
+   "peso": 1.0
+  },
+  {
+   "id": "974b0bd01b5a6868",
+   "titulo": "Norfolk MP warns of flood-risk housing 'time bomb'",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "BBC",
+   "peso": 7.0333
+  },
+  {
+   "id": "a8f1022fcc7c9177",
+   "titulo": "¡Se les echó a perder la comida! Habitantes de Rosarito protestan tras ocho días sin luz",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "TV Azteca Baja California",
+   "peso": 1.0
+  },
+  {
+   "id": "5f043dae69d3f8e4",
+   "titulo": "Somalia. El cólera se dispara entre inundaciones y desplazamientos",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Resumen Latinoamericano -",
+   "peso": 1.0
+  },
+  {
+   "id": "7b5ffa390be6d121",
+   "titulo": "La esperanza de los migrantes tras una infernal travesía hasta las Canarias",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "RFI",
+   "peso": 13.1837
+  },
+  {
+   "id": "8cb331b434bd04a2",
+   "titulo": "What will it take to avoid an $8.25 Metro ride? Budget proposal takes shape",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WJLA",
+   "peso": 11.3125
+  },
+  {
+   "id": "efadfc01a59ad440",
+   "titulo": "How a mob insider learned to love literature in prison",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Crime Reads",
+   "peso": 11.3125
+  },
+  {
+   "id": "56f91c5d8ea04a9b",
+   "titulo": "over 103 000 tents damaged after 3 successive storms flood Gaza",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Watchers - Watching the world evolve and transform",
+   "peso": 7.0333
+  },
+  {
+   "id": "4d0377353770da6f",
+   "titulo": "Imaging services remain suspended 5 weeks after cyber 'incident' at New Hampshire hospital",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Radiology Business",
+   "peso": 7.0333
+  },
+  {
+   "id": "3a28c6e6a9171c06",
+   "titulo": "Elecciones 2027: candidatos a diputado migrante podrán llegar al Congreso de CDMX aunque pierdan",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Sol de México",
+   "peso": 13.1837
+  },
+  {
+   "id": "71a553a63c7ed9af",
+   "titulo": "Part of Odesa and its suburbs will be without water for 24 hours",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Українські Національні Новини (УНН)",
+   "peso": 7.0333
+  },
+  {
+   "id": "2c2c8cb2eff5e9be",
+   "titulo": "Petróleo opera estable, ya que preocupación por excedente pesa más que riesgos en Ormuz",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "MILENIO",
+   "peso": 1.0
+  },
+  {
+   "id": "102a088513fbdcd3",
+   "titulo": "Los trabajadores del transporte público de Zagreb tendrán un aumento salarial del 5,7 %",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "HRT",
+   "peso": 13.1837
+  },
+  {
+   "id": "7ab4ba500ff42465",
+   "titulo": "Mamdani convence a Trump para que otorgue visas a los familiares del derrumbe en Brooklyn y del migrante chino atacado en el metro",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "EL PAÍS",
+   "peso": 13.1837
+  },
+  {
+   "id": "b05c94e5f689751e",
+   "titulo": "\"Tomaba mi propia transpiración\": el estremecedor relato de un pescador rescatado en La Viña",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Cadena 3 Argentina",
+   "peso": 13.1837
+  },
+  {
+   "id": "5fdaaea5a6a0dac1",
+   "titulo": "\"Laguna\" de agua estancada genera preocupación y malestar en las 47 Hectáreas",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Jujuy Al Momento",
+   "peso": 1.0
+  },
+  {
+   "id": "1150bf7cd15fe828",
+   "titulo": "Falla en el Metro provoca caos en la avenida Máximo Gómez",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Hoy Digital",
+   "peso": 13.1837
+  },
+  {
+   "id": "483d28475a1039ca",
+   "titulo": "Shanakiyan accuses Sri Lankan government of corruption in Batticaloa sand mining permits",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Tamil Guardian",
+   "peso": 11.3125
+  },
+  {
+   "id": "e3b3c43f6a8aa246",
+   "titulo": "Comité de Emergencia Invernal en Gaza: Alerta Urgente de Inundaciones en los Estanques de Sheikh Radwan y Abu Rashid, que Amenazan la Vida de Miles de Personas Desplazadas",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "وكالة سبأ",
+   "peso": 1.0
+  },
+  {
+   "id": "b53f3a27f37f8780",
+   "titulo": "NHTSA opens application period for Data-Driven Approaches to Crime and Traffic Safety program",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Transportation Today",
+   "peso": 11.3125
+  },
+  {
+   "id": "b38286205eac157c",
+   "titulo": "Inseguridad en barrio Ciudadela: vecinos denuncian robos reiterados y exigen mayor presencia policial por la noche",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Mirador Provincial",
+   "peso": 1.0
+  },
+  {
+   "id": "ec1f7ff8ed503b4c",
+   "titulo": "Transit Technologies Names Justin Cates Chief Revenue Officer",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "PR Newswire",
+   "peso": 11.3125
+  },
+  {
+   "id": "76765e57ecccda93",
+   "titulo": "🔴⛏️ **¡REINFO BAJO LA LUPA! ¿FRACASÓ EL ESTADO EN LA FORMALIZACIÓN MINERA? 🇵🇪🚨** La formalización minera sigue generando controversia. ¿Por qué el Estado no ha conseguido implementar un sistema que garantice una actividad minera r",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Instagram",
+   "peso": 1.0
+  },
+  {
+   "id": "11e1d2a475ff7e88",
+   "titulo": "Sacramento Mother Deported within 24 Hours Granted Permanent Residency, but Fears Retaliation for Speaking Out",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Davis Vanguard",
+   "peso": 1.0
+  },
+  {
+   "id": "539138f135b06613",
+   "titulo": "Incendio destruyó un abasto en Biscucuy: vecinos cuestionan falta de agua y equipos para atender emergencia",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Portuguesa Reporta",
+   "peso": 13.1837
+  },
+  {
+   "id": "c0b7ce952ffffde9",
+   "titulo": "Boca del Río alerta por inseguridad y falta de servicios ante proximidad de temporada de verano",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "radio uno 93.7",
+   "peso": 1.0
+  },
+  {
+   "id": "8e2f78591df1839b",
+   "titulo": "1st apartment in Waseca in 30 years has recent grand opening",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Southernminn.com",
+   "peso": 11.3125
+  },
+  {
+   "id": "111d952626c7dd37",
+   "titulo": "Public transit deaths double in a year under NYC's woke mayor Zohran Mamdani, as city remains on edge following fatal subway stomping of Chinese chef",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Daily Mail",
+   "peso": 11.3125
+  },
+  {
+   "id": "7a042c56afbfe74d",
+   "titulo": "La UA reclama más protección para los migrantes",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Radio Televisión Canaria",
+   "peso": 13.1837
+  },
+  {
+   "id": "08d5bd847ae270ae",
+   "titulo": "Habrá cierre en la Línea 1 de RUTA por mantenimiento y rehabilitación de 36 estaciones y paraderos",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Urbano Puebla",
+   "peso": 13.1837
+  },
+  {
+   "id": "8d13c578372972bb",
+   "titulo": "He was almost deported to third country 4 times in ICE custody. Supreme Court will consider policy",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "KJZZ",
+   "peso": 11.3125
+  },
+  {
+   "id": "3139dc78c5112fb7",
+   "titulo": "La CTA Misiones y gremios de Brasil firmarán acuerdo para proteger a trabajadores migrantes",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Canal Doce Misiones",
+   "peso": 13.1837
+  },
+  {
+   "id": "6b08ff63cdb0f19b",
+   "titulo": "Inseguridad empresarial en Yucatán: la percepción es “una señal de alerta temprana”",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Diario de Yucatán",
+   "peso": 1.0
+  },
+  {
+   "id": "0e09a2393ae2cd62",
+   "titulo": "Rent Is Ridiculous! South Dakota Among Nation’s Biggest Increases",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "97.3 KKRC",
+   "peso": 1.0
+  },
+  {
+   "id": "e06ad0e7e64351ac",
+   "titulo": "Virgen, extra y lampante: estos son los precios del aceite de oliva hoy martes 8 de diciembre",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Infobae",
+   "peso": 13.1837
+  },
+  {
+   "id": "1a1d874a0b71f0ed",
+   "titulo": "Récord de llegadas de migrantes a Reino Unido deja tres muertos",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Insular FM",
+   "peso": 13.1837
+  },
+  {
+   "id": "926522d9e59ae4b3",
+   "titulo": "El Hospital de Alcorcón alcanza un nuevo hito: 25.000 cateterismos en 23 años de trayectoria",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Noticias para Municipios",
+   "peso": 13.1837
+  },
+  {
+   "id": "82b6312e545ae445",
+   "titulo": "Stifel mantiene a Old Dominion Freight Line en «compra» y recorta su precio objetivo de $224 a $223",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "TradingView",
+   "peso": 13.1837
+  },
+  {
+   "id": "fc2f9ad4ecb5d05b",
+   "titulo": "Video. \"Eres un ladrón\": A los cachetazos contra un magnate francés acusado de corrupción",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Gente de Salta",
+   "peso": 1.0
+  },
+  {
+   "id": "9f3eb8b085e4f8e0",
+   "titulo": "Thousands of customers without electricity in New Hampshire",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WMUR",
+   "peso": 7.0333
+  },
+  {
+   "id": "3a3842130e2d1236",
+   "titulo": "U.S. fails to monitor deportees languishing in ‘third countries,’ report says",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Washington Post",
+   "peso": 11.3125
+  },
+  {
+   "id": "26d42b3ed940f84b",
+   "titulo": "Three Indicted in Cobb County in Alleged Harbor Freight Theft Scheme",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Valdosta Today",
+   "peso": 11.3125
+  },
+  {
+   "id": "2f8de23bf0796103",
+   "titulo": "Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "CNN",
+   "peso": 11.3125
+  },
+  {
+   "id": "4c24677bd7e245dc",
+   "titulo": "Pakistan: Power breakdown at three pumping stations disrupts water supply in Karachi",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Malaysia Sun",
+   "peso": 7.0333
+  },
+  {
+   "id": "3bc502121731bc04",
+   "titulo": "Why the shutdown no one wants could still happen",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Axios",
+   "peso": 11.3125
+  },
+  {
+   "id": "6cc0a99870a8e209",
+   "titulo": "South Korea proposes 60-minute regional travel zones by 2040",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Chosunbiz",
+   "peso": 11.3125
+  },
+  {
+   "id": "ac41ea8c950cc929",
+   "titulo": "Children's Hospital Foundation: Alexis Shockley Talks About Music and Art Therapy at Children's Hospital of Richmond at VCU",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WRIC ABC 8News",
+   "peso": 11.3125
+  },
+  {
+   "id": "3cc9bd8233607eac",
+   "titulo": "Oil Prices Stabilize After Three Days of Losses as Global Supply Concerns Outweigh Middle East Shipping Risks",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "EnergyNow.com",
+   "peso": 7.0333
+  },
+  {
+   "id": "66c688025f634f18",
+   "titulo": "Bofetón de escándalo al multimillonario francés Vincent Bolloré antes de un juicio por corrupción",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Debate",
+   "peso": 13.1837
+  },
+  {
+   "id": "8152d6f73a998fb7",
+   "titulo": "Silicon Valley cities are racing to keep RVs from their streets — and neighbors fear fallout",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "San Francisco Chronicle",
+   "peso": 1.0
+  },
+  {
+   "id": "7f7bc264828d485c",
+   "titulo": "Brasil: ANJL alerta sobre la inseguridad jurídica y la pérdida de inversiones en el mercado de apuestas",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Yogonet",
+   "peso": 1.0
+  },
+  {
+   "id": "ebc7f9d0569c11e8",
+   "titulo": "Intrant activa operativo para evitar caos vial durante Festival Presidente",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Z Digital",
+   "peso": 13.1837
+  },
+  {
+   "id": "1bf6d4ac10039739",
+   "titulo": "Enjambre de corrupción",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Talla Politica",
+   "peso": 1.0
+  },
+  {
+   "id": "4504b4211f085ce7",
+   "titulo": "Wells Fargo mantiene a KeyCorp en «sobreponderar» y recorta su precio objetivo de $27 a $23",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "TradingView",
+   "peso": 13.1837
+  },
+  {
+   "id": "632db8b69c5cd844",
+   "titulo": "No verdict after Day 2 of deliberations in Oakland corruption trial",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "KTVU",
+   "peso": 11.3125
+  },
+  {
+   "id": "2327cd6b52a9b4b2",
+   "titulo": "'Pain and anguish': Andrew Yang speaks out against anti-Asian hate crime after chef beaten to death in subway assault",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "CNN",
+   "peso": 1.0
+  },
+  {
+   "id": "9bc10702b1282917",
+   "titulo": "El centro de simulación del Hospital de León alcanza los 100 cursos en menos de dos años para entrenar a sus sanitarios en operaciones y emergencias",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Heraldo de León",
+   "peso": 13.1837
+  },
+  {
+   "id": "1253caafc66f9847",
+   "titulo": "Protestan frente a FGE Puebla para piden justicia para joven agredido en Línea 2 de RUTA",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Urbano Puebla",
+   "peso": 1.0
+  },
+  {
+   "id": "e73af0e85dc9daf1",
+   "titulo": "James Taylor’s Berkshires Home Burns Down in ‘Catastrophic’ Fire",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Rolling Stone",
+   "peso": 11.3125
+  },
+  {
+   "id": "160e22cf3fabd632",
+   "titulo": "ECU: Inundación - 09-2026 - INUNDACIONES POR ENOS 2026 #3 (2026-12-07)",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "ReliefWeb",
+   "peso": 13.1837
+  },
+  {
+   "id": "d5fd595652253235",
+   "titulo": "Llegarán 7 u 8 nuevas unidades de Conecta para la ruta Tecnotam",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Nota Tamaulipas",
+   "peso": 13.1837
+  },
+  {
+   "id": "85366da2c877aaca",
+   "titulo": "Otorgan libertad a Girón, el delator estelar en caso de supuesta corrupción de generales",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "El Nacional — La voz de todos",
+   "peso": 13.1837
+  },
+  {
+   "id": "8cb86af8f7b38666",
+   "titulo": "Neighbors Rally for Larchmont Barber",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Larchmont Buzz",
+   "peso": 11.3125
+  },
+  {
+   "id": "8d5a7e570d9207a0",
+   "titulo": "REPORTAN APAGÓN EN LA COLONIA ANAPRA DE CIUDAD JUÁREZ 👉 Estado",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "En blanco y Negro | Noticias de Chihuahua",
+   "peso": 13.1837
+  },
+  {
+   "id": "d26b5c27025575bd",
+   "titulo": "¡El gobernador morenista Alejandro Armenta INCUMPLE! Ejidatarios bloquearon el acceso al Parque Bicentenario por indemnización pendiente",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Azteca Puebla",
+   "peso": 1.0
+  },
+  {
+   "id": "9b1568545c9272b0",
+   "titulo": "Man faces assault, hate crime charges after resident defends himself with a sword",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WUSA9",
+   "peso": 1.0
+  },
+  {
+   "id": "e88228fc2399e5df",
+   "titulo": "Choque manda a estudiante de medicina al Hospital Civil en Victoria",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "HOY Tamaulipas",
+   "peso": 13.1837
+  },
+  {
+   "id": "086b081e22b3a052",
+   "titulo": "\"Les hacen guardia de noche\": vecinos de Calilegua viven con miedo por la inseguridad",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Que Pasa Jujuy",
+   "peso": 1.0
+  },
+  {
+   "id": "ae354e42c3dc7b49",
+   "titulo": "La gran mentira del milagro de los alquileres en Viena: precios altos, listas de espera y casas en ruinas",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Libertad Digital",
+   "peso": 1.0
+  },
+  {
+   "id": "56e55a7f2b7b4771",
+   "titulo": "Tony Gali exige respuestas por corrupción en INE; “hay 30 o 40 empresas involucradas”",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Imagen Poblana",
+   "peso": 1.0
+  },
+  {
+   "id": "40347b737577b3b5",
+   "titulo": "El “nefasto juego del teléfono descompuesto” que desató el pánico en torno a la IA y el cifrado de información",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "CNN en Español",
+   "peso": 1.0
+  },
+  {
+   "id": "eb50560c0b549892",
+   "titulo": "Su mayor temor era un ejército genocida. Ahora también es el ICE",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "CNN en Español",
+   "peso": 1.0
+  },
+  {
+   "id": "a279c3fb916260f1",
+   "titulo": "El hombre que rescató del mar a un migrante que llevaba más de un día nadando: “Llamarlos invasores me parece sencillamente insoportable”",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "EL PAÍS",
+   "peso": 1.0
+  },
+  {
+   "id": "3c45e75433d3769f",
+   "titulo": "MMDA to deploy 238 personnel for anti-corruption rally",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Manila Times",
+   "peso": 11.3125
+  },
+  {
+   "id": "631521b2976b7865",
+   "titulo": "Moha Gerehou, periodista y activista antirracista: “Empeorar la vida de los migrantes no mejorará la de los españoles”",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Radio Latina 107.1",
+   "peso": 13.1837
+  },
+  {
+   "id": "2e33bf125a6f5c3f",
+   "titulo": "Fortalece IMM capacitación para la atención de mujeres migrantes en Ciudad Juárez",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "ADN | A Diario Network",
+   "peso": 13.1837
+  },
+  {
+   "id": "bd1080fe86a51292",
+   "titulo": "“Cero corrupción” y cero seriedad,PNP suspende la campaña después de plotear sus camionetas de Carreteras",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "hytimes.pe",
+   "peso": 1.0
+  },
+  {
+   "id": "7135ba7af74d1720",
+   "titulo": "Ixmiquilpan: El Maye tendrá cortes de agua por rehabilitación de tubería y tanque",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Sol de México",
+   "peso": 13.1837
+  },
+  {
+   "id": "5c32f4be8464927a",
+   "titulo": "As St. George Regional Hospital marks 50 years, staff reflect on unique ties to Zion National Park",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "St. George News",
+   "peso": 11.3125
+  },
+  {
+   "id": "6cbc0891f55f9c09",
+   "titulo": "Jacky Liang’s family attorney says no evidence of hate crime so far",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "NewsNation",
+   "peso": 1.0
+  },
+  {
+   "id": "f06094aa5f5a04a0",
+   "titulo": "Downed Power Line Closes Utica Zoo Today",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WKTV",
+   "peso": 11.3125
+  },
+  {
+   "id": "f849c835c624ac69",
+   "titulo": "El Hospital Doctor Negrín crea el primer Comité de Pie Diabético de Canarias para disminuir las amputaciones: \"Alrededor del 25% de los pacientes con úlceras las sufren\"",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "La Provincia",
+   "peso": 13.1837
+  },
+  {
+   "id": "fed065bb8669eadd",
+   "titulo": "Westfield neighbors are banning together to create more transparency",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Fox 59",
+   "peso": 11.3125
+  },
+  {
+   "id": "0372aab3c4a180ce",
+   "titulo": "Papa, 'la prepotencia y la corrupción llevan a la deshumanización'",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "ANSA Latina",
+   "peso": 1.0
+  },
+  {
+   "id": "d3707c0812875220",
+   "titulo": "I-690 construction dooms 30 beloved trees near downtown Syracuse: ‘Very sad to see you go’",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Syracuse.com",
+   "peso": 11.3125
+  },
+  {
+   "id": "2951c48447becd5d",
+   "titulo": "Mon Power planning power outage Wednesday for downtown Morgantown",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WV MetroNews",
+   "peso": 7.0333
+  },
+  {
+   "id": "b55a37530617e650",
+   "titulo": "Agreden al alcalde de El Agustino y termina en el piso | VIDEO",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Perú 21",
+   "peso": 13.1837
+  },
+  {
+   "id": "5e0aedc5178d0812",
+   "titulo": "Pakistani court offers reprieve to Afghan medical students facing deportation",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Independent",
+   "peso": 11.3125
+  },
+  {
+   "id": "e28f37985545b3ad",
+   "titulo": "Malasia deporta migrantes de Myanmar: crece la preocupación por los refugiados rohingya",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Yahoo",
+   "peso": 1.0
+  },
+  {
+   "id": "df82c4bb82bad146",
+   "titulo": "Common Ground: Bipartisan immigration reform",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Modern Ghana",
+   "peso": 11.3125
+  },
+  {
+   "id": "af3e911a5b871f19",
+   "titulo": "Twin Hills residents may need to boil water after Greenville main break",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WBKO",
+   "peso": 7.0333
+  },
+  {
+   "id": "ef85dd84f0ce6d9a",
+   "titulo": "¡Violencia sin freno en RUTA! Dos agresiones en un fin de semana exhiben la inseguridad y la falta de justicia en Puebla",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Azteca Puebla",
+   "peso": 1.0
+  },
+  {
+   "id": "24d5bdbbbc6432d0",
+   "titulo": "Water Main Break Snarls Santa Fe Avenue",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Wisevoter",
+   "peso": 7.0333
+  },
+  {
+   "id": "51da01dc8c794283",
+   "titulo": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "NPR",
+   "peso": 1.0
+  },
+  {
+   "id": "54759ef27dc5b8a1",
+   "titulo": "Neighbors step up to help couple who escaped house fire",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Atlanta News First",
+   "peso": 11.3125
+  },
+  {
+   "id": "85f901615e8d44d7",
+   "titulo": "The Best Books of 2026: Mystery Novels",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Crime Reads",
+   "peso": 11.3125
+  },
+  {
+   "id": "422dcc7eba72266c",
+   "titulo": "DIF Guanajuato defiende compras a Cosmopolitana; asegura que precios incluyen traslado, laboratorios y seguros",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Sol de México",
+   "peso": 13.1837
+  },
+  {
+   "id": "a3204df2b317a729",
+   "titulo": "Clarksville homeowner says flooding concerns remain more than a year after major storms",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WZTV",
+   "peso": 7.0333
+  },
+  {
+   "id": "0d10f96f9c95c378",
+   "titulo": "3520 Daisy Cres, Virginia Beach, VA 23453",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Realtor.com",
+   "peso": 11.3125
+  },
+  {
+   "id": "975fc1918b777a15",
+   "titulo": "Gateway Regional Owner Files Chapter 11 and Warns of Patient Safety Risks as Granite City Hospital Stays Open",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Medical Daily",
+   "peso": 7.0333
+  },
+  {
+   "id": "a7c3eae50d307f0e",
+   "titulo": "Why a Petaluma hate crime victim chose conversation over incarceration",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Petaluma Argus-Courier",
+   "peso": 1.0
+  },
+  {
+   "id": "cab1628957362a9e",
+   "titulo": "Suspenden el dispositivo de búsqueda para localizar a los cuatro migrantes que se tiraron al mar al avistar Gran Canaria desde un cayuco",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Canarias7",
+   "peso": 13.1837
+  },
+  {
+   "id": "55a9e61f1dc7c6e9",
+   "titulo": "Milence Cuts Electric Truck Charging Prices in Germany and France From January 2027",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Fuel Cells Works",
+   "peso": 11.3125
+  },
+  {
+   "id": "7db7c7e544611313",
+   "titulo": "Familiares y amigos de Ramón exigen justicia por agresión en RUTA; denuncian trabas en la Fiscalía de Puebla",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Sol de México",
+   "peso": 1.0
+  },
+  {
+   "id": "1dd393e8e73778c4",
+   "titulo": "Hombre de 60 años queda inconsciente tras caer al intentar abordar transporte público",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "TV Azteca",
+   "peso": 13.1837
+  },
+  {
+   "id": "24c03a988315d851",
+   "titulo": "NYPD arrests man over alleged antisemitic crime at Columbia",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Israel Hayom",
+   "peso": 11.3125
+  },
+  {
+   "id": "a970dd5873e07cb6",
+   "titulo": "French billionaire offered a handshake. Watch what happened next",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Courier-Journal",
+   "peso": 11.3125
+  },
+  {
+   "id": "629aff4d5be83205",
+   "titulo": "Comerciantes y vecinos se unen para apoyar a familias afectadas por las inundaciones",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Telemundo San Diego",
+   "peso": 13.1837
+  },
+  {
+   "id": "cea6131472a1fffb",
+   "titulo": "Hezbolá llama a una huelga general el miércoles contra la corrupción y el nepotismo del Gobierno libanés",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Demócrata",
+   "peso": 13.1837
+  },
+  {
+   "id": "801e870287f7984a",
+   "titulo": "Help Feed a Hungry Neighbor: UMT wraps 2026 TV6 Canathon",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Upper Michigan's Source",
+   "peso": 11.3125
+  },
+  {
+   "id": "710f3224eb491e29",
+   "titulo": "French Billionaire Gets Slapped Ahead of Corruption Trial",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Newsweek",
+   "peso": 11.3125
+  },
+  {
+   "id": "d817d509e6af20f4",
+   "titulo": "Hallaron con vida a los seis pescadores que estaban desaparecidos y uno relató cómo logró sobrevivir",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Elonce.com",
+   "peso": 13.1837
+  },
+  {
+   "id": "9009ea2cbb0eb404",
+   "titulo": "Un siglo de salidas migratorias en Estados Unidos",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "www.elpreg.org",
+   "peso": 13.1837
+  },
+  {
+   "id": "d7ec95db615f84b4",
+   "titulo": "ICE shooting leaves another stain in Texas. Keep demanding accountability.",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Houston Chronicle",
+   "peso": 1.0
+  },
+  {
+   "id": "074008d3e21e8f15",
+   "titulo": "Precio de la plata hoy: la plata sube, según datos de FXStreet",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "www.tmgm.com",
+   "peso": 13.1837
+  },
+  {
+   "id": "ca1967e7411cfb30",
+   "titulo": "La asesina que se escapó de una prisión en Bélgica intercambiándose la ropa con su hija",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Yahoo",
+   "peso": 1.0
+  },
+  {
+   "id": "244495843853384d",
+   "titulo": "Jacky Liang Family’s Attorney Says ‘No Evidence’ Subway Killing a Hate Crime",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Newsweek",
+   "peso": 1.0
+  },
+  {
+   "id": "312c7891d1c6a3ed",
+   "titulo": "New study shows restoring Britain’s rainforests could dramatically reduce flooding",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Wildlife Trusts",
+   "peso": 11.3125
+  },
+  {
+   "id": "2c8ba229ffdb16e6",
+   "titulo": "Nicolas Cage Officially Returns to His 22-Year-Old Crime Thriller With Bill Skarsgård",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Collider",
+   "peso": 11.3125
+  },
+  {
+   "id": "f53335e8cb685755",
+   "titulo": "La Xunta abre este fin de semana los 14 hospitales públicos para facilitar la vacunación infantil frente a la gripe",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "Xunta de Galicia",
+   "peso": 13.1837
+  },
+  {
+   "id": "54730c38455e2cb8",
+   "titulo": "Valley Crime Stoppers' Most Wanted Person of the Day: Chiann Wilson",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "GV Wire",
+   "peso": 11.3125
+  },
+  {
+   "id": "8e99236db210ddfa",
+   "titulo": "Fired UI Children’s Hospital security officer had long criminal history",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Gazette",
+   "peso": 11.3125
+  },
+  {
+   "id": "b28ffc862001b9e0",
+   "titulo": "Colapso en Insurgentes por bloqueo hoy martes 8 de diciembre; así puedes evitar el cierre de transportistas",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "López-Dóriga Digital",
+   "peso": 13.1837
+  },
+  {
+   "id": "05e6c49e3211d857",
+   "titulo": "Supreme Court rejects challenge to law aimed at improving conditions at ICE facility",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Maryland Daily Record",
+   "peso": 11.3125
+  },
+  {
+   "id": "f98abc403cfc5951",
+   "titulo": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Unite.AI",
+   "peso": 11.3125
+  },
+  {
+   "id": "c04841d07eade0d0",
+   "titulo": "Marchan vecinos, madres de familia y colectivas para exigir justicia por Valeria víctima de feminicidio en Puebla",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Urbano Puebla",
+   "peso": 1.0
+  },
+  {
+   "id": "a2d2e81e14f31b55",
+   "titulo": "Stifel mantiene a Lindsay en «mantener» y recorta su precio objetivo de $119 a $111",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "TradingView",
+   "peso": 13.1837
+  },
+  {
+   "id": "04c55c145c2d9048",
+   "titulo": "4 ways to make life on a GLP-1 easier",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Washington Post",
+   "peso": 11.3125
+  },
+  {
+   "id": "4c310510171d9fc8",
+   "titulo": "El arte y la cultura llegan a cada rincón de Andacollo: Décimo Programa Cultural despliega actividades gratuitas",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Andacollino",
+   "peso": 13.1837
+  },
+  {
+   "id": "b697659e01f582c5",
+   "titulo": "Exigen justicia para Valeria con marcha en Los Héroes",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Sucesos Puebla",
+   "peso": 1.0
+  },
+  {
+   "id": "d1971824f8295fc2",
+   "titulo": "Fourth measles exposure event in Ohio reported at hospital near Dayton",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Cincinnati Enquirer",
+   "peso": 7.0333
+  },
+  {
+   "id": "ac5107d91eeceff4",
+   "titulo": "Camden Co. restaurant owner set for deportation hearing",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "NBC10 Philadelphia",
+   "peso": 11.3125
+  },
+  {
+   "id": "78a2812d4b25a1b5",
+   "titulo": "Sinkhole opens up in Diamond Bar after water main break",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "NBC Los Angeles",
+   "peso": 11.3125
+  },
+  {
+   "id": "f7b465332358dec4",
+   "titulo": "Gaza faces renewed flooding as storms devastate displaced families",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Muslim Network TV",
+   "peso": 7.0333
+  },
+  {
+   "id": "f1e2b88abfb41a8b",
+   "titulo": "Tegucigalpa… atrapada y rezagada en un transporte público inseguro y obsoleto",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Proceso Digital",
+   "peso": 1.0
+  },
+  {
+   "id": "531c2380375a85f3",
+   "titulo": "As ICE Activity Surges in the Bay Area, My Community Is Stepping Up",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "KQED",
+   "peso": 11.3125
+  },
+  {
+   "id": "5e250d5f25e94d30",
+   "titulo": "Ex-Raleigh leaders spar over housing numbers. Is city’s affordability strategy a good one?",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Raleigh News & Observer",
+   "peso": 11.3125
+  },
+  {
+   "id": "78b295907d89e493",
+   "titulo": "Harris County Power Outages — 324 Without Power",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Electric Choice",
+   "peso": 7.0333
+  },
+  {
+   "id": "6a4f1a695c21deaf",
+   "titulo": "Galicia abre este fin de semana sus hospitales públicos para facilitar la vacunación infantil frente a la gripe",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "La Voz de Galicia",
+   "peso": 13.1837
+  },
+  {
+   "id": "b9e39696d0ba5177",
+   "titulo": "Mother of Henry Nowak's killer could be deported after sentence ends early",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Sky News",
+   "peso": 11.3125
+  },
+  {
+   "id": "373855cc5f7654ab",
+   "titulo": "Hundreds without power in Berks County due to strong winds, excavation mishap",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WFMZ.com",
+   "peso": 7.0333
+  },
+  {
+   "id": "c6d8898a6ef75eaa",
+   "titulo": "Los alquileres del Plan Vive de Ayuso esquivan el 'decreto Maricarmen' y suben un 4,9% pese a ser viviendas protegidas",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Elplural.com",
+   "peso": 13.1837
+  },
+  {
+   "id": "2244ea6f28fdbd29",
+   "titulo": "Productores de aguacate retoman protestas en Michoacán; bloquean carreteras y exigen precios justos",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Sociedad Noticias",
+   "peso": 1.0
+  },
+  {
+   "id": "6fd4a93d4c9bb8f5",
+   "titulo": "Vecinos y colectivas marchan en Los Héroes para exigir justicia por Valeria, de 7 años",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Curul Puebla",
+   "peso": 1.0
+  },
+  {
+   "id": "4190f31f4e5d4398",
+   "titulo": "Malasia deporta migrantes de Myanmar: crece la preocupación por los refugiados rohingya",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "France 24",
+   "peso": 1.0
+  },
+  {
+   "id": "20316e45a37de1b8",
+   "titulo": "Stay Away From Corruption, Discharge Duties With Transparency: CP",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Deccan Chronicle",
+   "peso": 7.0333
+  },
+  {
+   "id": "8425f78dadc90d56",
+   "titulo": "\"La corrupción y la arrogancia arruinan la sociedad\"",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "La Razón",
+   "peso": 1.0
+  },
+  {
+   "id": "80f34a7a988619bd",
+   "titulo": "Un bus choca contra un puente peatonal en San Martín de Porres y bloquea tres carriles de la Panamericana Norte",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Infobae",
+   "peso": 13.1837
+  },
+  {
+   "id": "a64186c59b44f086",
+   "titulo": "«La corrupción y la arrogancia surgen del corazón que se deja seducir por el mal»",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Exaudi",
+   "peso": 13.1837
+  },
+  {
+   "id": "422ce4089d0eaf10",
+   "titulo": "¡La extorsión asfixia a los comercios! Negocios de Veracruz enfrentan inseguridad durante el gobierno de Rocío Nahle",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Azteca Veracruz",
+   "peso": 1.0
+  },
+  {
+   "id": "80abac6212a29c81",
+   "titulo": "Leon County neighbors weigh in on which services to protect as Amendment 3 opens a $70.7M budget gap",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WTXL ABC 27 Tallahassee News",
+   "peso": 11.3125
+  },
+  {
+   "id": "0f48ded7033efeae",
+   "titulo": "¿Qué Pasó en la Línea A del Metro de CDMX?: Se Restablece Servicio de Trenes",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "N+",
+   "peso": 13.1837
+  },
+  {
+   "id": "4bd188738738dd08",
+   "titulo": "Proyecta Contraloría de Hidalgo cerrar 2026 con más de 10 mil denuncias por corrupción contra servidores públi",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Milenio",
+   "peso": 13.1837
+  },
+  {
+   "id": "92746ca793b360f0",
+   "titulo": "Trump amenaza con reducción de tropas y de ayuda a Ucrania si hay cierre del gobierno",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "DW.com",
+   "peso": 13.1837
+  },
+  {
+   "id": "2d7efe6086a1cabf",
+   "titulo": "Moldova's defence minister resigns amid corruption investigation",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "AzerNews",
+   "peso": 11.3125
+  },
+  {
+   "id": "0ee56dfe90723bde",
+   "titulo": "Las ayudas fiscales por vivienda se concentran en los vascos que cobran más de 35.000 euros",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Correo",
+   "peso": 13.1837
+  },
+  {
+   "id": "34d39f54ad575cd7",
+   "titulo": "Con marcha pacífica en Los Héroes, exigen justicia por Valeria",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "e-consulta.com",
+   "peso": 1.0
+  },
+  {
+   "id": "7c500017237f0f7f",
+   "titulo": "Springfield Haitians get GPS monitors removed with doctor notes amid deportation fears",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Dayton Daily News",
+   "peso": 1.0
+  },
+  {
+   "id": "2f4f63363af10495",
+   "titulo": "TRREB Welcomes Proposed Zoning Changes to Unlock More Housing Near Toronto’s Transit Stations",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Toronto Regional Real Estate Board (TRREB)",
+   "peso": 11.3125
+  },
+  {
+   "id": "dbe5f66e6fbdeb82",
+   "titulo": "Supervisor Barger Advocates for State Emergency for Chiquita Landfill Neighbors",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "MyNewsLA.com",
+   "peso": 11.3125
+  },
+  {
+   "id": "96bafa48aa3bebb3",
+   "titulo": "Airline Pilots Take Flight to Hospital To Bring Toys to Children This Holiday Season | Newswise",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Newswise",
+   "peso": 11.3125
+  },
+  {
+   "id": "85cfbae3a1b0d48e",
+   "titulo": "Central Florida Zoo faces $1 million loss as floods force extended closure",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "FOX 35 Orlando",
+   "peso": 11.3125
+  },
+  {
+   "id": "c8e354b2af4ee723",
+   "titulo": "El Niño en Latinoamérica: Perú y Ecuador bajo el agua mientras se advierten sequías en Colombia, Centroamérica y la Amazonía",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Mongabay Latam",
+   "peso": 13.1837
+  },
+  {
+   "id": "142838e94872cd12",
+   "titulo": "Four Heisman finalists are named, including Jeremiah Smith",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "NBC Sports",
+   "peso": 11.3125
+  },
+  {
+   "id": "d8aec0e3dec34325",
+   "titulo": "Precios de la mostaza en India, 8 dic 2026: más débiles por la floja demanda de aceite",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "CMB News",
+   "peso": 13.1837
+  },
+  {
+   "id": "00111b11ec5c482c",
+   "titulo": "Government failing to protect homes in England from chronic flooding, green groups say",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Guardian",
+   "peso": 11.3125
+  },
+  {
+   "id": "52ea1c2ea08bdeb6",
+   "titulo": "New York City Subway Homicides Have More Than Doubled Since Mayor Mamdani Took Office",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "globemagazine.com",
+   "peso": 11.3125
+  },
+  {
+   "id": "5a8d1d8d88b85979",
+   "titulo": "Man shot to death in Pompano Beach",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Sun Sentinel",
+   "peso": 11.3125
+  },
+  {
+   "id": "7dd743ec4175b027",
+   "titulo": "Luis Miguel vuelve a CDMX: precios confirmados y venta de boletos para sus conciertos de 2027",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Ambito",
+   "peso": 13.1837
+  },
+  {
+   "id": "91e1f83b74ccae51",
+   "titulo": "Nancy Valdéz presenta resultados en seguridad, obras y prevención de inundaciones en Ocoyoacac",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "DigitalMex Periodismo confiable",
+   "peso": 13.1837
+  },
+  {
+   "id": "e38f3c3ab6aa3a61",
+   "titulo": "Ángel Urbina: «No podemos consentir que la falta de agua limite el crecimiento de la cuarta provincia de España",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "todoalicante.es",
+   "peso": 13.1837
+  },
+  {
+   "id": "ee703b4ce35efd92",
+   "titulo": "No sólo Frankenstein: variante Perijove de COVID-19 se extiende en 18 países",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "UnoTV",
+   "peso": 13.1837
+  },
+  {
+   "id": "3c40abb6622e40db",
+   "titulo": "Acercarán servicios y asesorías a migrantes con jornada en Atlixco",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Tribunanoticias",
+   "peso": 13.1837
+  },
+  {
+   "id": "aaa9b5bbee66d3d3",
+   "titulo": "Housing Department Sets Deadline For Tenants In Rent Arrears",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Your Gibraltar TV",
+   "peso": 11.3125
+  },
+  {
+   "id": "85b93328dfb29674",
+   "titulo": "Poder Judicial del Edomex será pionero en revisar a proveedores para prevenir corrupción",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "SéUnoNoticias",
+   "peso": 13.1837
+  },
+  {
+   "id": "fb9bb03c524ec850",
+   "titulo": "US Media anuncia alianza con la aplicación de movilidad urbana Moovit",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Tecnoempresa",
+   "peso": 13.1837
+  },
+  {
+   "id": "95cb365c714b446d",
+   "titulo": "Madre de bebé fallecido en hospital IMSS de Zacatipán rompe el silencio",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Quadratin Querétaro",
+   "peso": 13.1837
+  },
+  {
+   "id": "87bfe681fcf067f2",
+   "titulo": "Detienen en EU a 19 extranjeros en operaciones contra migrantes en las fronteras de México y Canadá",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "LatinUS",
+   "peso": 13.1837
+  },
+  {
+   "id": "5915eddfe20bdbf8",
+   "titulo": "High winds cause power outages throughout Ulster County",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Hudson Valley One",
+   "peso": 7.0333
+  },
+  {
+   "id": "f872b446c43cc873",
+   "titulo": "Buffalo shooter faces possible death penalty in alleged New York hate crime",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Guardian",
+   "peso": 1.0
+  },
+  {
+   "id": "c67128a05590a878",
+   "titulo": "Piero Hincapié ayudará a las familias afectadas por las inundaciones de El Niño en Esmeraldas",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Ecuavisa",
+   "peso": 13.1837
+  },
+  {
+   "id": "e919605c6daac56a",
+   "titulo": "Incertidumbre en Nvidia, Fed y precios del petróleo: 5 claves en Wall Street",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+   "peso": 13.1837
+  },
+  {
+   "id": "aa34af6e082d0c34",
+   "titulo": "N.J. live power outage tracker: Strong winds cut power to 40K+ homes",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Yahoo",
+   "peso": 7.0333
+  },
+  {
+   "id": "1257a8477152a5bb",
+   "titulo": "MTA Chair Janno Lieber responds to subway crime outrage, Trump's National Guard offer",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "FOX 5 New York",
+   "peso": 1.0
+  },
+  {
+   "id": "90a2a2475b62e5e1",
+   "titulo": "The curious case of the “garden variety” Drillmec FCPA deal",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Global Investigations Review",
+   "peso": 11.3125
+  },
+  {
+   "id": "e71dbb0967d2879b",
+   "titulo": "New Augusta senior apartments offer rental assistance as housing waitlists approach 10,000",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "WJBF",
+   "peso": 11.3125
+  },
+  {
+   "id": "32fecae50f31961f",
+   "titulo": "DDA clears nine TOD projects across Delhi as per MPD-2047",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Times of India",
+   "peso": 11.3125
+  },
+  {
+   "id": "d2cca3ade8167b56",
+   "titulo": "Atmospheric river brings 50 mph wind gusts, flood watch, mountain snow to Western WA",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "MyNorthwest.com",
+   "peso": 7.0333
+  },
+  {
+   "id": "f07a09f1b3a44aaf",
+   "titulo": "Fighting Crime in Kenya with Christian Radio",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Christianity Today",
+   "peso": 11.3125
+  },
+  {
+   "id": "7c2dc5103627286e",
+   "titulo": "México: Detienen a madre y abuelos de Valeria en Puebla por explotación laboral infantil tras su feminicidio",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Univision",
+   "peso": 13.1837
+  },
+  {
+   "id": "0b4d05dadb70fc3e",
+   "titulo": "Pareja demandó a médico y hospital por embarazo cinco años después de vasectomía; Sala Primera revoca condena y rechaza indemnización",
+   "idioma": "es",
+   "pais": "US",
+   "fuente": "AmeliaRueda.com - Noticias de Costa Rica",
+   "peso": 13.1837
+  },
+  {
+   "id": "d9e3ea4d2cc07882",
+   "titulo": "La enfermedad puede estar más avanzada en pacientes jóvenes, explicó un especialista ➡️ https://bbc.in/4AARUmK",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Facebook",
+   "peso": 13.1837
+  },
+  {
+   "id": "bc461ed80caf5dca",
+   "titulo": "Vecinos y ciudadanos marchan para exigir justicia por el feminicidio de la niña Valeria en Puebla",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "LatinUS",
+   "peso": 1.0
+  },
+  {
+   "id": "12a09c3d537e0ce9",
+   "titulo": "Water Main Break Prompts Evacuation, Traffic Restrictions In Diamond Bar",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Patch",
+   "peso": 7.0333
+  },
+  {
+   "id": "3a2d46d2f7dc242e",
+   "titulo": "Un avión de ICE con inmigrantes que iban a ser deportados a Irán dio media vuelta y regresó a Estados Unidos: qué pasó",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Clarin.com",
+   "peso": 13.1837
+  },
+  {
+   "id": "708abf0691f437eb",
+   "titulo": "MacKenzie Scott donated $20 million to a US military charity in 2022; two years later, a retired Navy vet",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Times of India",
+   "peso": 11.3125
+  },
+  {
+   "id": "8fa5f604fbbbc7de",
+   "titulo": "Vinculan a proceso a Ángel Aguirre por trata de empleada",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Reforma",
+   "peso": 13.1837
+  },
+  {
+   "id": "af4f5595d07bca24",
+   "titulo": "Rent growth slows in 2026 as national vacancy rate hits 4.2%: CMHC",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "BNN Bloomberg",
+   "peso": 11.3125
+  },
+  {
+   "id": "9005a9f5417d7afd",
+   "titulo": "Almost one in 10 people affected by lower back pain, global study shows",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "The Guardian",
+   "peso": 11.3125
+  },
+  {
+   "id": "d19b84f98286eb00",
+   "titulo": "Ministers under pressure to deport mother of Henry Nowak’s killer",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "London Evening Standard",
+   "peso": 11.3125
+  },
+  {
+   "id": "4522c50fd3599801",
+   "titulo": "New York declares emergency as Thanksgiving storm threatens East Coast",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "ABC News - Breaking News, Latest News and Videos",
+   "peso": 1.0
+  },
+  {
+   "id": "cb815d8e17a0fa6b",
+   "titulo": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "Reuters",
+   "peso": 11.3125
+  },
+  {
+   "id": "322daf2f96527b42",
+   "titulo": "León XIV: María encarna una humanidad liberada de la corrupción",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "Aleteia.org | Español",
+   "peso": 13.1837
+  },
+  {
+   "id": "ddbfb344a49ae968",
+   "titulo": "Maryland Gov. Wes Moore commits $14 million to hate crime prevention and school security",
+   "idioma": "en",
+   "pais": "US",
+   "fuente": "NottinghamMD.com",
+   "peso": 1.0
+  },
+  {
+   "id": "b1e7436e4d2ae155",
+   "titulo": "Proponen crear un carril exclusivo para vehículos de alta ocupación para León",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "PortalGuanajuato.MX",
+   "peso": 13.1837
+  },
+  {
+   "id": "1d37a323f83b4c12",
+   "titulo": "Advierten por nuevas inundaciones por las próximas lluvias intensas en Tijuana",
+   "idioma": "es",
+   "pais": "MX",
+   "fuente": "El Mexicano",
+   "peso": 13.1837
+  }
+ ],
+ "creada": "2026-12-08T18:32:40.510214+00:00"
+}

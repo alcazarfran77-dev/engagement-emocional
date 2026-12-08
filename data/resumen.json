@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T18:10:01+00:00",
+ "generado": "2026-12-08T18:32:40+00:00",
  "ventana_dias": 30,
  "emociones": [
   "furia",
@@ -7,19 +7,19 @@
   "antipatia"
  ],
  "totales": {
-  "items": 2491,
-  "con_emocion": 58,
-  "registros": 58,
+  "items": 2665,
+  "con_emocion": 241,
+  "registros": 241,
   "por_pais": {
-   "MX": 938,
-   "US": 1553
+   "MX": 989,
+   "US": 1676
   },
   "por_tipo": {
-   "noticia": 2491
+   "noticia": 2665
   },
   "por_idioma": {
-   "es": 1263,
-   "en": 1228
+   "es": 1344,
+   "en": 1321
   }
  },
  "temas": [
@@ -30,61 +30,91 @@
      "subtema": "Agua",
      "por_pais": {
       "MX": {
-       "items": 49,
-       "furia": 1,
+       "items": 51,
+       "furia": 0,
        "miedo": 1,
        "antipatia": 0,
-       "peso_furia": 0.194,
-       "peso_miedo": 0.133,
+       "peso_furia": 0.0,
+       "peso_miedo": 0.696,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 57,
+       "items": 60,
        "furia": 0,
-       "miedo": 0,
+       "miedo": 26,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
+       "peso_miedo": 21.534,
        "peso_antipatia": 0.0
       }
      },
      "intensidad_media": {
-      "miedo": 0.528,
-      "furia": 0.623
+      "miedo": 0.901
      },
-     "emocion_dominante": "furia",
+     "emocion_dominante": "miedo",
      "titulares": [
       {
-       "titulo": "Vecinos de Nuevo Amanecer bloquean Colosio por falta de agua y electricidad",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORV9kX1ppWkctRDBYdlI5YzJRTi1KcUtqZEd4MDJwM2VCMmZUNDdFNlpmNGNqRXRlanQzcHBMTzdRd2hqakNLMUhjNUctMjd5SmxwN1JNTGE1bjBjOHRfRllaT2dEYm5JenNMSFdsSmNjRjd3UERFX2liWjFzb3RuNWY1RkE4U2s4bU01ZEcyUXZsQVJ2bFRQLUlsaFFXd0V4VEFqQTJDZkp6dko5OVI0?oc=5",
-       "fuente": "El Sol de Nayarit",
-       "pais": "MX",
-       "fecha": "2026-12-07",
+       "titulo": "HMU Issues Precautionary Boil Water Advisory After Main Break",
+       "url": null,
+       "fuente": "KSOM",
+       "pais": "US",
+       "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.623
+        "miedo": 0.988
        }
       },
       {
-       "titulo": "\"Laguna\" de agua estancada genera preocupación y malestar en las 47 Hectáreas",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFNzXzdsWVBfeWNHcWZhVFpTb195dkU1Vl9CTVRDZXVmYVZFMWpNYS1aanExTnB5RG4tdWdUX3hnZkRfbEE4SzZ4Rm13VndBLTRvSDBwWkVlcUhCaXVpOVdJTFpLdGREYTFLMXROcVpMWTVQNU4zRzhoU0EyTzM3SGo4ZUF1Unl1enh2cXdLM2w3bHFoclBELW1XMXlXNE9NQTI4RkUwZmZVcFZWeTlGNzlJdw?oc=5",
-       "fuente": "Jujuy Al Momento",
-       "pais": "MX",
+       "titulo": "Diamond Bar water main break forces some evacuations and a sinkhole, LA County firefighters say",
+       "url": null,
+       "fuente": "CBS News",
+       "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.987
+       }
+      },
+      {
+       "titulo": "Overnight Water Outage Planned for Duleek as Network Upgrades Progress",
+       "url": null,
+       "fuente": "LMFM",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.985
+       }
+      },
+      {
+       "titulo": "Meridian water main break leads to multi-day road closure",
+       "url": null,
+       "fuente": "KTVB",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.982
+       }
+      },
+      {
+       "titulo": "Report: 900 Million People Face Severe Water Problems",
+       "url": null,
+       "fuente": "blue News",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.982
+       }
+      },
+      {
+       "titulo": "Las Mojoneras Will Be Without Water for Nine Hours",
+       "url": null,
+       "fuente": "Puerto Vallarta News",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.982
        }
       }
      ],
      "a_serviria": [
-      {
-       "titulo": "Los seis pescadores rescatados en Córdoba: cómo sobrevivieron a una crecida, un ataque de abejas y la falta de agua",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajdkN1BkZVJubFltSlh4azN1bm5hQWl4WjNUWHlQc3NVXzBMY0VFV2YxWXRnYWxSclo4SkFlNnEwOFUyemlxN0hoTWhJUmZVM200TjVPb0VTX21EbXUtb2NIa0RTWHNKY2Y0Z3hOakplcTYyZHJPT1lTcGdjTWR2dWU5d2x6RVdLWjdiQk5ZblBUbVAyU2FNZFN5RmRmcjFoc2wzQmp6c3F5d19LVERSQ3oydExtYWJacG01UU9iLWtuTzJlb1E?oc=5",
-       "fuente": "Clarin.com",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {},
-       "puntaje": 0.443
-      },
       {
        "titulo": "Acusan falta de apoyo estatal para concretar proyectos de agua potable rural en Osorno",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTF9MUXBFOWpPb3pzSDdGN3NQdUo4VmsxNGR5X3d2TE9RVnBkemNNMmpsMVJnS09JX0hNeE83S1czVzlnbVREYWpweC1DMmhNTHlvemVIdDRROGpYMTZrTHNGTVlhNjJ1aTlZVlVlM3BPcXJDZVhuLXFuZ3d2QV9jSVZEMUdpUlY0S2hKalJkNkxuVGxfMk9ORTR3?oc=5",
@@ -92,31 +122,7 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.443
-      }
-     ],
-     "b_serviria": [
-      {
-       "titulo": "Vecinos de Nuevo Amanecer bloquean Colosio por falta de agua y electricidad",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORV9kX1ppWkctRDBYdlI5YzJRTi1KcUtqZEd4MDJwM2VCMmZUNDdFNlpmNGNqRXRlanQzcHBMTzdRd2hqakNLMUhjNUctMjd5SmxwN1JNTGE1bjBjOHRfRllaT2dEYm5JenNMSFdsSmNjRjd3UERFX2liWjFzb3RuNWY1RkE4U2s4bU01ZEcyUXZsQVJ2bFRQLUlsaFFXd0V4VEFqQTJDZkp6dko5OVI0?oc=5",
-       "fuente": "El Sol de Nayarit",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.623
-       },
-       "puntaje": 0.589
-      },
-      {
-       "titulo": "\"Laguna\" de agua estancada genera preocupación y malestar en las 47 Hectáreas",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFNzXzdsWVBfeWNHcWZhVFpTb195dkU1Vl9CTVRDZXVmYVZFMWpNYS1aanExTnB5RG4tdWdUX3hnZkRfbEE4SzZ4Rm13VndBLTRvSDBwWkVlcUhCaXVpOVdJTFpLdGREYTFLMXROcVpMWTVQNU4zRzhoU0EyTzM3SGo4ZUF1Unl1enh2cXdLM2w3bHFoclBELW1XMXlXNE9NQTI4RkUwZmZVcFZWeTlGNzlJdw?oc=5",
-       "fuente": "Jujuy Al Momento",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "miedo": 0.528
-       },
-       "puntaje": 0.464
+       "puntaje": 0.444
       },
       {
        "titulo": "Los seis pescadores rescatados en Córdoba: cómo sobrevivieron a una crecida, un ataque de abejas y la falta de agua",
@@ -125,7 +131,40 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.01
+       "puntaje": 0.436
+      }
+     ],
+     "b_serviria": [
+      {
+       "titulo": "Water main break shuts down South Stratford Drive as crews make repairs",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGdLMV8yaHNEcy1YeWF4Z2Q4ZWQ3X3k1cnUxMHpVeEVIaV96T0RxY0dDNUQwTk5oWTU1akdtSndGb0htazctMDVoR2FvOEEzVk5FbzJlNHphYTV3WC1fMzd0UXotcmtHSmZLU2ktbkllRDc5N2JWSnlYcXZHN1IxS3BOLVgxZzlVOEtBRHNsVXAweGI2bnNwMXVickZmekRDMHhhTjFuZw?oc=5",
+       "fuente": "KBOI",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.928
+       },
+       "puntaje": 1.076
+      },
+      {
+       "titulo": "\"Laguna\" de agua estancada genera preocupación y malestar en las 47 Hectáreas",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFNzXzdsWVBfeWNHcWZhVFpTb195dkU1Vl9CTVRDZXVmYVZFMWpNYS1aanExTnB5RG4tdWdUX3hnZkRfbEE4SzZ4Rm13VndBLTRvSDBwWkVlcUhCaXVpOVdJTFpLdGREYTFLMXROcVpMWTVQNU4zRzhoU0EyTzM3SGo4ZUF1Unl1enh2cXdLM2w3bHFoclBELW1XMXlXNE9NQTI4RkUwZmZVcFZWeTlGNzlJdw?oc=5",
+       "fuente": "Jujuy Al Momento",
+       "pais": "MX",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.834
+       },
+       "puntaje": 0.912
+      },
+      {
+       "titulo": "Los seis pescadores rescatados en Córdoba: cómo sobrevivieron a una crecida, un ataque de abejas y la falta de agua",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajdkN1BkZVJubFltSlh4azN1bm5hQWl4WjNUWHlQc3NVXzBMY0VFV2YxWXRnYWxSclo4SkFlNnEwOFUyemlxN0hoTWhJUmZVM200TjVPb0VTX21EbXUtb2NIa0RTWHNKY2Y0Z3hOakplcTYyZHJPT1lTcGdjTWR2dWU5d2x6RVdLWjdiQk5ZblBUbVAyU2FNZFN5RmRmcjFoc2wzQmp6c3F5d19LVERSQ3oydExtYWJacG01UU9iLWtuTzJlb1E?oc=5",
+       "fuente": "Clarin.com",
+       "pais": "MX",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.028
       }
      ]
     },
@@ -133,47 +172,88 @@
      "subtema": "Electricidad",
      "por_pais": {
       "MX": {
-       "items": 35,
-       "furia": 2,
+       "items": 37,
+       "furia": 1,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 0.428,
+       "peso_furia": 0.346,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 68,
+       "items": 73,
        "furia": 0,
-       "miedo": 0,
+       "miedo": 47,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
+       "peso_miedo": 38.837,
        "peso_antipatia": 0.0
       }
      },
      "intensidad_media": {
-      "furia": 0.65
+      "furia": 0.588,
+      "miedo": 0.902
      },
-     "emocion_dominante": "furia",
+     "emocion_dominante": "miedo",
      "titulares": [
       {
-       "titulo": "Protestan vecinos de Rosarito por más de 7 días sin luz y recibos de hasta 23 mil pesos",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWRQV2NPS1NBdDVYLU1SSGMzZEhTSElVOE84eEF6a1lmWi0tOWNhN2NaNVBVcGNWQ0lVOEZDUmhjVVdsUmlJUXFHNnVSaFUtR1JOWWVPU3ViZUhRS2M1Q1BWYjc0UHJDWVFfcVZIMFppTXV2LXR2X2ticzB5M0FfU2dNVVhkclpBZ1pVWDBtOGE3clBJcFk0dVQ4c2FhRUM2cnY1VXRhS0RGREloeUFJQmRYdw?oc=5",
-       "fuente": "VerazInforma.com",
-       "pais": "MX",
-       "fecha": "2026-12-07",
+       "titulo": "Santa Ana winds spark concerns of power outages and downed trees",
+       "url": null,
+       "fuente": "Los Angeles Times",
+       "pais": "US",
+       "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.65
+        "miedo": 0.989
        }
       },
       {
-       "titulo": "¡Se les echó a perder la comida! Habitantes de Rosarito protestan tras ocho días sin luz",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRklCSmo0d1Y5a3BJakpXT29IUXNEWVYxa2RLTThNdVFCM2FwenRPc1VsRGlDSE96Q1k1YmFVZ2U3RzdmNGM3WE1nM294S3lGcS12X1dRV25qVTZZQU5yQmk5UXlaVVI4RklVem5qTy1aOE5zdzlCb3JCQmZDX2QtTjlQWjlwS3QySWpObGJPc3h1dHlBalltUWtVdlVUQlVvNGdvVWFzaW5WU2tIUUJQbGVkcGpsVklLMkFDNWxWRmROak9vZ1JGMzlfblF4NVJu?oc=5",
-       "fuente": "TV Azteca Baja California",
-       "pais": "MX",
+       "titulo": "Thousands of CT power outages reported Monday evening amid strong winds",
+       "url": null,
+       "fuente": "CT Insider",
+       "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {
-        "furia": 0.65
+        "miedo": 0.988
+       }
+      },
+      {
+       "titulo": "Downtown Morgantown power outage planned Wednesday: What to know",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLUJ6SXFWcVowTVlsUWRCdGF5NmdKNVJyUnRXaFlRU3pTS2IyQnFUNnRmZ1RkaTlybXo4blBGYlpLcWFRY1RBVVhGRE1XV2JwOTNjajM3dmxydnROdkg0RXlUYjFvdFNHb0pyM1A4OWFid2pBUzBpYU5tOW4zaGh6OWNMSFNIRnZGQW00OFB0WWNKUGRfWVVOeVFCeEZkYVhD?oc=5",
+       "fuente": "WDTV 5",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.988
+       }
+      },
+      {
+       "titulo": "Here come the possible power outages. Wind advisory issued for Olympia area",
+       "url": null,
+       "fuente": "The Olympian",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.988
+       }
+      },
+      {
+       "titulo": "Thousands of CT power outages reported Monday evening amid strong winds",
+       "url": null,
+       "fuente": "CTPost",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.988
+       }
+      },
+      {
+       "titulo": "Mon Power planning power outage Wednesday for downtown Morgantown",
+       "url": null,
+       "fuente": "WV MetroNews",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.987
        }
       }
      ],
@@ -185,16 +265,7 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.443
-      },
-      {
-       "titulo": "Advierten a canadienses cómo prepararse ante un gran apagón digital",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUlBQMTZabV81ak1hYkMzZ2cybmViM2ZPdkZBVmZUb25wSFcyWlZwMHNvY3JYMWVqUjh3MjdVY24tdl9Vc25tWlM3LTR0aXZNYzhQT0ExM0JqX3hXbHVDLW9FVzRkSlMyUmdmYVJ4WnBpb3hOZ0JGNXZjRkRFU1AwSjFtRktHd0RMbjAxWGhEb0trOUdqTkVtWFFwUDdCdUZUdFdmWg?oc=5",
-       "fuente": "frequencynews.ca",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.444
       },
       {
        "titulo": "Sputnik-S: ¿Qué es y cómo el proyecto de Rusia podría provocar un apagón mundial?",
@@ -203,40 +274,51 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.442
+      },
+      {
+       "titulo": "Advierten a canadienses cómo prepararse ante un gran apagón digital",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUlBQMTZabV81ak1hYkMzZ2cybmViM2ZPdkZBVmZUb25wSFcyWlZwMHNvY3JYMWVqUjh3MjdVY24tdl9Vc25tWlM3LTR0aXZNYzhQT0ExM0JqX3hXbHVDLW9FVzRkSlMyUmdmYVJ4WnBpb3hOZ0JGNXZjRkRFU1AwSjFtRktHd0RMbjAxWGhEb0trOUdqTkVtWFFwUDdCdUZUdFdmWg?oc=5",
+       "fuente": "frequencynews.ca",
+       "pais": "MX",
+       "fecha": "2026-12-07",
+       "emociones": {},
+       "puntaje": 0.441
       }
      ],
      "b_serviria": [
       {
-       "titulo": "Protestan vecinos de Rosarito por más de 7 días sin luz y recibos de hasta 23 mil pesos",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWRQV2NPS1NBdDVYLU1SSGMzZEhTSElVOE84eEF6a1lmWi0tOWNhN2NaNVBVcGNWQ0lVOEZDUmhjVVdsUmlJUXFHNnVSaFUtR1JOWWVPU3ViZUhRS2M1Q1BWYjc0UHJDWVFfcVZIMFppTXV2LXR2X2ticzB5M0FfU2dNVVhkclpBZ1pVWDBtOGE3clBJcFk0dVQ4c2FhRUM2cnY1VXRhS0RGREloeUFJQmRYdw?oc=5",
-       "fuente": "VerazInforma.com",
-       "pais": "MX",
+       "titulo": "Downtown Morgantown power outage planned Wednesday: What to know",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLUJ6SXFWcVowTVlsUWRCdGF5NmdKNVJyUnRXaFlRU3pTS2IyQnFUNnRmZ1RkaTlybXo4blBGYlpLcWFRY1RBVVhGRE1XV2JwOTNjajM3dmxydnROdkg0RXlUYjFvdFNHb0pyM1A4OWFid2pBUzBpYU5tOW4zaGh6OWNMSFNIRnZGQW00OFB0WWNKUGRfWVVOeVFCeEZkYVhD?oc=5",
+       "fuente": "WDTV 5",
+       "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {
-        "furia": 0.65
+        "miedo": 0.988
        },
-       "puntaje": 0.627
+       "puntaje": 1.187
       },
       {
-       "titulo": "¡Se les echó a perder la comida! Habitantes de Rosarito protestan tras ocho días sin luz",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRklCSmo0d1Y5a3BJakpXT29IUXNEWVYxa2RLTThNdVFCM2FwenRPc1VsRGlDSE96Q1k1YmFVZ2U3RzdmNGM3WE1nM294S3lGcS12X1dRV25qVTZZQU5yQmk5UXlaVVI4RklVem5qTy1aOE5zdzlCb3JCQmZDX2QtTjlQWjlwS3QySWpObGJPc3h1dHlBalltUWtVdlVUQlVvNGdvVWFzaW5WU2tIUUJQbGVkcGpsVklLMkFDNWxWRmROak9vZ1JGMzlfblF4NVJu?oc=5",
-       "fuente": "TV Azteca Baja California",
-       "pais": "MX",
-       "fecha": "2026-12-07",
+       "titulo": "Virgin Islands residents demand state of emergency as rolling power outages continue",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTWVzay02Ujc1dzBTdkYwTElHSTEtN0hEZmQtcWkwY1ZmN1Vhcm5DRGJ1aGdaa1NaRmFSVXVUTk5XaWFTVEpUQW5ISGJKQ00zTjF2SlNtWVBLLUFPSXhGUW9wM00tTnJaMVg5OUNuUTQ2UzZLajBJM2pnOUlJNUo0MS11clV3SVhoZ3NSbXJ3YTdCQi1vc1lmLTdsVWhjZVgxOXI0Nk1xdGcwMkhWemdvZWZIUF9qakU?oc=5",
+       "fuente": "NBC News",
+       "pais": "US",
+       "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.65
+        "miedo": 0.983
        },
-       "puntaje": 0.627
+       "puntaje": 1.178
       },
       {
-       "titulo": "CFE desmiente apagón masivo de 10 horas en 20 municipios de Chiapas: estos serán los cortes de luz por mantenimiento",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbml4a0ZTMkhXNktqd1U0ZVV6bEkxeTdqTWd2SWtXVUVSN2FNSFhrMk4tWC13bE1uZWJ3Z3JJRnZ2cWFfWGg5S1JrZVRKUzZvS0VTdUZ6cmt4QXY3R200czQtNWdzc2gyVnF2UWpPSHU4bWdKOUdpN1kwR19Mb1ZSNk1DTnNPVHczRXZ4anMyYXliUTZ4cURZeUFFT3o0aHRveUJYc3c0Y3QtRG1SZFhkZjktb1c1U1ZZSmZCYkJndHRtdmxsTzlHMU9iaFFha0dqQzM1N2VpU0c5LVZsRUtPcw?oc=5",
-       "fuente": "Crónica de Xalapa",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {},
-       "puntaje": 0.01
+       "titulo": "Widespread power outages in Dnipro and two districts of region due to attack on DTEK power facility",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQjQ0ZnNtQXJRNU9rX0tTZE5scUFNVVZwWHZ1UUVieXhucWlScjBrdFdYWXNPSHhGSVNGT0s4aGxZcUVzdGRWNEZES3F1cVc2ck9NU0J1b24wdWJFV0xKTlJDMDRCQ2NBV3lKempXRnBubEVCRXR6S2JNNThlcEZxenpuZlF0S2o2dTNxWEF4Zl80Y2lJcmdXazNXS1JLemViTmdLYjJHMldBNDVvLUFTRE8zalFVblZydThzdDJ1NDgwa2Y0dGFDX2Jpd29GdmdxZDU5bHFNb9IB1wFBVV95cUxPQjQ0ZnNtQXJRNU9rX0tTZE5scUFNVVZwWHZ1UUVieXhucWlScjBrdFdYWXNPSHhGSVNGT0s4aGxZcUVzdGRWNEZES3F1cVc2ck9NU0J1b24wdWJFV0xKTlJDMDRCQ2NBV3lKempXRnBubEVCRXR6S2JNNThlcEZxenpuZlF0S2o2dTNxWEF4Zl80Y2lJcmdXazNXS1JLemViTmdLYjJHMldBNDVvLUFTRE8zalFVblZydThzdDJ1NDgwa2Y0dGFDX2Jpd29GdmdxZDU5bHFNbw?oc=5",
+       "fuente": "Ukranews",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.766
+       },
+       "puntaje": 0.801
       }
      ]
     },
@@ -249,12 +331,12 @@
        "miedo": 1,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.153,
+       "peso_miedo": 0.974,
        "peso_antipatia": 0.0
       }
      },
      "intensidad_media": {
-      "miedo": 0.562
+      "miedo": 0.987
      },
      "emocion_dominante": "miedo",
      "titulares": [
@@ -265,7 +347,7 @@
        "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.987
        }
       }
      ],
@@ -278,9 +360,9 @@
        "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.987
        },
-       "puntaje": 0.508
+       "puntaje": 1.185
       }
      ]
     },
@@ -307,7 +389,7 @@
      "subtema": "Calles y drenaje",
      "por_pais": {
       "MX": {
-       "items": 1,
+       "items": 2,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -340,38 +422,49 @@
      "subtema": "Robos y delitos",
      "por_pais": {
       "MX": {
-       "items": 51,
+       "items": 53,
        "furia": 1,
-       "miedo": 5,
+       "miedo": 2,
        "antipatia": 0,
-       "peso_furia": 0.309,
-       "peso_miedo": 0.846,
+       "peso_furia": 0.425,
+       "peso_miedo": 1.102,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 52,
+       "items": 56,
        "furia": 0,
-       "miedo": 0,
-       "antipatia": 0,
+       "miedo": 1,
+       "antipatia": 5,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
-       "peso_antipatia": 0.0
+       "peso_miedo": 0.899,
+       "peso_antipatia": 2.561
       }
      },
      "intensidad_media": {
-      "miedo": 0.585,
-      "furia": 0.699
+      "furia": 0.652,
+      "miedo": 0.807,
+      "antipatia": 0.704
      },
-     "emocion_dominante": "miedo",
+     "emocion_dominante": "antipatia",
      "titulares": [
       {
-       "titulo": "Inseguridad en barrio Ciudadela: vecinos denuncian robos reiterados y exigen mayor presencia policial por la noche",
-       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcGMyVDY4Sko5blZnVTl4UmJibzZrOExhdUprRENveGs2RjZLazVmRnFvZFZROWtkLUJ4NmxncGk5d3JMUlRQWFlPY0J4ZXRDTWtVRENMcmFObTVZQmlra3JCdGZ0YlZfdUZJYXNrUVcyY1JwdEdMaGpkNDl6NTFvNy0xZnI1cmdqbjQwLUVJQ0RNVFlKQXZxSGlSU2R3SW5tUVFMYjB3NVVveHF2ejZhaFh6c1hscWx5TlM0SFBPX3dqbGVfc1RodGJHS2REaGlNRnNTQVBKYlRjS2x2SW1JXzBnSWxrWmc3Sk1ZZkN5b3M?oc=5",
-       "fuente": "Mirador Provincial",
-       "pais": "MX",
-       "fecha": "2026-12-07",
+       "titulo": "U.S. Warns Myanmar’s $35 Billion Scam Economy Fuels Transnational Crime",
+       "url": null,
+       "fuente": "La Voce di New York",
+       "pais": "US",
+       "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.699
+        "miedo": 0.948
+       }
+      },
+      {
+       "titulo": "‘Atrocious, drawn-out’ crime: Idaho caregiver gets up to 30 years in prison",
+       "url": null,
+       "fuente": "Idaho Statesman",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.89
        }
       },
       {
@@ -381,60 +474,41 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.675
+        "miedo": 0.825
        }
       },
       {
-       "titulo": "Inseguridad empresarial en Yucatán: la percepción es “una señal de alerta temprana”",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTlvVDBONS1GT3VSUkhIREpGZHhPZ0N5Ny1IclRPVzR6dDlla1hoSWtrcFVMSHlZQ21QeXRrV0JzQk85bzZYY0VMRndlZjJCMEIwUzJsbUIyMzM5NF84cGlhUTRwT3RRbThXMWtYZUlvSURreWpMZFRKMTBfdmF3NldVZnRUam9tdm5lUU5Ic0RtQjdMMjdXWFV1MWU1Smg2Z0huZmo5SURtb0djUlgtaEtQOEtFd2dFWlcwcGF3aDhBVW4tVmZUZE1B?oc=5",
-       "fuente": "Diario de Yucatán",
-       "pais": "MX",
+       "titulo": "John Bolton’s other crime was turning on Trump | Editorial",
+       "url": null,
+       "fuente": "Sun Sentinel",
+       "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "antipatia": 0.801
        }
       },
       {
-       "titulo": "Brasil: ANJL alerta sobre la inseguridad jurídica y la pérdida de inversiones en el mercado de apuestas",
-       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRXU5RElFcFl0Ym5CN2Z4Vi1vVll2bHowLWtlWUZ2THJ5UzR1SnAxNGZaNkFHWDNvZERqc2pJbjJVTEozMEtRbjJaZDhsZVpPVFZ0Y05jNUFSMGJCX0pYeXpQZmpNQ1dtWTFiLXF1V2lpbmtuZ0tlRUF2dWRZVWhPTVgtZDVqMEtCWGY2WnZPOWJEeWtFeDBXbGczQUVXOTkyZzVUYWtHbGp2VDQySTZOVFZDUzFudjZLa2Q2eTVNV0ZhM2NfemxFelQ0MG9kZWJFS0t4aTJOd0xST29GWHFBQl9EZi1jVUFkTWtGRWtPRTVNc08zUW5QWUYtbw?oc=5",
-       "fuente": "Yogonet",
-       "pais": "MX",
+       "titulo": "Forced Labour of Ethnic Minorities in China Constitutes Crimes Against Humanity, Human Rights Group Claims",
+       "url": null,
+       "fuente": "Human Rights Research Center | HRRC",
+       "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "antipatia": 0.704
        }
       },
       {
-       "titulo": "Boca del Río alerta por inseguridad y falta de servicios ante proximidad de temporada de verano",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNenktTlhwcDA5T0tRZ1lZU2Q0SmowNm5pMXpFS2VEbk1wSU05b1JQSE1hRXFnYkdJX2xjaS1MbXp0TVNIQ3ExZ0F3YUdqZHFlLUJIRkJGVFpwM080Y2hiNmxqRWItcXFCck9zZUR2NlEwb0FBSTJ5a3Z1ZDc3M3hkcks4NHJzMVlvb1dBSGxZM0I3aURoeUV0S0NRQXZSS1dtVUdIWUQxdWFfNGFTZEtFUEM2dE0tNjR6WHE1cjVXazcySVFzdzFxdnI5WEo?oc=5",
-       "fuente": "radio uno 93.7",
+       "titulo": "¡La extorsión asfixia a los comercios! Negocios de Veracruz enfrentan inseguridad durante el gobierno de Rocío Nahle",
+       "url": null,
+       "fuente": "Azteca Veracruz",
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.562
-       }
-      },
-      {
-       "titulo": "Inseguridad aleja rutas de transporte de carga en Puebla: robos aumentan hasta un 150%. Esta es la nueva zona de peligro",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzNSa1g1NndiV0Vmc2tKMkhNS3liZXZEcWZncHV5VHlTS1ZSYW9WZjl4ZDNLdW5uYXFwMHJoZnFFYTN5Q0R1TGt4MXJsWW1oTko4RVBXUW1zR3gtVl9WaTlSRWpzSXBTeTRPQ2JkWERQa2plYlMxMi1SRFRRR1R6Q2tiaVRDOUxvSnVkU3pfRVEtaHJqTnBnSzh6TnJyNGx3OWMxWTFjbEFzdE5TUFQ1N3RIdE9kN2x0?oc=5",
-       "fuente": "Azteca Puebla",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "miedo": 0.562
+        "furia": 0.652
        }
       }
      ],
      "a_serviria": [
-      {
-       "titulo": "How to turn off the tap for organized crime: integrity in the pharmaceutical industry",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSVpkUGhTWTFIVElLcUtEOGJoeE1jZlQ5bXhqQXpsNDd5MHN1RXAtOUJTc3pJQ2twYzE4WDhGMURFaTY1T3NmMTc3bng3aHlwSnFWaDFXYzZ1ZHhtcjZ3STkxR244QVJPYnZZekNlRTY5UFI5cTMtYVBfd3hOWmxjSWNSLVpHUVJHc1N6RzZGd0V3TmVLUXV1Z3dRUjRtTllSVmZvUEk2MENBWktFSExNZjlpYllNR0tYQ1h2bkdrUEx0WnY3X1E0SmtyQmNXcjRkTnZWVkg1Zw?oc=5",
-       "fuente": "United Nations Office on Drugs and Crime",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {},
-       "puntaje": 0.443
-      },
       {
        "titulo": "Crime Stoppers seeks tips after Nov. 23 shooting at Greensboro Extended Stay America",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1ptRXFOZ2E2eTV0Rm9xcG0wdktZQ19Ea0tVblY5MW1sZUVPMkRoWUxOc2JoY0ZYTV8tTmxFd09zY2VUX2dRVVpvMTRDdnMxeUx3Rk13ekZTUjVaV20zUUJiNnNjWEMyR1hGUjR2cGhsMkh4eEhPR255ay1DYk5VRXVNVWZTQkdXZy1SRXNxNG9ESDEwNDJNVHo2ZHE5eW0wREM2OHJ4ZGJDeGlITDFmZ1ZB?oc=5",
@@ -442,7 +516,7 @@
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.444
       },
       {
        "titulo": "Cómo se vive la inseguridad alimentaria en hogares de seis países",
@@ -451,21 +525,19 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.384
+       "puntaje": 0.442
+      },
+      {
+       "titulo": "How to turn off the tap for organized crime: integrity in the pharmaceutical industry",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSVpkUGhTWTFIVElLcUtEOGJoeE1jZlQ5bXhqQXpsNDd5MHN1RXAtOUJTc3pJQ2twYzE4WDhGMURFaTY1T3NmMTc3bng3aHlwSnFWaDFXYzZ1ZHhtcjZ3STkxR244QVJPYnZZekNlRTY5UFI5cTMtYVBfd3hOWmxjSWNSLVpHUVJHc1N6RzZGd0V3TmVLUXV1Z3dRUjRtTllSVmZvUEk2MENBWktFSExNZjlpYllNR0tYQ1h2bkdrUEx0WnY3X1E0SmtyQmNXcjRkTnZWVkg1Zw?oc=5",
+       "fuente": "United Nations Office on Drugs and Crime",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.438
       }
      ],
      "b_serviria": [
-      {
-       "titulo": "Inseguridad en barrio Ciudadela: vecinos denuncian robos reiterados y exigen mayor presencia policial por la noche",
-       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcGMyVDY4Sko5blZnVTl4UmJibzZrOExhdUprRENveGs2RjZLazVmRnFvZFZROWtkLUJ4NmxncGk5d3JMUlRQWFlPY0J4ZXRDTWtVRENMcmFObTVZQmlra3JCdGZ0YlZfdUZJYXNrUVcyY1JwdEdMaGpkNDl6NTFvNy0xZnI1cmdqbjQwLUVJQ0RNVFlKQXZxSGlSU2R3SW5tUVFMYjB3NVVveHF2ejZhaFh6c1hscWx5TlM0SFBPX3dqbGVfc1RodGJHS2REaGlNRnNTQVBKYlRjS2x2SW1JXzBnSWxrWmc3Sk1ZZkN5b3M?oc=5",
-       "fuente": "Mirador Provincial",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.699
-       },
-       "puntaje": 0.699
-      },
       {
        "titulo": "\"Les hacen guardia de noche\": vecinos de Calilegua viven con miedo por la inseguridad",
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOanlIRlhRa293dDNWNWpLeXFXYVZ6RjUxQXZwbkNLSkF3aGF3eHhINGRrT2NaMHltR3FZc2NNZ3ZyTWptN3hMSEtlbGpaTWgtRFFPY1djZTlpMGhxdXFocmtfR1FoQWN4TFZORUQzR0Vmb3lNLUFrel9tYlhoNTJ4eC1pWWNIVEJvLXVrZzY5TS01X3M1bGUyNl9FNkYzZ2JYYkE?oc=5",
@@ -473,20 +545,29 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.675
+        "miedo": 0.825
        },
-       "puntaje": 0.663
+       "puntaje": 0.897
       },
       {
-       "titulo": "Inseguridad empresarial en Yucatán: la percepción es “una señal de alerta temprana”",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTlvVDBONS1GT3VSUkhIREpGZHhPZ0N5Ny1IclRPVzR6dDlla1hoSWtrcFVMSHlZQ21QeXRrV0JzQk85bzZYY0VMRndlZjJCMEIwUzJsbUIyMzM5NF84cGlhUTRwT3RRbThXMWtYZUlvSURreWpMZFRKMTBfdmF3NldVZnRUam9tdm5lUU5Ic0RtQjdMMjdXWFV1MWU1Smg2Z0huZmo5SURtb0djUlgtaEtQOEtFd2dFWlcwcGF3aDhBVW4tVmZUZE1B?oc=5",
-       "fuente": "Diario de Yucatán",
+       "titulo": "GRAVE OLA DE INSEGURIDAD EN USHUAIA: UPSRA EXIGE MAYOR PROTECCIÓN PARA LOS VIGILADORES ANTE EL AUMENTO DE LOS ROBOS Y LA VIOLENCIA",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVXlRX21nLXdXUWRMeFk3TWtWcmlUM3ZkSVZuaWhvbHZrSDdYVzJrZzQ1QUlSR1hMMzR1elM0Q1FlRTVxWE5GdzNiY2FKOGVRbVdxbmYycXB4cGxISDVZdEF1S1NqTVhSeGhMWVhLN3hiMTlKaklUNUM3NGdFbHhJQWlEV19VUmZKbE5vYkRwa3I3UzRJNWpqcDFOWGdjTjhXTU41M1BvbEJVb3NhdVU3UHcxeGFLbV9QbWVHYzRPOXo1dk52Njk0d2NiUTRGWG00UENRZlZQWk5KaU5JUHZuVXgtd3FEUEhpQWxBRFdkaFpIdw?oc=5",
+       "fuente": "La Voz del Vigilador",
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.649
        },
-       "puntaje": 0.508
+       "puntaje": 0.626
+      },
+      {
+       "titulo": "How to turn off the tap for organized crime: integrity in the pharmaceutical industry",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSVpkUGhTWTFIVElLcUtEOGJoeE1jZlQ5bXhqQXpsNDd5MHN1RXAtOUJTc3pJQ2twYzE4WDhGMURFaTY1T3NmMTc3bng3aHlwSnFWaDFXYzZ1ZHhtcjZ3STkxR244QVJPYnZZekNlRTY5UFI5cTMtYVBfd3hOWmxjSWNSLVpHUVJHc1N6RzZGd0V3TmVLUXV1Z3dRUjRtTllSVmZvUEk2MENBWktFSExNZjlpYllNR0tYQ1h2bkdrUEx0WnY3X1E0SmtyQmNXcjRkTnZWVkg1Zw?oc=5",
+       "fuente": "United Nations Office on Drugs and Crime",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.024
       }
      ]
     },
@@ -494,29 +575,40 @@
      "subtema": "Violencia",
      "por_pais": {
       "MX": {
-       "items": 10,
+       "items": 11,
        "furia": 0,
        "miedo": 1,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.133,
+       "peso_miedo": 0.627,
        "peso_antipatia": 0.0
       },
       "US": {
        "items": 9,
        "furia": 0,
-       "miedo": 0,
-       "antipatia": 0,
+       "miedo": 1,
+       "antipatia": 1,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
-       "peso_antipatia": 0.0
+       "peso_miedo": 0.962,
+       "peso_antipatia": 0.459
       }
      },
      "intensidad_media": {
-      "miedo": 0.528
+      "miedo": 0.887,
+      "antipatia": 0.767
      },
      "emocion_dominante": "miedo",
      "titulares": [
+      {
+       "titulo": "Person killed in road rage shooting in North Carolina, leaving neighbors concerned",
+       "url": null,
+       "fuente": "WRAL",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.981
+       }
+      },
       {
        "titulo": "Drones, asesinatos, heridos y miedo paralizan actividades en zonas de Guadalupe y Calvo",
        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMUdFbHIwN0xvcGJTc1dOeFcwMUlpcXpzNjdrLXRvQ2FqYURONlZERy1rWlRmN095ZlRVVDZnQ0Z4WlAxMFdsZDc5MlR2d0ZoYUhiYm10REhLOHY2YmFmUGxyMmRHODZBaWpCUWVwY3gzM3A1Y1BCRk1UMmVqY3VQM1ZSTkhVQnFwVXRzZlVQNDg5LTVTeHB6NnpVclp6azRiOFNFVmRrcC1aRGJaWVBUZ19uWHNQM0pfVnRTalBJNWU?oc=5",
@@ -524,7 +616,17 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.792
+       }
+      },
+      {
+       "titulo": "La asesina que se escapó de una prisión en Bélgica intercambiándose la ropa con su hija",
+       "url": null,
+       "fuente": "Yahoo",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "antipatia": 0.767
        }
       }
      ],
@@ -537,9 +639,9 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.792
        },
-       "puntaje": 0.464
+       "puntaje": 0.843
       }
      ]
     },
@@ -547,7 +649,7 @@
      "subtema": "Desaparecidos",
      "por_pais": {
       "MX": {
-       "items": 2,
+       "items": 3,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -556,7 +658,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 3,
+       "items": 4,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -575,116 +677,53 @@
      "subtema": "Policía y justicia",
      "por_pais": {
       "MX": {
-       "items": 16,
-       "furia": 5,
+       "items": 17,
+       "furia": 1,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 0.824,
+       "peso_furia": 0.607,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 23,
+       "items": 29,
        "furia": 0,
-       "miedo": 0,
+       "miedo": 3,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
+       "peso_miedo": 2.345,
        "peso_antipatia": 0.0
       }
      },
      "intensidad_media": {
-      "furia": 0.571
+      "furia": 0.779,
+      "miedo": 0.882
      },
-     "emocion_dominante": "furia",
+     "emocion_dominante": "miedo",
      "titulares": [
       {
-       "titulo": "Familiares y amigos de Ramón exigen justicia por agresión en RUTA; denuncian trabas en la Fiscalía de Puebla",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZEk3cjNYLXpMb3V0a1pmZDhHNDRadXRtNFdQQVVwaWdoRmRDMUdGSWpFQWdUdXZRbEY3SGtGMXVMakFCcWxZc1lwSlN2NjBDTTgtU082eGs0b2hEU21JVks2b0ZMdHdIWm50NEVEODdYa2cydzRYS2ZmN3VMTXZsRFV5bGphOWdWczJzb3FlcGVSS19pa0xZaVFhanRTY2w1YUJJRExOTFVsOTBMei15R1F4T3pCTFlUVnpQSGc2NnFyeEd3WnpOVHNTSDB5MmhINlY5LUQtdUZIMmFWRHVxNzdzMFYzZjlYZnBz?oc=5",
-       "fuente": "El Sol de México",
-       "pais": "MX",
-       "fecha": "2026-12-08",
+       "titulo": "SkyTrain service suspended across Metro Vancouver over police incident",
+       "url": null,
+       "fuente": "CityNews Vancouver",
+       "pais": "US",
+       "fecha": "2026-12-07",
        "emociones": {
-        "furia": 0.741
+        "miedo": 0.796
        }
       },
       {
-       "titulo": "Marchan vecinos, madres de familia y colectivas para exigir justicia por Valeria víctima de feminicidio en Puebla",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRFc4TXBkZm01dHZra3ptT3ZUZlE5dktTTG1lODF4YWVoRHlpX01VcHJxWHlhcTdxMklWcDd0NHBmNmlyS1otUjloNnNYSWMxOU5fdHpEZWhHQUFDYzg0WjZseFZNelhWSlFNZzBQakJjWjF6MnhSZXZaeEFvRktzZDFCd1dhemg1RW43bWpQRGpyMzFPOVFjNjRSN0hhYkNaZGZHNkM1bUttXzJzQ2o1MDNBejV1QmJtVmxLdEppNHFsUkNieXNTVmk0bmpsUEpJT0tSb1d1SXo2MkFYcTU1NkZISzVXRUZwSnc?oc=5",
-       "fuente": "Urbano Puebla",
+       "titulo": "¡Violencia sin freno en RUTA! Dos agresiones en un fin de semana exhiben la inseguridad y la falta de justicia en Puebla",
+       "url": null,
+       "fuente": "Azteca Puebla",
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {
-        "furia": 0.528
-       }
-      },
-      {
-       "titulo": "Exigen justicia para Valeria vecinos de los Héroes y madres de familia donde la menor estudiaba la primaria",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTUZpZmFlSUQzRGlPak9mb3dac3lJVjRVS05pMFo3eFRQRWFHZXZNWDAtbEVqdF9ITGgwN25VR2dmZUw3WEdCaF80RENMZzR2bEJkWTJfYjVtZ0pDVGhOeEkweVhRcjB2a3d0RXZrdzlFc2FIdFdFX1R0aVc1LXYyNUZjQktUYlJRRktOOHozM2YwZ3dHNTNOd0RCU3puM3Q3aUhSakhVZDFLQmdPLVNxMTV0b3hhMkdSWk9LV0x3b3d0NEZZdGREUHZDSzNKek5DOGY4eTVITUVZZw?oc=5",
-       "fuente": "Acento 21",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.528
-       }
-      },
-      {
-       "titulo": "Vecinos y ciudadanos marchan para exigir justicia por el feminicidio de la niña Valeria en Puebla",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbmNNS1RzbVZOUllnSWswMVhlVFp4ZkEyVnBjRzBMNjBrZUxpTE5sOU5IWS1HR0JjWkhCRkJHTFdPQ2JEeWpjaGpleVJtQ296R0ZHS2I4eUI2X3J2RE4zRlhCSkVRMGxWV0d5eS1ZWDlNUHJhZ3k5eVdObjl1Nl9ENS1VcVlEbk9MNWpELWtRVjhKYU0zbzIxdm9IbWU1dXlRMENNTmZ6SUdtRVQxaXFBc3JnZzgtU0NUX3E2WEJCWGMwWHkwMUdzTlg2eVJ4TFNhbXdlSlQ2V2FDN1hfSmc?oc=5",
-       "fuente": "LatinUS",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.528
-       }
-      },
-      {
-       "titulo": "Vecinos y colectivas marchan en Los Héroes para exigir justicia por Valeria, de 7 años",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0RidDJTNzFScGVfQ0ZhUll1TTBFejBmaEpCby1YOVpiQkZxZjgxWE5iZUFEdWdDMlV2OWw5R0dmaW5MOWhFNjMwUVdzYkdOSXNneDV1V0FRZ3hkenl4TnRzLUhObVhlWDFFVzZDa3RWZVlQTGRsZHBCQjdETnM1QlFBVG16d200cWZwUG9xeGg1aGRpN0ZYX0NKRnF5MWV4emZhbHlYbVpxQmc?oc=5",
-       "fuente": "Curul Puebla",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.528
+        "furia": 0.779
        }
       }
      ],
      "a_serviria": [],
-     "b_serviria": [
-      {
-       "titulo": "Familiares y amigos de Ramón exigen justicia por agresión en RUTA; denuncian trabas en la Fiscalía de Puebla",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZEk3cjNYLXpMb3V0a1pmZDhHNDRadXRtNFdQQVVwaWdoRmRDMUdGSWpFQWdUdXZRbEY3SGtGMXVMakFCcWxZc1lwSlN2NjBDTTgtU082eGs0b2hEU21JVks2b0ZMdHdIWm50NEVEODdYa2cydzRYS2ZmN3VMTXZsRFV5bGphOWdWczJzb3FlcGVSS19pa0xZaVFhanRTY2w1YUJJRExOTFVsOTBMei15R1F4T3pCTFlUVnpQSGc2NnFyeEd3WnpOVHNTSDB5MmhINlY5LUQtdUZIMmFWRHVxNzdzMFYzZjlYZnBz?oc=5",
-       "fuente": "El Sol de México",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "furia": 0.741
-       },
-       "puntaje": 0.762
-      },
-      {
-       "titulo": "Marchan vecinos, madres de familia y colectivas para exigir justicia por Valeria víctima de feminicidio en Puebla",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRFc4TXBkZm01dHZra3ptT3ZUZlE5dktTTG1lODF4YWVoRHlpX01VcHJxWHlhcTdxMklWcDd0NHBmNmlyS1otUjloNnNYSWMxOU5fdHpEZWhHQUFDYzg0WjZseFZNelhWSlFNZzBQakJjWjF6MnhSZXZaeEFvRktzZDFCd1dhemg1RW43bWpQRGpyMzFPOVFjNjRSN0hhYkNaZGZHNkM1bUttXzJzQ2o1MDNBejV1QmJtVmxLdEppNHFsUkNieXNTVmk0bmpsUEpJT0tSb1d1SXo2MkFYcTU1NkZISzVXRUZwSnc?oc=5",
-       "fuente": "Urbano Puebla",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.528
-       },
-       "puntaje": 0.464
-      },
-      {
-       "titulo": "Exigen justicia para Valeria vecinos de los Héroes y madres de familia donde la menor estudiaba la primaria",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTUZpZmFlSUQzRGlPak9mb3dac3lJVjRVS05pMFo3eFRQRWFHZXZNWDAtbEVqdF9ITGgwN25VR2dmZUw3WEdCaF80RENMZzR2bEJkWTJfYjVtZ0pDVGhOeEkweVhRcjB2a3d0RXZrdzlFc2FIdFdFX1R0aVc1LXYyNUZjQktUYlJRRktOOHozM2YwZ3dHNTNOd0RCU3puM3Q3aUhSakhVZDFLQmdPLVNxMTV0b3hhMkdSWk9LV0x3b3d0NEZZdGREUHZDSzNKek5DOGY4eTVITUVZZw?oc=5",
-       "fuente": "Acento 21",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.528
-       },
-       "puntaje": 0.464
-      }
-     ]
+     "b_serviria": []
     }
    ]
   },
@@ -695,7 +734,7 @@
      "subtema": "Hospitales y medicinas",
      "por_pais": {
       "MX": {
-       "items": 82,
+       "items": 84,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -704,20 +743,102 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 127,
+       "items": 135,
        "furia": 0,
-       "miedo": 0,
-       "antipatia": 0,
+       "miedo": 3,
+       "antipatia": 1,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
-       "peso_antipatia": 0.0
+       "peso_miedo": 2.366,
+       "peso_antipatia": 0.334
       }
      },
-     "intensidad_media": {},
-     "emocion_dominante": null,
-     "titulares": [],
-     "a_serviria": [],
-     "b_serviria": []
+     "intensidad_media": {
+      "antipatia": 0.578,
+      "miedo": 0.884
+     },
+     "emocion_dominante": "miedo",
+     "titulares": [
+      {
+       "titulo": "Gateway Regional Owner Files Chapter 11 and Warns of Patient Safety Risks as Granite City Hospital Stays Open",
+       "url": null,
+       "fuente": "Medical Daily",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.987
+       }
+      },
+      {
+       "titulo": "Imaging services remain suspended 5 weeks after cyber 'incident' at New Hampshire hospital",
+       "url": null,
+       "fuente": "Radiology Business",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.894
+       }
+      },
+      {
+       "titulo": "Hong Kong Probes Hospital Data Breach as Cyber Safeguards Expand",
+       "url": null,
+       "fuente": "Health Data Management",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.77
+       }
+      },
+      {
+       "titulo": "My brother stole $550,000 while our mother was dying in her hospital bed. The worst part? I watched him do it.",
+       "url": null,
+       "fuente": "MarketWatch",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.578
+       }
+      }
+     ],
+     "a_serviria": [
+      {
+       "titulo": "Encuesta y apoyo para mejorar la productividad y la calidad operativa en el Hospital General de Khanh Hoa.",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EbmVGWFpiT01Bcl96T1ZQNVdzUHljajdtRWNsUTl4cUZkN1AwbDdjbkJUaWVSUVY3cjUxQVlnS0hLLWNQNHBzbHBLMTAxWUFQZ2pZ?oc=5",
+       "fuente": "شبكة تواصل الإخبارية",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.444
+      },
+      {
+       "titulo": "Opmed recauda 30 millones de dólares para ayudar a los hospitales a ajustar sus horarios con IA",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KOHNJRFJ1bEJNVTFtYXZvTk5xYWM3ekdyR0FjTmUxZk5MSmZGcm8wWDFwTUtvV2ptLUdFMURycEN6ZGdYcWUzTGR5TG9IdW9WVXhxelQ4Zzh5UVNSSDBRczUzQ0VYaTh4cWR0NzI0b2NjOGdneVNjRUlB?oc=5",
+       "fuente": "Unite.AI",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.443
+      }
+     ],
+     "b_serviria": [
+      {
+       "titulo": "Opmed recauda 30 millones de dólares para ayudar a los hospitales a ajustar sus horarios con IA",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KOHNJRFJ1bEJNVTFtYXZvTk5xYWM3ekdyR0FjTmUxZk5MSmZGcm8wWDFwTUtvV2ptLUdFMURycEN6ZGdYcWUzTGR5TG9IdW9WVXhxelQ4Zzh5UVNSSDBRczUzQ0VYaTh4cWR0NzI0b2NjOGdneVNjRUlB?oc=5",
+       "fuente": "Unite.AI",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.01
+      },
+      {
+       "titulo": "Encuesta y apoyo para mejorar la productividad y la calidad operativa en el Hospital General de Khanh Hoa.",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EbmVGWFpiT01Bcl96T1ZQNVdzUHljajdtRWNsUTl4cUZkN1AwbDdjbkJUaWVSUVY3cjUxQVlnS0hLLWNQNHBzbHBLMTAxWUFQZ2pZ?oc=5",
+       "fuente": "شبكة تواصل الإخبارية",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.006
+      }
+     ]
     },
     {
      "subtema": "Enfermedades y brotes",
@@ -734,16 +855,49 @@
       "US": {
        "items": 9,
        "furia": 0,
-       "miedo": 0,
+       "miedo": 3,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
+       "peso_miedo": 1.869,
        "peso_antipatia": 0.0
       }
      },
-     "intensidad_media": {},
-     "emocion_dominante": null,
-     "titulares": [],
+     "intensidad_media": {
+      "miedo": 0.771
+     },
+     "emocion_dominante": "miedo",
+     "titulares": [
+      {
+       "titulo": "Measles exposure reported at hospital in Montgomery County",
+       "url": null,
+       "fuente": "WHIO TV",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.909
+       }
+      },
+      {
+       "titulo": "Fourth measles exposure event in Ohio reported at hospital near Dayton",
+       "url": null,
+       "fuente": "Cincinnati Enquirer",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.869
+       }
+      },
+      {
+       "titulo": "MI Hospital Requiring Masks Amid Rising Flu, Measles Cases",
+       "url": null,
+       "fuente": "Patch",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.536
+       }
+      }
+     ],
      "a_serviria": [],
      "b_serviria": []
     }
@@ -756,58 +910,100 @@
      "subtema": "Precios e inflación",
      "por_pais": {
       "MX": {
-       "items": 94,
-       "furia": 1,
+       "items": 100,
+       "furia": 2,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 0.254,
+       "peso_furia": 1.268,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 186,
+       "items": 200,
        "furia": 0,
-       "miedo": 0,
+       "miedo": 8,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
+       "peso_miedo": 5.34,
        "peso_antipatia": 0.0
       }
      },
      "intensidad_media": {
-      "furia": 0.699
+      "furia": 0.794,
+      "miedo": 0.801
      },
-     "emocion_dominante": "furia",
+     "emocion_dominante": "miedo",
      "titulares": [
       {
-       "titulo": "Productores de aguacate retoman protestas en Michoacán; bloquean carreteras y exigen precios justos",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT1FyX2RPbnB4eUtkTlRJWjhWUFItTnp6WVBydlppYWpNdnZpblBBVDdzZTNjQWxpNE1xUnU0TDlmU1AtdE9DVUlfM05NVkJfSzdwUjNXNTEwNTc3VjNtczRsX19QRWZSZ0tGdzZNN0NaWjNmeTVBNV9tdjJwSDdOWXNDckJITFZfSm51b0lHdHlzdHVEUURqc3VSSXQzMjMxd3JuVzBJWXZQMGo5NEJkODhfbThmcGhuTEVIWUctazhmcFpTYkVmdXZyQ3dsa2JqSVRRZ1g0cw?oc=5",
-       "fuente": "Sociedad Noticias",
+       "titulo": "Russian wheat export prices gain as demand picks up, weather risks loom",
+       "url": null,
+       "fuente": "Reuters",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.985
+       }
+      },
+      {
+       "titulo": "Oil Prices Hold Near Two-Week Low as Economic Worries Weigh",
+       "url": null,
+       "fuente": "GV Wire",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.951
+       }
+      },
+      {
+       "titulo": "Oil prices remain under pressure as demand concerns mount",
+       "url": null,
+       "fuente": "Oil & Gas 360",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.949
+       }
+      },
+      {
+       "titulo": "Oil Prices Stabilize After Three Days of Losses as Global Supply Concerns Outweigh Middle East Shipping Risks",
+       "url": null,
+       "fuente": "EnergyNow.com",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.872
+       }
+      },
+      {
+       "titulo": "La gran mentira del milagro de los alquileres en Viena: precios altos, listas de espera y casas en ruinas",
+       "url": null,
+       "fuente": "Libertad Digital",
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {
-        "furia": 0.699
+        "furia": 0.853
+       }
+      },
+      {
+       "titulo": "US Lowers Forecasts For 2027 Gasoline Prices as Oil Crunch Eases",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM19mN0RiZ2xQSVpqS1VKcktzaDlIc1ZYS0FYREdzZFNCcXo5S19qX3VSMFRfaGNrTHAxS3g3U1M5X0hGdEJzR3ZrdVJUZlpMUGpOVXVVYnBxUU1JaXlDQmkwMm1YdmVBdkVCbFppNEotVlNzekQyM1dleDZ2U3drN2xOU1doNnYwbWszRWNkMTRIbWlEXzBTbUdWTnZNVEtrUE84N1FJU0RuY0wwQXJmVC1kUW9rdw?oc=5",
+       "fuente": "Bloomberg.com",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.781
        }
       }
      ],
      "a_serviria": [
       {
-       "titulo": "¿Cuándo inicia la preventa de BOLETOS para los conciertos de Luis Miguel en CdMx? Fecha, precios y dónde compr",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMy1FTklSR0s2dk5TcHRIak5KMTQybnAtOW4ybS0ybThYd0hLdkp1MDFwaFJqcFhUZmZGYkJESHE2dnZpbGdpcUVKdE1Uc3hYVzdhWm5Nc09NLU5tSGVBaGNOMTBFcXlrVFY0UkY5N2x2N1dtaGw4QnpRQW11T0wwb1dDYVByVFlpQ3d6U29rR3BDRThhNlNqTXZWX05LOXBCNHhldmZuTVlNSHJvOUHSAa4BQVVfeXFMT1c1bGw3dDR4R3ZxSnFDM1JncWNVSTdHaElJUThyenp0NWRPV1diTFFCbmhnY0o3WGt5bVJBWXQ4dTdVUlVycW05MGxUNHA4Z2twNHJzMERPNFZudFZoT0RhNVBLclVsT2FiOUpaYm9GSG1jZ3RJbmhmNm5rRC1wdGctWV9xeldLeDktVDNPNVBLdUI4d3lqYkRUbGxzMWxfZjZUVXBkTGdJa1hKdmZR?oc=5",
-       "fuente": "MILENIO",
+       "titulo": "Guía para comprar entradas de Pablo Alborán: preventa, venta general, precios y fechas del \"TOUR SINFØNICO\"",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcmhhZS1pTVJDU0ZvUlhHcUJxRjBaTThSbUpYZHEwMUpKbXFJektMVWMxUElfV3BHbDBuUlc0ZjRvSDFOQkU2X0k3bUE4RTlVODFMYjhzWXpoeFViZWFack5iNWpEakhuMjg1aXQySC1jRU0wYm1PNC0yUk9mbFI4RGF0ME5FMy1kTmN2ZlRrQlRTbW5EZ3RKeHdZVDhhN0lKZy1WcGoxOE1zeFZZeVg1TEZIMjJCb1FLSGtULXFONlRocUNpQXBfQ2dfVE56bF94cXd4T1B1ZDZTTXluNnFHeWhiWVNXZlNtVm04bHgzSHcwUGFkX3NSVmFn0gH6AUFVX3lxTE9SSjE4N2RNdm5leWNGNTdDUjQ5U1FXMFF4MjUxUmU0d2hVbnRqYVcwQUhKNEpuT1dZUWt5X3hpTzQ5VWdHRDc2VWg4SXR4cHdBVmo1QzRzcm9BRzFmb1pkTllNYlpWcVJ3c0VvVk1OXzhySFV1U2VnaG5qQ0JhcEM0bUVsOG40Qi02anpwV2g1UXJZdHNMS25xOEZFY2s4dm1fdFJuX1ZkUVJRYnRWU2t3bGZnb0dfREthRjlsTkRzanBEemFkS2pETDhJbGRySlc0MkItT3hCTExMRFhIaEhmRHBQdlhQVklzRW5vSFpzTWRLMjJ2alk1cUE?oc=5",
+       "fuente": "EuropaFM",
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.443
-      },
-      {
-       "titulo": "Boletos Cruz Azul vs Chivas; precios y dónde comprar entradas para la Final",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS0FGOFAzWk16Q1ZnOU9OR3VWYm9XdkhIM3prOWphbmJhRldZZDZ1VGJrNWxyTHJSUWJuMEtYeEFoMjFTSnk3NFNwWXFGQ19aWjlpX0VGeWV5LUxHRjNXUkNGUFlzSGpPZEpMdjVJSzdfaFpmRUJfX3E5QlhvVjBYU0YtOEp2d2hfdDF0VUkxTURQQmZXaThsTWJZRzlzN1FxcWZvRlRMRzViN0tYYmZfb3FmNnpFQ0l6bkRDMjZrQWRndDM2c2ZpNWc3R0lOM20xZDBqbFFVa9IB6wFBVV95cUxNVGZ0V1N6YVotVm5EZk1pWG9nN3dBcFhIRTNoUnhVU3VGUFdtMDltZldRRFlEbEF4WkliOHJ2aVpoUmE3OU5VaVlNRDBJR3JXRWdjdE9IbmRQbzJ0NGhMYVRSVmdNbGdnVUQ4bkN0SnhpMlRUUi10X3ROZERTS3NfU2p3eUFjY3hUcTh3UXJ4MFV1V2ZydUgzMkswdTduTWNQcFNQcU15OFNoTFdSQ2sxeVdXYW1YTjR0VDg3VEY2emFOWXQtSmx0OTBXc3N1ZU8ta0Q2YXQ1ZU1sVGUxY1VxdG5BdHRQM3hwWlg0?oc=5",
-       "fuente": "El Universal",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.445
       },
       {
        "titulo": "Cómo conseguir entradas para el Newcastle United-Manchester City: precios, fecha del partido, ventas de última hora y más",
@@ -816,20 +1012,7 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.443
-      }
-     ],
-     "b_serviria": [
-      {
-       "titulo": "Productores de aguacate retoman protestas en Michoacán; bloquean carreteras y exigen precios justos",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT1FyX2RPbnB4eUtkTlRJWjhWUFItTnp6WVBydlppYWpNdnZpblBBVDdzZTNjQWxpNE1xUnU0TDlmU1AtdE9DVUlfM05NVkJfSzdwUjNXNTEwNTc3VjNtczRsX19QRWZSZ0tGdzZNN0NaWjNmeTVBNV9tdjJwSDdOWXNDckJITFZfSm51b0lHdHlzdHVEUURqc3VSSXQzMjMxd3JuVzBJWXZQMGo5NEJkODhfbThmcGhuTEVIWUctazhmcFpTYkVmdXZyQ3dsa2JqSVRRZ1g0cw?oc=5",
-       "fuente": "Sociedad Noticias",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.699
-       },
-       "puntaje": 0.699
+       "puntaje": 0.444
       },
       {
        "titulo": "¿Cuándo inicia la preventa de BOLETOS para los conciertos de Luis Miguel en CdMx? Fecha, precios y dónde compr",
@@ -838,7 +1021,20 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.01
+       "puntaje": 0.443
+      }
+     ],
+     "b_serviria": [
+      {
+       "titulo": "US Lowers Forecasts For 2027 Gasoline Prices as Oil Crunch Eases",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM19mN0RiZ2xQSVpqS1VKcktzaDlIc1ZYS0FYREdzZFNCcXo5S19qX3VSMFRfaGNrTHAxS3g3U1M5X0hGdEJzR3ZrdVJUZlpMUGpOVXVVYnBxUU1JaXlDQmkwMm1YdmVBdkVCbFppNEotVlNzekQyM1dleDZ2U3drN2xOU1doNnYwbWszRWNkMTRIbWlEXzBTbUdWTnZNVEtrUE84N1FJU0RuY0wwQXJmVC1kUW9rdw?oc=5",
+       "fuente": "Bloomberg.com",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.781
+       },
+       "puntaje": 0.825
       },
       {
        "titulo": "Boletos Cruz Azul vs Chivas; precios y dónde comprar entradas para la Final",
@@ -847,7 +1043,16 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.01
+       "puntaje": 0.016
+      },
+      {
+       "titulo": "Chedraui: precios del Martimiércoles del 8 y 9 aún no verificados",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ2Y0NGxNSWZSOVFZRGFKc3FBWlVwemkwNHdRMVJlVy03QkVHWE9wcTc2RjB4RUx4S2J6VkpBWFJBRFpHSVhEMWpkbU9MU3FpSy1uUUlmWm1VYVdEXzhna2k5OTJ4a2RzN3NLejB5R0s3YlVoSUpOOHB2b1VvWUVUbXZIUQ?oc=5",
+       "fuente": "Novedades de Campeche",
+       "pais": "MX",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.014
       }
      ]
     },
@@ -855,73 +1060,114 @@
      "subtema": "Empleo y salarios",
      "por_pais": {
       "MX": {
-       "items": 20,
-       "furia": 0,
-       "miedo": 2,
-       "antipatia": 0,
-       "peso_furia": 0.0,
-       "peso_miedo": 0.367,
-       "peso_antipatia": 0.0
-      },
-      "US": {
-       "items": 6,
+       "items": 21,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
        "peso_furia": 0.0,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
+      },
+      "US": {
+       "items": 11,
+       "furia": 0,
+       "miedo": 2,
+       "antipatia": 0,
+       "peso_furia": 0.0,
+       "peso_miedo": 1.57,
+       "peso_antipatia": 0.0
       }
      },
      "intensidad_media": {
-      "miedo": 0.606
+      "miedo": 0.886
      },
      "emocion_dominante": "miedo",
      "titulares": [
       {
-       "titulo": "Guanajuatenses Viven Preocupados por la Inseguridad y Bajos Salarios en el Estado",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZm9zMVd0VHlEUDdjMXhZbXhGandISVBHMmtkS2N3Rm0wWV9xODBsbXUyZlZPTTd5bW0xWkFIUWRfSmx0UU5rX3N0dXB6bkN1Ul91RUR2cExVRDdNU3hwTlJYejdldWlvaWV0MGRPY3BaanhBVkxSZmdIRDBaSmhmamxPRnhaY3NDZFM3aWVZZEJ4MUpldUtJbVRKUnVzVGtSRnF3M1FtMldiX3JjeUR0RWcwWFgteHFTSTUwQ3dURl9EMktocHlDOUlzTzJhUQ?oc=5",
-       "fuente": "N+",
-       "pais": "MX",
-       "fecha": "2026-12-07",
+       "titulo": "Two Ukrainian cities in blackout as Russia steps up energy strikes",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3NDcUJFQmxTRENicGFRaFVadlh6Mi05MFItQ1lHdmhFZGxyelg4ZFRtcUJXNURCRVUyVm01MHVsOXdBMDlrcjlLY2FmeEFoWjNnYnhpcnpTbU5RdEd6UFJtN0o3d0xxTUlUWVVqZjBHbW9LbVJ1UURLQXYzN0h1WWtFajY0ZTNXZTlKX0s2cW1vc3c3UlI4c3JtdTExakUwSjEyam1ZOGtZNms?oc=5",
+       "fuente": "Reuters",
+       "pais": "US",
+       "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.65
+        "miedo": 0.886
        }
       },
       {
-       "titulo": "Ajuste fiscal, inseguridad y pulso salarial tienen en alerta al sector transportador",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1J1S2ZHYzQxX184dDM4ZG4yRC1iTnoyUDFqaHp6bDNCc2xEYzlmRFE1TDVweUZwcVlybVhmZGZFV2FWVjVZZ2pZc3h5NGViV1pJUUhVRC1NVERGcmRPbFRFZUR2QXJoLUR6eUdWOF9YbXFwR1BObWg4TUNzc2JDeUxaY3NlTVBKblplZzh6QlpiTW5oZ2pDVmhfOGg4RTRFVWRIX0JDeGFJekhvajB1dHplMWpYQVZsOHAyQ3pkMFY2dw?oc=5",
-       "fuente": "El Nuevo Siglo",
-       "pais": "MX",
+       "titulo": "Two Ukrainian cities in blackout as Russia steps up energy strikes",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTBLdHVuOE9CMngtbVFNSFNRa3lXSjJuNjVtSTNzaW9PZ1JEY05PcWplQlJfUjJUVVFzM19LbVVpQWVLbmNQTHJjbUhSWjcxRFhzTGJVdGpmeFhrQTUyVkhucmN2YV9nTmE5bHdWQ0Z5OXNpUjMwZUFYblRBT1F4d00xaUNuejBnMGs5LVpLaUh0Snk0aDZiUzByT0I?oc=5",
+       "fuente": "TVP World",
+       "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.886
        }
       }
      ],
-     "a_serviria": [],
-     "b_serviria": [
+     "a_serviria": [
       {
-       "titulo": "Guanajuatenses Viven Preocupados por la Inseguridad y Bajos Salarios en el Estado",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZm9zMVd0VHlEUDdjMXhZbXhGandISVBHMmtkS2N3Rm0wWV9xODBsbXUyZlZPTTd5bW0xWkFIUWRfSmx0UU5rX3N0dXB6bkN1Ul91RUR2cExVRDdNU3hwTlJYejdldWlvaWV0MGRPY3BaanhBVkxSZmdIRDBaSmhmamxPRnhaY3NDZFM3aWVZZEJ4MUpldUtJbVRKUnVzVGtSRnF3M1FtMldiX3JjeUR0RWcwWFgteHFTSTUwQ3dURl9EMktocHlDOUlzTzJhUQ?oc=5",
-       "fuente": "N+",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "miedo": 0.65
-       },
-       "puntaje": 0.627
+       "titulo": "Four more killed in Ukraine as Russia steps up energy strikes",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHNrLXcweXVkanZ3YXk0NVlsNU5zT184SnNRSGdaN2dWNjF6NXFGZmFNaEZZVUMxQWxoUlNJRmFqLXRiUXBXdENteDg1OEdKQzBCek56SlRGS3ZQZHFIY3NOT2hEYU84UElSNGpvQ2tTXzROeHpUQ2tEZjJzTnI2UUhaX1QtdEZ0dlRlQWd0ZVRQU0tua2FrTjV6dGxKUGhiM2RXOFlYWDFyb2pQanNmbVg4SdIBuAFBVV95cUxPZkZwanMwWkNPbHRJNWUzaG9vM0J1eFhDbkJaVzRpQ3E5MnBpZzhXWC1YZUV4RWdTWkJVR1laRDBzZTRKNkZ3dkFVZEJBaVYtQ0ZLdXZYdnZoTjY1RUZPbTAxMTFURzdvYVQ4QzA2N212OFViUW42dmEtaTI0Z010c2ltbjNEOTc3VXlqYzZqMDVhT3I3RWhNTldrbzN2T1lVX1JVNVNwcm9WRUxjYm5mM1ZZRjVncFJl?oc=5",
+       "fuente": "Al Arabiya English",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.352
       },
       {
-       "titulo": "Ajuste fiscal, inseguridad y pulso salarial tienen en alerta al sector transportador",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1J1S2ZHYzQxX184dDM4ZG4yRC1iTnoyUDFqaHp6bDNCc2xEYzlmRFE1TDVweUZwcVlybVhmZGZFV2FWVjVZZ2pZc3h5NGViV1pJUUhVRC1NVERGcmRPbFRFZUR2QXJoLUR6eUdWOF9YbXFwR1BObWg4TUNzc2JDeUxaY3NlTVBKblplZzh6QlpiTW5oZ2pDVmhfOGg4RTRFVWRIX0JDeGFJekhvajB1dHplMWpYQVZsOHAyQ3pkMFY2dw?oc=5",
-       "fuente": "El Nuevo Siglo",
-       "pais": "MX",
+       "titulo": "Two Ukrainian cities in blackout as Russia steps up energy strikes",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3NDcUJFQmxTRENicGFRaFVadlh6Mi05MFItQ1lHdmhFZGxyelg4ZFRtcUJXNURCRVUyVm01MHVsOXdBMDlrcjlLY2FmeEFoWjNnYnhpcnpTbU5RdEd6UFJtN0o3d0xxTUlUWVVqZjBHbW9LbVJ1UURLQXYzN0h1WWtFajY0ZTNXZTlKX0s2cW1vc3c3UlI4c3JtdTExakUwSjEyam1ZOGtZNms?oc=5",
+       "fuente": "Reuters",
+       "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.886
        },
-       "puntaje": 0.508
+       "puntaje": 0.269
+      },
+      {
+       "titulo": "Two Ukrainian cities in blackout as Russia steps up energy strikes",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTBLdHVuOE9CMngtbVFNSFNRa3lXSjJuNjVtSTNzaW9PZ1JEY05PcWplQlJfUjJUVVFzM19LbVVpQWVLbmNQTHJjbUhSWjcxRFhzTGJVdGpmeFhrQTUyVkhucmN2YV9nTmE5bHdWQ0Z5OXNpUjMwZUFYblRBT1F4d00xaUNuejBnMGs5LVpLaUh0Snk0aDZiUzByT0I?oc=5",
+       "fuente": "TVP World",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.886
+       },
+       "puntaje": 0.269
+      }
+     ],
+     "b_serviria": [
+      {
+       "titulo": "Two Ukrainian cities in blackout as Russia steps up energy strikes",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3NDcUJFQmxTRENicGFRaFVadlh6Mi05MFItQ1lHdmhFZGxyelg4ZFRtcUJXNURCRVUyVm01MHVsOXdBMDlrcjlLY2FmeEFoWjNnYnhpcnpTbU5RdEd6UFJtN0o3d0xxTUlUWVVqZjBHbW9LbVJ1UURLQXYzN0h1WWtFajY0ZTNXZTlKX0s2cW1vc3c3UlI4c3JtdTExakUwSjEyam1ZOGtZNms?oc=5",
+       "fuente": "Reuters",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.886
+       },
+       "puntaje": 1.001
+      },
+      {
+       "titulo": "Two Ukrainian cities in blackout as Russia steps up energy strikes",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTBLdHVuOE9CMngtbVFNSFNRa3lXSjJuNjVtSTNzaW9PZ1JEY05PcWplQlJfUjJUVVFzM19LbVVpQWVLbmNQTHJjbUhSWjcxRFhzTGJVdGpmeFhrQTUyVkhucmN2YV9nTmE5bHdWQ0Z5OXNpUjMwZUFYblRBT1F4d00xaUNuejBnMGs5LVpLaUh0Snk0aDZiUzByT0I?oc=5",
+       "fuente": "TVP World",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.886
+       },
+       "puntaje": 1.001
+      },
+      {
+       "titulo": "Four more killed in Ukraine as Russia steps up energy strikes",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHNrLXcweXVkanZ3YXk0NVlsNU5zT184SnNRSGdaN2dWNjF6NXFGZmFNaEZZVUMxQWxoUlNJRmFqLXRiUXBXdENteDg1OEdKQzBCek56SlRGS3ZQZHFIY3NOT2hEYU84UElSNGpvQ2tTXzROeHpUQ2tEZjJzTnI2UUhaX1QtdEZ0dlRlQWd0ZVRQU0tua2FrTjV6dGxKUGhiM2RXOFlYWDFyb2pQanNmbVg4SdIBuAFBVV95cUxPZkZwanMwWkNPbHRJNWUzaG9vM0J1eFhDbkJaVzRpQ3E5MnBpZzhXWC1YZUV4RWdTWkJVR1laRDBzZTRKNkZ3dkFVZEJBaVYtQ0ZLdXZYdnZoTjY1RUZPbTAxMTFURzdvYVQ4QzA2N212OFViUW42dmEtaTI0Z010c2ltbjNEOTc3VXlqYzZqMDVhT3I3RWhNTldrbzN2T1lVX1JVNVNwcm9WRUxjYm5mM1ZZRjVncFJl?oc=5",
+       "fuente": "Al Arabiya English",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.395
       }
      ]
     },
@@ -929,7 +1175,7 @@
      "subtema": "Vivienda y rentas",
      "por_pais": {
       "MX": {
-       "items": 37,
+       "items": 38,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -938,29 +1184,39 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 89,
-       "furia": 1,
+       "items": 97,
+       "furia": 0,
        "miedo": 1,
-       "antipatia": 0,
-       "peso_furia": 0.133,
-       "peso_miedo": 0.153,
-       "peso_antipatia": 0.0
+       "antipatia": 3,
+       "peso_furia": 0.0,
+       "peso_miedo": 0.976,
+       "peso_antipatia": 2.02
       }
      },
      "intensidad_media": {
-      "furia": 0.528,
-      "miedo": 0.562
+      "antipatia": 0.801,
+      "miedo": 0.988
      },
-     "emocion_dominante": "furia",
+     "emocion_dominante": "antipatia",
      "titulares": [
       {
-       "titulo": "Bozeman tenants unionize at Nelson Court over rent, utility fears",
-       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONG1iQ3gyWWgwTG9HWFp6N19QT1dlX3dwSUtyc21xaTdZU2dVcWNsY19ScEVPcC1SbnBwUzNiX1dISVhLQ1NYdHVxZm1ONFFmN21KMUJlc0piNWZCTTBIT1JkMmtYQjRZM3FzekdaY3RuSXpuZ0NHRnRWMFdubU9HUzVRcURRN1lkOWVIaVdNZHA2RFVmcjdiZ1ZmeW1TbEx1cF8xWWxJRkU2c2E3dl9jYzgzeEFlLVJPUWRmb245SkhiTTdNNHFEcDlsU0RsUXNaeTBhNTdQQjlYTno3TjRDa0RFMHEybEZVcW5YOHV2NFA?oc=5",
-       "fuente": "Fairfield Sun Times",
+       "titulo": "Norfolk MP warns of flood-risk housing 'time bomb'",
+       "url": null,
+       "fuente": "BBC",
        "pais": "US",
-       "fecha": "2026-12-07",
+       "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.988
+       }
+      },
+      {
+       "titulo": "Western city’s COVID building spree backfired so badly that luxe apartments are now dirt cheap",
+       "url": null,
+       "fuente": "New York Post",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.964
        }
       },
       {
@@ -970,7 +1226,17 @@
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.528
+        "antipatia": 0.887
+       }
+      },
+      {
+       "titulo": "LA tenants allegedly go 10 days without water while still expected to pay rent, then they 'called the news': 'They're refusing to talk to us'",
+       "url": null,
+       "fuente": "We Got This Covered",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.551
        }
       }
      ],
@@ -982,21 +1248,10 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.442
       }
      ],
      "b_serviria": [
-      {
-       "titulo": "Bozeman tenants unionize at Nelson Court over rent, utility fears",
-       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONG1iQ3gyWWgwTG9HWFp6N19QT1dlX3dwSUtyc21xaTdZU2dVcWNsY19ScEVPcC1SbnBwUzNiX1dISVhLQ1NYdHVxZm1ONFFmN21KMUJlc0piNWZCTTBIT1JkMmtYQjRZM3FzekdaY3RuSXpuZ0NHRnRWMFdubU9HUzVRcURRN1lkOWVIaVdNZHA2RFVmcjdiZ1ZmeW1TbEx1cF8xWWxJRkU2c2E3dl9jYzgzeEFlLVJPUWRmb245SkhiTTdNNHFEcDlsU0RsUXNaeTBhNTdQQjlYTno3TjRDa0RFMHEybEZVcW5YOHV2NFA?oc=5",
-       "fuente": "Fairfield Sun Times",
-       "pais": "US",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "miedo": 0.562
-       },
-       "puntaje": 0.508
-      },
       {
        "titulo": "Rent Is Ridiculous! South Dakota Among Nation’s Biggest Increases",
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00ZWRkX1ppSV9ZWmFwQ0xaaXgxUmhzdm5CV0ZJSG8wMUhUTFlSYmtBbVItLXlPMW5MakNIcER3X1ZjbWRpNnlNd0tKMlZSTEpVa2pkZTlfak5GdFlRODNET0xzMkdFVDV5T2tfOE9n?oc=5",
@@ -1004,9 +1259,9 @@
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.528
+        "antipatia": 0.887
        },
-       "puntaje": 0.464
+       "puntaje": 1.003
       },
       {
        "titulo": "Qué hacer antes de fin de año para pagar menos en la próxima declaración de la Renta",
@@ -1015,7 +1270,7 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.01
+       "puntaje": 0.013
       }
      ]
     },
@@ -1056,37 +1311,89 @@
      "subtema": "Corrupción",
      "por_pais": {
       "MX": {
-       "items": 87,
-       "furia": 1,
+       "items": 92,
+       "furia": 3,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 0.133,
+       "peso_furia": 1.425,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 114,
-       "furia": 0,
-       "miedo": 0,
-       "antipatia": 0,
-       "peso_furia": 0.0,
-       "peso_miedo": 0.0,
-       "peso_antipatia": 0.0
+       "items": 121,
+       "furia": 3,
+       "miedo": 2,
+       "antipatia": 6,
+       "peso_furia": 2.185,
+       "peso_miedo": 1.418,
+       "peso_antipatia": 4.864
       }
      },
      "intensidad_media": {
-      "furia": 0.528
+      "furia": 0.76,
+      "antipatia": 0.895,
+      "miedo": 0.835
      },
      "emocion_dominante": "furia",
      "titulares": [
       {
-       "titulo": "Tony Gali exige respuestas por corrupción en INE; “hay 30 o 40 empresas involucradas”",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWnlyTXc2eE50ZU9tQUQ1bjFFS0RQamJqUGdCdUR4U19UY0VWT0s3d3FibGwyOFd6WmJhVDBLeHhwNm1ZSWlDMlhQWkVxRy01Z1QtS1QxaGNqaGFfR0NqQ0UzLW55a2xNWVloTGhjclo1ZFYwT0lLZTYyZFFSU1FDdUJRRVE0b2R5a09VZXgxYmVGTFBJLWJtcnNjQ3BjNExiektDQThjaXp4a0hFdmNMc2hMNTJXZkR0YkNEY21KNkJWbEs1YXNVdmM3Y3owbDl4cmc?oc=5",
-       "fuente": "Imagen Poblana",
-       "pais": "MX",
+       "titulo": "Corruption counts on no one paying attention",
+       "url": null,
+       "fuente": "The River Reporter",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.973
+       }
+      },
+      {
+       "titulo": "Abuse of power also corruption, not just bribery: TIB",
+       "url": null,
+       "fuente": "The Business Standard",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.969
+       }
+      },
+      {
+       "titulo": "Healthcare System Failures or Corruption: Where Is the Line?",
+       "url": null,
+       "fuente": "Medscape",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.954
+       }
+      },
+      {
+       "titulo": "Huntington Park Officials Charged With Embezzlement in Multimillion-Dollar Aquatic Center Corruption Scheme",
+       "url": null,
+       "fuente": "Contra Costa News",
+       "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {
-        "furia": 0.528
+        "antipatia": 0.95
+       }
+      },
+      {
+       "titulo": "Stay Away From Corruption, Discharge Duties With Transparency: CP",
+       "url": null,
+       "fuente": "Deccan Chronicle",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "furia": 0.946
+       }
+      },
+      {
+       "titulo": "Kazakhstan warns corruption probe could hurt economy, bond repayments",
+       "url": null,
+       "fuente": "TradingView",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.941
        }
       }
      ],
@@ -1098,20 +1405,20 @@
        "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.444
       }
      ],
      "b_serviria": [
       {
-       "titulo": "Tony Gali exige respuestas por corrupción en INE; “hay 30 o 40 empresas involucradas”",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWnlyTXc2eE50ZU9tQUQ1bjFFS0RQamJqUGdCdUR4U19UY0VWT0s3d3FibGwyOFd6WmJhVDBLeHhwNm1ZSWlDMlhQWkVxRy01Z1QtS1QxaGNqaGFfR0NqQ0UzLW55a2xNWVloTGhjclo1ZFYwT0lLZTYyZFFSU1FDdUJRRVE0b2R5a09VZXgxYmVGTFBJLWJtcnNjQ3BjNExiektDQThjaXp4a0hFdmNMc2hMNTJXZkR0YkNEY21KNkJWbEs1YXNVdmM3Y3owbDl4cmc?oc=5",
-       "fuente": "Imagen Poblana",
-       "pais": "MX",
-       "fecha": "2026-12-07",
+       "titulo": "NSW corruption reports reach 30-year high, amid election betting warning",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmctSUxoZzRxbkZNejFpU2RvN3FRU3BwU0xEWGxuYUhpZWhYVWhTSy1mT1VDblVUQTBYZ0xpcmQySHR5WG1yY29sM1pZd08xaXZMYjhqdWJ3OU8xYzc4b1lCZFdScDhkZ3M4X0lTalZuVFdlWlN3WnZLQ056Nm80aGZWRk1iNWp3ZkUyMWdOSEVSdk9uNEM5SWtsWGhNSHpOc2NEZVA5eTRORTBsaXJSZ3lR?oc=5",
+       "fuente": "ABC News & Headlines – Australian Broadcasting Corporation",
+       "pais": "US",
+       "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.528
+        "miedo": 0.73
        },
-       "puntaje": 0.464
+       "puntaje": 0.745
       },
       {
        "titulo": "Disbanding Specialized Unit May Bring More Resources, Scrutiny to NJ Corruption Prosecutions",
@@ -1120,7 +1427,7 @@
        "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.01
+       "puntaje": 0.008
       }
      ]
     },
@@ -1137,20 +1444,63 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 23,
+       "items": 27,
        "furia": 0,
        "miedo": 0,
-       "antipatia": 0,
+       "antipatia": 2,
        "peso_furia": 0.0,
        "peso_miedo": 0.0,
-       "peso_antipatia": 0.0
+       "peso_antipatia": 1.168
       }
      },
-     "intensidad_media": {},
-     "emocion_dominante": null,
-     "titulares": [],
-     "a_serviria": [],
-     "b_serviria": []
+     "intensidad_media": {
+      "antipatia": 0.738
+     },
+     "emocion_dominante": "antipatia",
+     "titulares": [
+      {
+       "titulo": "Senate investigators uncover fresh details of Trump's deportation deals with African countries, including $81 million in payments and allegations of abuse",
+       "url": null,
+       "fuente": "Business Insider Africa",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.936
+       }
+      },
+      {
+       "titulo": "FRENCH BILLIONAIRE SLAPPED BEFORE HIS CORRUPTION TRIAL French media tycoon Vincent Bollore was slapped by a bystander as he entered a Paris court on Monday to stand trial on corruption charges related to election campaigns in Togo and Guinea over ‌a decade ago. The unidentified white-haired man, dressed in a dark suit, approached Bollore as he arrived outside the courtroom, prompting the billionaire to offer his hand to shake. The man then slapped Bollore in the face. \"You are a thief,\" the man shouted, pointing his finger at Bollore. \"You stole from Michel Rocard,\" the man added, an apparent reference to the former French prime minister. Rocard and Bollore had been locked in a dispute over a West African rail project, which the former premier in 2015 accused Bollore of stealing. Rocard died a year ⁠later with the row unresolved. (Wire photos) | via Reuters",
+       "url": null,
+       "fuente": "Facebook",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.54
+       }
+      }
+     ],
+     "a_serviria": [
+      {
+       "titulo": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb29SSW1fT2xSeWFDNVRXRDVUcXQzVkxzdzlVOGdHT2JMNE5ocXVTNFlXSEtoZURPSFFDNVpMdjlSa05SdThTa3lFc1picGY1a2tJSWw5Z0Q2QzlHYmVjcEdQdFFTYUpEeUhlX0x6NFpCcmI3aV9Xb1l6VExoVnNaSnVXZDhCVEFPMlQyS1o5d2Uzdm53RG9fMmlLWGVQV054aVdnSzQtTy16clMtNDBJTDB1VHBjY2tmak52eHpuMkZNVElTUXZTWEYzQUQ?oc=5",
+       "fuente": "Reuters",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.373
+      }
+     ],
+     "b_serviria": [
+      {
+       "titulo": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb29SSW1fT2xSeWFDNVRXRDVUcXQzVkxzdzlVOGdHT2JMNE5ocXVTNFlXSEtoZURPSFFDNVpMdjlSa05SdThTa3lFc1picGY1a2tJSWw5Z0Q2QzlHYmVjcEdQdFFTYUpEeUhlX0x6NFpCcmI3aV9Xb1l6VExoVnNaSnVXZDhCVEFPMlQyS1o5d2Uzdm53RG9fMmlLWGVQV054aVdnSzQtTy16clMtNDBJTDB1VHBjY2tmak52eHpuMkZNVElTUXZTWEYzQUQ?oc=5",
+       "fuente": "Reuters",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.281
+      }
+     ]
     },
     {
      "subtema": "Programas y políticas públicas",
@@ -1170,12 +1520,12 @@
        "miedo": 1,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.153,
+       "peso_miedo": 0.939,
        "peso_antipatia": 0.0
       }
      },
      "intensidad_media": {
-      "miedo": 0.562
+      "miedo": 0.969
      },
      "emocion_dominante": "miedo",
      "titulares": [
@@ -1186,7 +1536,7 @@
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.969
        }
       }
      ],
@@ -1199,9 +1549,9 @@
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.969
        },
-       "puntaje": 0.508
+       "puntaje": 1.151
       }
      ]
     },
@@ -1209,11 +1559,11 @@
      "subtema": "Protestas y marchas",
      "por_pais": {
       "MX": {
-       "items": 17,
-       "furia": 4,
+       "items": 18,
+       "furia": 0,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 0.814,
+       "peso_furia": 0.0,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
@@ -1227,88 +1577,11 @@
        "peso_antipatia": 0.0
       }
      },
-     "intensidad_media": {
-      "furia": 0.624
-     },
-     "emocion_dominante": "furia",
-     "titulares": [
-      {
-       "titulo": "Protestan frente a FGE Puebla para piden justicia para joven agredido en Línea 2 de RUTA",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZlpiWFhrSUZtRTVjZHc3SzFfSkJOb0MxNWRuOXdjdWQ1R0k2SXpKQW8tcWloXzZkblZmZ2ZhVlAwX05ZLUd4UFJtejVIR3ItallQTFBkeTNnZlZSZmhXTTdWOERpZXM0eXdFbklwM3g3bGRfMmFicTNvUGFnM2JBY2tCc2VxQkVnb3pRU2YxVHJQZmpWYXg5RDROXzZBUGRodWQ3SzZzNVI2alVhMzB6Wkg3cnFVNWpJenVyRnpaTkRXUjlWd3lfT3ZR?oc=5",
-       "fuente": "Urbano Puebla",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.741
-       }
-      },
-      {
-       "titulo": "Protestan por agresión a menor en RUTA y exigen personal capacitado",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjZFME9Uekxlby0ycGZtWmF6TWxxalM0aDRnenVnOWpVWkxRaTFUT2t0N0lURDVJa2pvMVJmdnpwdmFMYUlSOU1GQ3ZSMkhhb3FBUE1Od1pYVUpPeGVTYm5xUFFCd3VJVjJnN1prSDFEeFlyaXA1bjUtZk8tT1M0YWJQNW04OGFXTnQyR1JGRlBjaWdkQlZ0c3RZQlhTTGNYY19Qak9n?oc=5",
-       "fuente": "e-consulta.com",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.699
-       }
-      },
-      {
-       "titulo": "Exigen justicia para Valeria con marcha en Los Héroes",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORHlncllYVXl0WFNMQUN1Q1ZlUVBaSEhFUGVJZk5sMFdVNDVUYlJSWEdQbzdrWi1HLVFtUUkza1FGcXRyWTE5aXVGbW1IOWpESWJuX3JtUzlxZndqQWtCUGZwbTdXbjdwTko5WTRaVkVGMEFhM3JyUS1hX3UyNF9rUW1sdmVtbmM?oc=5",
-       "fuente": "Sucesos Puebla",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.528
-       }
-      },
-      {
-       "titulo": "Con marcha pacífica en Los Héroes, exigen justicia por Valeria",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzNQWlJsX00yNURXYmtodkxFeWdodGw5SThoUUhKSHJBZVNzT3g3R2FGU2tKZkNxcmVoODlqOFQ1ZnBUdW5UWDNLOTBkSEpGbzFyVGVoYU4tek95bm5rQ0Y0WUc3aTEzdEZ5TEFsSzI4SDBpMDdfWlhLOWhVWHM3b29XVllUUEc5RzNtN25XMXdHX21sOTcweXRfdDlPVkU?oc=5",
-       "fuente": "e-consulta.com",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.528
-       }
-      }
-     ],
+     "intensidad_media": {},
+     "emocion_dominante": null,
+     "titulares": [],
      "a_serviria": [],
-     "b_serviria": [
-      {
-       "titulo": "Protestan frente a FGE Puebla para piden justicia para joven agredido en Línea 2 de RUTA",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZlpiWFhrSUZtRTVjZHc3SzFfSkJOb0MxNWRuOXdjdWQ1R0k2SXpKQW8tcWloXzZkblZmZ2ZhVlAwX05ZLUd4UFJtejVIR3ItallQTFBkeTNnZlZSZmhXTTdWOERpZXM0eXdFbklwM3g3bGRfMmFicTNvUGFnM2JBY2tCc2VxQkVnb3pRU2YxVHJQZmpWYXg5RDROXzZBUGRodWQ3SzZzNVI2alVhMzB6Wkg3cnFVNWpJenVyRnpaTkRXUjlWd3lfT3ZR?oc=5",
-       "fuente": "Urbano Puebla",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.741
-       },
-       "puntaje": 0.762
-      },
-      {
-       "titulo": "Protestan por agresión a menor en RUTA y exigen personal capacitado",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjZFME9Uekxlby0ycGZtWmF6TWxxalM0aDRnenVnOWpVWkxRaTFUT2t0N0lURDVJa2pvMVJmdnpwdmFMYUlSOU1GQ3ZSMkhhb3FBUE1Od1pYVUpPeGVTYm5xUFFCd3VJVjJnN1prSDFEeFlyaXA1bjUtZk8tT1M0YWJQNW04OGFXTnQyR1JGRlBjaWdkQlZ0c3RZQlhTTGNYY19Qak9n?oc=5",
-       "fuente": "e-consulta.com",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.699
-       },
-       "puntaje": 0.699
-      },
-      {
-       "titulo": "Exigen justicia para Valeria con marcha en Los Héroes",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORHlncllYVXl0WFNMQUN1Q1ZlUVBaSEhFUGVJZk5sMFdVNDVUYlJSWEdQbzdrWi1HLVFtUUkza1FGcXRyWTE5aXVGbW1IOWpESWJuX3JtUzlxZndqQWtCUGZwbTdXbjdwTko5WTRaVkVGMEFhM3JyUS1hX3UyNF9rUW1sdmVtbmM?oc=5",
-       "fuente": "Sucesos Puebla",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.528
-       },
-       "puntaje": 0.464
-      }
-     ]
+     "b_serviria": []
     }
    ]
   },
@@ -1328,96 +1601,105 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 110,
-       "furia": 1,
-       "miedo": 3,
-       "antipatia": 0,
-       "peso_furia": 0.133,
-       "peso_miedo": 0.438,
-       "peso_antipatia": 0.0
+       "items": 122,
+       "furia": 0,
+       "miedo": 4,
+       "antipatia": 11,
+       "peso_furia": 0.0,
+       "peso_miedo": 3.166,
+       "peso_antipatia": 6.604
       }
      },
      "intensidad_media": {
-      "miedo": 0.551,
-      "furia": 0.528
+      "miedo": 0.878,
+      "antipatia": 0.747
      },
-     "emocion_dominante": "miedo",
+     "emocion_dominante": "antipatia",
      "titulares": [
       {
-       "titulo": "Sacramento Mother Deported within 24 Hours Granted Permanent Residency, but Fears Retaliation for Speaking Out",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Oal9DUmcxZHpYUUk4Y0k4WFRvcm51SzVsSXYwUTIwREJkYmlrb2xzRWh0SjdXZ2EyWFJ1NDNzbXhSOUFjVHZPelFpSndSU2JHWXYzdXBLZE1MUjNBaF92TGQ2ejJydGs4VlRVQnJSVkxFaWFkX3JXOTBOYw?oc=5",
+       "titulo": "Taliban government voices 'serious concern' over US Afghan deportation plans",
+       "url": null,
+       "fuente": "www.standardmedia.co.ke",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.986
+       }
+      },
+      {
+       "titulo": "The Lives at Stake in Trump’s Deportation Agenda",
+       "url": null,
+       "fuente": "The American Prospect",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.985
+       }
+      },
+      {
+       "titulo": "Malaysia: Authorities must stop fresh round of callous Myanmar deportations",
+       "url": null,
+       "fuente": "Amnesty International Australia",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "antipatia": 0.949
+       }
+      },
+      {
+       "titulo": "Will the mother of Henry Nowak's killer be deported?",
+       "url": null,
+       "fuente": "BBC",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.936
+       }
+      },
+      {
+       "titulo": "ICE vows to deport pot-smoking driver who killed NYPD cop ‘so he cannot kill any more Americans’",
+       "url": null,
+       "fuente": "New York Post",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.912
+       }
+      },
+      {
+       "titulo": "Federal Agent Hospitalized Amid Broader Public Safety Concerns Over Immigration Enforcement in Los Angeles",
+       "url": null,
        "fuente": "Davis Vanguard",
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
-       }
-      },
-      {
-       "titulo": "Springfield Haitians get GPS monitors removed with doctor notes amid deportation fears",
-       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaEd3U2V4bGw1NnI2WWFfVzA1OHpmWjZqbTJKQ2RwbnJqcnlIQ085Mm5yN2s3ZTNJODJuNTh2VmZuRkRpUmI5dXVhenNJT0ZOTGN1XzBwaWJISWpkOEFBWjNienFYVlJhOVV5c1M0RzRfQWdha2RnS2Q4dHVpWGt6YVVPbFowZXhBV1ctMVdzLWRaMndiN1VsR01xZktLNDBvRThQRHdlTGwwblFWZXNBcFliSURIbWozRG9zTE9iX1dmNXlDeDlzSGppVmdGWHQzTmJYc3BmUzF4SXdEZUhSaVkwcUpNaURSaG5EOUYtVWZxUGxKSmJrbTdwUloybnV6eWtxdw?oc=5",
-       "fuente": "Dayton Daily News",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "miedo": 0.562
-       }
-      },
-      {
-       "titulo": "ICE shooting leaves another stain in Texas. Keep demanding accountability.",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkV2bTF2UzFRRWVnUmlrT244V2ljZVdXTU1YNVkxOVREQWpOblVrNE5HS0VPaDNzcjBmRVcxaEdzUUxjQ2w0YUFyX2lEanAtUFpERDNUMTF5RDQzenZucm1TZW1zYkRtcDBKSk03S3dXdnN2RkUzbkZ6TWxvYmMzc0hCRVcwSERMT1pwQW9ObktLRE9PQklUTDl1OVRMYkUyMG80RmRWNWVkRTNtYVpZYS1fdVowR3VjSk81R29n?oc=5",
-       "fuente": "Houston Chronicle",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "furia": 0.528
-       }
-      },
-      {
-       "titulo": "Su mayor temor era un ejército genocida. Ahora también es el ICE",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUWdWUEVPVno1R3Rsd0VlN3hOaDZLVFRCZkNhOGZ6WlhyS1Q1M0NSY19obE1iUnYyazdvTXJLN29pY19jUndyUFRZbUVHUTNmZTR3eUtYeTNxYXRBa1BYUlVzbkV0NmZYT2E0eHcyWVlZQjd3azRKSU8ySWUzR3RodjZR?oc=5",
-       "fuente": "CNN en Español",
-       "pais": "US",
-       "fecha": "2026-12-05",
-       "emociones": {
-        "miedo": 0.528
+        "miedo": 0.905
        }
       }
      ],
      "a_serviria": [],
      "b_serviria": [
       {
-       "titulo": "Sacramento Mother Deported within 24 Hours Granted Permanent Residency, but Fears Retaliation for Speaking Out",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Oal9DUmcxZHpYUUk4Y0k4WFRvcm51SzVsSXYwUTIwREJkYmlrb2xzRWh0SjdXZ2EyWFJ1NDNzbXhSOUFjVHZPelFpSndSU2JHWXYzdXBLZE1MUjNBaF92TGQ2ejJydGs4VlRVQnJSVkxFaWFkX3JXOTBOYw?oc=5",
-       "fuente": "Davis Vanguard",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "miedo": 0.562
-       },
-       "puntaje": 0.508
-      },
-      {
-       "titulo": "Springfield Haitians get GPS monitors removed with doctor notes amid deportation fears",
-       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaEd3U2V4bGw1NnI2WWFfVzA1OHpmWjZqbTJKQ2RwbnJqcnlIQ085Mm5yN2s3ZTNJODJuNTh2VmZuRkRpUmI5dXVhenNJT0ZOTGN1XzBwaWJISWpkOEFBWjNienFYVlJhOVV5c1M0RzRfQWdha2RnS2Q4dHVpWGt6YVVPbFowZXhBV1ctMVdzLWRaMndiN1VsR01xZktLNDBvRThQRHdlTGwwblFWZXNBcFliSURIbWozRG9zTE9iX1dmNXlDeDlzSGppVmdGWHQzTmJYc3BmUzF4SXdEZUhSaVkwcUpNaURSaG5EOUYtVWZxUGxKSmJrbTdwUloybnV6eWtxdw?oc=5",
-       "fuente": "Dayton Daily News",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "miedo": 0.562
-       },
-       "puntaje": 0.508
-      },
-      {
        "titulo": "ICE shooting leaves another stain in Texas. Keep demanding accountability.",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkV2bTF2UzFRRWVnUmlrT244V2ljZVdXTU1YNVkxOVREQWpOblVrNE5HS0VPaDNzcjBmRVcxaEdzUUxjQ2w0YUFyX2lEanAtUFpERDNUMTF5RDQzenZucm1TZW1zYkRtcDBKSk03S3dXdnN2RkUzbkZ6TWxvYmMzc0hCRVcwSERMT1pwQW9ObktLRE9PQklUTDl1OVRMYkUyMG80RmRWNWVkRTNtYVpZYS1fdVowR3VjSk81R29n?oc=5",
        "fuente": "Houston Chronicle",
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.528
+        "antipatia": 0.745
        },
-       "puntaje": 0.464
+       "puntaje": 0.768
+      },
+      {
+       "titulo": "Active shooter-like drills, worried parents: ICE crackdown unnerves California early childhood providers",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRXowSURFU3NnRGdFLVhNYkUyVl9Kc0h0MFRFczU1UkxtdkVJUzBUcE91VW5EaG5aMWNpakQ1dGcydzF3cDFPcjZWMU0tblZ1aEY3QlphTDFVTTVFcmx6Zk51eHc5MF9mWEhfZXBHQkczQ2N1TFI5UUZEYkMtaXlDemxhcjV6NzJ0WlHSAYoBQVVfeXFMT0V6MElERVNzZ0RnRS1YTWJFMlZfSnNIdDBURXM1NVJMbXZFSVMwVHBPdVVuRGhuWjFjaWpENXRnMncxd3AxT3I2VjFNLW5WdWhGN0JaYUwxVU01RXJsemZOdXh3OTBfZlhIX2VwR0JHM0NjdUxSOVFGRGJDLWl5Q3psYXI1ejcydFpR?oc=5",
+       "fuente": "EdSource",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.636
+       },
+       "puntaje": 0.608
       }
      ]
     },
@@ -1425,37 +1707,59 @@
      "subtema": "Cruce y frontera",
      "por_pais": {
       "MX": {
-       "items": 80,
-       "furia": 0,
-       "miedo": 2,
+       "items": 84,
+       "furia": 1,
+       "miedo": 1,
        "antipatia": 0,
-       "peso_furia": 0.0,
-       "peso_miedo": 0.265,
+       "peso_furia": 0.694,
+       "peso_miedo": 0.709,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 76,
+       "items": 81,
        "furia": 0,
-       "miedo": 2,
-       "antipatia": 0,
+       "miedo": 4,
+       "antipatia": 2,
        "peso_furia": 0.0,
-       "peso_miedo": 0.265,
-       "peso_antipatia": 0.0
+       "peso_miedo": 3.451,
+       "peso_antipatia": 1.455
       }
      },
      "intensidad_media": {
-      "miedo": 0.528
+      "furia": 0.833,
+      "miedo": 0.91,
+      "antipatia": 0.777
      },
      "emocion_dominante": "miedo",
      "titulares": [
       {
-       "titulo": "Malasia deporta migrantes de Myanmar: crece la preocupación por los refugiados rohingya",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZXVXOVU0cEt2cWJZcktFdnROVjIwNlg5c2kxMllZQ0lTaGp0dzdtNWpFNDNuRzQ1YURwUEtYR3I3N2FjNHFCQXExMWZCTFEyWU9qNEUyWjgxZDNhUTl2X00zLVowQVljeV90cUNEb1B3STN4Nmc2S1NNQlBiVlQzRHRhQkttMTk2ZWc4WXZPSWk2Q1pRR1RpZ3N0OXJHMGI0cWMwTWJWa3lJdFFjQXowUkp6TnNiRmpVU2ZNSmFrWkhOZjhwb1Y5RU5MOWhUZms?oc=5",
-       "fuente": "France 24",
-       "pais": "MX",
-       "fecha": "2026-12-07",
+       "titulo": "At least three US citizens targeted in a week in Colorado immigration investigations",
+       "url": null,
+       "fuente": "Colorado Public Radio",
+       "pais": "US",
+       "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.986
+       }
+      },
+      {
+       "titulo": "Potential Federal Shutdown Could Disrupt DOL Immigration Filings: Employer Action Guide",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQjM5QS1hRTVrRElpTl85RlM3R0tiWVRlajc0dkN0Z0JlSGZ5WWJNd1NYaHYyTkx5WEl5Rk9HZzhvejFlSENzMzR2eTBpY3JpRDhZU1paZklQSEVWY0hwdW1KTzZ2OWI4ZjllLS1wcHctdFR1V3FEQ0hadmc2engzNk1iYXRQTkNIYmo5YzR0cXNFQTVSNjZXdEVxRHRhMTRteC15YkIyNEFnNjJ1dWc?oc=5",
+       "fuente": "WR Immigration",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.975
+       }
+      },
+      {
+       "titulo": "Matlow Cites Risk of Removal from Office in Delaying Immigration Vote",
+       "url": null,
+       "fuente": "Tallahassee Reports",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.905
        }
       },
       {
@@ -1465,17 +1769,7 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.528
-       }
-      },
-      {
-       "titulo": "Malasia deporta migrantes de Myanmar: crece la preocupación por los refugiados rohingya",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0Y1RHVMTVFCUjNqanhMdVJSVjRiTy1SaXgxLXhyaHFZaWlBQUJGcFdnbG5QMkkwTVZIRW56VkJkZUtSZzBleU8yLXBGV0JfRURESUlDS1A0c3BPejBSUFdCYVI4M1pqV2FtNGU3NTB0Tzd5VHRlQjdBU2JaZldDdDRIVHVfaGRaNGVCdENvZXI?oc=5",
-       "fuente": "Yahoo",
-       "pais": "US",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "miedo": 0.528
+        "miedo": 0.842
        }
       },
       {
@@ -1485,7 +1779,17 @@
        "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.842
+       }
+      },
+      {
+       "titulo": "El hombre que rescató del mar a un migrante que llevaba más de un día nadando: “Llamarlos invasores me parece sencillamente insoportable”",
+       "url": null,
+       "fuente": "EL PAÍS",
+       "pais": "MX",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "furia": 0.833
        }
       }
      ],
@@ -1497,16 +1801,16 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.444
       },
       {
-       "titulo": "¿Qué apoyos ofrece Aguascalientes a migrantes? Programas disponibles para sus familias y personas repatriadas - El Sol del Centro",
-       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSDZvNTFJekJiWmhieUc2R0t2UnZtR29iUlV1RzRWVUJHZ1d2V3lMWmZCUEZTMy1FTXdOaWdSaWxIcl93Sk1mREtnelFLUEdhZzRGYWdjdjlpQ0hnMkNpZ1R0WXlRWkRmTmgtQ3ZIbDk2QWVpdktKUmp4U2pDcjJkbzdlVkloSVh3dHFXN1BHVC1tNTJTTmJ1elJzQmViM1Z4dDdmYXQzVEo5dE9ibi04MUJXcmVZUEIzVldWbmdhUEJvd21WX3Fqdk13cDBzTW4zZmk5S2tGUWY1TnZvMDhKNThaVFc5TmtmTUgwSw?oc=5",
-       "fuente": "El Sol de México",
+       "titulo": "Atlixco realizará jornada integral de apoyo a migrantes; ofrecerán asesorías y trámites gratuitos",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORWtrTUlSSHVwNVYxaVdTV1JPaWJkUDNTTVdpZ1dqOFNlVEg4Yk9lUHVxVlpsdkpIelJWOU93QnpVbDBkYjRzNlo0NFpRbXdHZ1gtLXJPTjJTUlMzSG1Yc05IN2FrWEhNdzdnRDhNdndjSXdzelVPSnRsa2gydTB3aXd0MWJXU3pBakIzM1Raa0EwRUZ5YW1LdEpKZTBVTU5jX1l3S3B0QVJ0UUYtc3ZjSzUwSUJRX3c0M1gyQU1MYjE2MGF4cDRKOGlCa3BZejlOc0w2QjVRSjVQQQ?oc=5",
+       "fuente": "La Jornada de Oriente",
        "pais": "MX",
-       "fecha": "2026-12-08",
+       "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.444
       },
       {
        "titulo": "Atlixco apoyará a migrantes con jornada integral de servicios; conoce cuándo y dónde será",
@@ -1515,20 +1819,20 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.444
       }
      ],
      "b_serviria": [
       {
-       "titulo": "Malasia deporta migrantes de Myanmar: crece la preocupación por los refugiados rohingya",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZXVXOVU0cEt2cWJZcktFdnROVjIwNlg5c2kxMllZQ0lTaGp0dzdtNWpFNDNuRzQ1YURwUEtYR3I3N2FjNHFCQXExMWZCTFEyWU9qNEUyWjgxZDNhUTl2X00zLVowQVljeV90cUNEb1B3STN4Nmc2S1NNQlBiVlQzRHRhQkttMTk2ZWc4WXZPSWk2Q1pRR1RpZ3N0OXJHMGI0cWMwTWJWa3lJdFFjQXowUkp6TnNiRmpVU2ZNSmFrWkhOZjhwb1Y5RU5MOWhUZms?oc=5",
-       "fuente": "France 24",
-       "pais": "MX",
-       "fecha": "2026-12-07",
+       "titulo": "Potential Federal Shutdown Could Disrupt DOL Immigration Filings: Employer Action Guide",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQjM5QS1hRTVrRElpTl85RlM3R0tiWVRlajc0dkN0Z0JlSGZ5WWJNd1NYaHYyTkx5WEl5Rk9HZzhvejFlSENzMzR2eTBpY3JpRDhZU1paZklQSEVWY0hwdW1KTzZ2OWI4ZjllLS1wcHctdFR1V3FEQ0hadmc2engzNk1iYXRQTkNIYmo5YzR0cXNFQTVSNjZXdEVxRHRhMTRteC15YkIyNEFnNjJ1dWc?oc=5",
+       "fuente": "WR Immigration",
+       "pais": "US",
+       "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.975
        },
-       "puntaje": 0.464
+       "puntaje": 1.163
       },
       {
        "titulo": "El temor a perder sus derechos inquieta a los migrantes en España",
@@ -1537,20 +1841,20 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.842
        },
-       "puntaje": 0.464
+       "puntaje": 0.926
       },
       {
-       "titulo": "Malasia deporta migrantes de Myanmar: crece la preocupación por los refugiados rohingya",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0Y1RHVMTVFCUjNqanhMdVJSVjRiTy1SaXgxLXhyaHFZaWlBQUJGcFdnbG5QMkkwTVZIRW56VkJkZUtSZzBleU8yLXBGV0JfRURESUlDS1A0c3BPejBSUFdCYVI4M1pqV2FtNGU3NTB0Tzd5VHRlQjdBU2JaZldDdDRIVHVfaGRaNGVCdENvZXI?oc=5",
-       "fuente": "Yahoo",
+       "titulo": "El temor a perder sus derechos inquieta a los migrantes en España",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzR4Y3luU2x6eUhvUlNQNEI2TFBSUUttX1lYTkVRSjhKUnNTVnMycFpacFhSa2JybnhkY3lma3R0UHctS0JZT1hKdjlYVjBuMGtLanNMcFRIb1F4RFRUUlVrTDViZGRmODhzX0FJazBjVmRTTjBhQXA3RjI0T3YyQWZIc056X2hvWXBGd1VpUldGY2huY2hMY0VmdWVuR29BN0hXNVkwRnVOMm9TVjgyYnFYa1k?oc=5",
+       "fuente": "Diario El Día de La Plata",
        "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.842
        },
-       "puntaje": 0.464
+       "puntaje": 0.926
       }
      ]
     },
@@ -1591,59 +1895,93 @@
      "subtema": "Transporte público",
      "por_pais": {
       "MX": {
-       "items": 67,
-       "furia": 0,
+       "items": 72,
+       "furia": 1,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 0.0,
+       "peso_furia": 0.484,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 110,
-       "furia": 1,
-       "miedo": 0,
-       "antipatia": 0,
-       "peso_furia": 0.153,
-       "peso_miedo": 0.0,
-       "peso_antipatia": 0.0
+       "items": 112,
+       "furia": 0,
+       "miedo": 4,
+       "antipatia": 1,
+       "peso_furia": 0.0,
+       "peso_miedo": 3.175,
+       "peso_antipatia": 0.393
       }
      },
      "intensidad_media": {
-      "furia": 0.562
+      "furia": 0.696,
+      "miedo": 0.888,
+      "antipatia": 0.627
      },
-     "emocion_dominante": "furia",
+     "emocion_dominante": "miedo",
      "titulares": [
       {
-       "titulo": "MTA Chair Janno Lieber responds to subway crime outrage, Trump's National Guard offer",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sTlVLakNfQlo1cWlncHhkZUtVdHFITGNWelBIRmx6QXc0ZTBialhkU0tOSFMtYnh3NTdfdjNPRE1jd0RJTUNIWmFnMEcwTVg4emNmNzFmeWw2QjJic1HSAWNBVV95cUxNWkxWZFkyLXJIZC1pTXZMM21PdlFVdmpNTy1JX1VPbmZNSEtUN0RMcjh5cjJqZVhnTVQ2d1pfMlczTWRSZjFKOVNYQmhZYXZZU1N5bDZIZldPZkdGWTJQendkT1E?oc=5",
-       "fuente": "FOX 5 New York",
+       "titulo": "Kyiv authorities warned of risks of free public transportation and proposed targeted payments to city residents",
+       "url": null,
+       "fuente": "Цензор.НЕТ",
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.562
+        "miedo": 0.97
+       }
+      },
+      {
+       "titulo": "Metro Vancouver transit shutdown likely a case of 'swatting,' police say",
+       "url": null,
+       "fuente": "Castanet",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.931
+       }
+      },
+      {
+       "titulo": "Update: Service restored to Transit system. Police provide statement",
+       "url": null,
+       "fuente": "Vancouver Is Awesome",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.925
+       }
+      },
+      {
+       "titulo": "Update: Service restored to Transit system. Police provide statement",
+       "url": null,
+       "fuente": "Times Colonist",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.925
+       }
+      },
+      {
+       "titulo": "Kyiv City State Administration warns government of problems over free public transit and proposes alternative",
+       "url": null,
+       "fuente": "UkrMedia News",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.87
+       }
+      },
+      {
+       "titulo": "Metro Vancouver transit services resume after bomb threat forced widespread shutdown",
+       "url": null,
+       "fuente": "CBC",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.781
        }
       }
      ],
      "a_serviria": [
-      {
-       "titulo": "Feriados del 8 y 9 de diciembre: Así es el horario del Metropolitano, corredores, Línea 1 y 2 del metro, taxis y Aerodirecto",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeWxXdDZXNkVDdTM5Rmdqb3ZsejEwek5LcFI1QmtVbzJRanZVUjRMRnVNWF9RX0dVWWxZRHRxdk94LUpxZFQxd096UDBUUmdUVllEeENtU1dKdGRORUlJOFRZSDZpaktHdjZZZHplQmNVd3prS2JhTl9YZl8yYV9sSkF1VVJiRjRlV283R3RFWjkweDlicVh0eElOMUw2V2VuNjV0bl84emdGSVBIZFpZRmVDVXBsYl9pQnY4MW5KTjN4bXZXR3lBU0NB0gHkAUFVX3lxTE1SS1R4cXRIV0xEODRkaWFSSjRRT3lOdVlLcjR5RTVqS3EzVEJpVlpTMnpJckpwbXhyQ3lJN1pNN3RCTWhHLUktMFZ3dTlkY1BjODhhM2R1Ym1mc2xpZFQ4RDhzYlljYzJQNFBXcE9lRXhPYXE2QnVFRjAwTWtSY2Utc284T1Jib1RIQlAtNzNJNS02bTU2aC1Pd2NnaHhSRkdfVjc1ZVIyNnhKWUYzV3JrTDVDcTZ1dTZleVZjWHIyb3cxVjBqSDF5TFEwcTNuOWtvOFk2RVFaNXNJS3U4U0FmTWUzZA?oc=5",
-       "fuente": "Infobae",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {},
-       "puntaje": 0.443
-      },
-      {
-       "titulo": "Autoridades verifican cumplimiento de tarifas del pasaje en el transporte público – El Blog",
-       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHdl9GM1VreHphOXFBU2ZKTlBCdE5sbkxZRG9YdHg2RmZtZkNjYktCSEExckNlcVhDMmRn?oc=5",
-       "fuente": "Howl.Link",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {},
-       "puntaje": 0.443
-      },
       {
        "titulo": "📌 Feriados del 8 y 9 de diciembre: conoce los horarios del Metropolitano, Línea 1 del Metro de Lima y corredores",
        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZmxPZmZpR2d0VUxiU2ZzRWNvQ1Y5TU9Oam9fYV93amZ3M3dBZWd3OXlyRThiZDZRRW5wRDBVR2pGb09OMk9NbVVER3ZyX1RoN1g4T0tkeEdhM1FueFNGV2F1RFVWTzRlbTF1THNLNTNmeU13MjhGaXA3c3VXNlpPbm15anNVU1V4d0hjSzlZN1hzRE81WVJSc1lRYnFuSFY4N3Z4TlRuQjhWRUdwTGt4S2VIV3FQTFFtWWtza2VXeU1DaGNsOWJrUkhwT0l4UjhRUHMwZ1hhd0NYZjNtZkZQdk1xaw?oc=5",
@@ -1651,29 +1989,7 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.443
-      }
-     ],
-     "b_serviria": [
-      {
-       "titulo": "MTA Chair Janno Lieber responds to subway crime outrage, Trump's National Guard offer",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sTlVLakNfQlo1cWlncHhkZUtVdHFITGNWelBIRmx6QXc0ZTBialhkU0tOSFMtYnh3NTdfdjNPRE1jd0RJTUNIWmFnMEcwTVg4emNmNzFmeWw2QjJic1HSAWNBVV95cUxNWkxWZFkyLXJIZC1pTXZMM21PdlFVdmpNTy1JX1VPbmZNSEtUN0RMcjh5cjJqZVhnTVQ2d1pfMlczTWRSZjFKOVNYQmhZYXZZU1N5bDZIZldPZkdGWTJQendkT1E?oc=5",
-       "fuente": "FOX 5 New York",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "furia": 0.562
-       },
-       "puntaje": 0.508
-      },
-      {
-       "titulo": "Feriados del 8 y 9 de diciembre: Así es el horario del Metropolitano, corredores, Línea 1 y 2 del metro, taxis y Aerodirecto",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeWxXdDZXNkVDdTM5Rmdqb3ZsejEwek5LcFI1QmtVbzJRanZVUjRMRnVNWF9RX0dVWWxZRHRxdk94LUpxZFQxd096UDBUUmdUVllEeENtU1dKdGRORUlJOFRZSDZpaktHdjZZZHplQmNVd3prS2JhTl9YZl8yYV9sSkF1VVJiRjRlV283R3RFWjkweDlicVh0eElOMUw2V2VuNjV0bl84emdGSVBIZFpZRmVDVXBsYl9pQnY4MW5KTjN4bXZXR3lBU0NB0gHkAUFVX3lxTE1SS1R4cXRIV0xEODRkaWFSSjRRT3lOdVlLcjR5RTVqS3EzVEJpVlpTMnpJckpwbXhyQ3lJN1pNN3RCTWhHLUktMFZ3dTlkY1BjODhhM2R1Ym1mc2xpZFQ4RDhzYlljYzJQNFBXcE9lRXhPYXE2QnVFRjAwTWtSY2Utc284T1Jib1RIQlAtNzNJNS02bTU2aC1Pd2NnaHhSRkdfVjc1ZVIyNnhKWUYzV3JrTDVDcTZ1dTZleVZjWHIyb3cxVjBqSDF5TFEwcTNuOWtvOFk2RVFaNXNJS3U4U0FmTWUzZA?oc=5",
-       "fuente": "Infobae",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {},
-       "puntaje": 0.01
+       "puntaje": 0.444
       },
       {
        "titulo": "Autoridades verifican cumplimiento de tarifas del pasaje en el transporte público – El Blog",
@@ -1682,7 +1998,45 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.01
+       "puntaje": 0.444
+      },
+      {
+       "titulo": "Feriados 8 y 9 de diciembre: conoce los horarios del Metropolitano y el Metro",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVExxM1dLblFNRndhUVhsZmpBWFdnampfT240RUV0ZFlUb2pDTkhVNG9WQ09jX2otR2txRXA1UHlpazRraVJsekhSR2d3VDlnT2pXd0FqaW00c0ZESEVMYTNtYjZSdU52OHFoY1pJTWFEMll0eUp4Smd1bDZyTEpPME5nOGd4d2I5VEZaQnBlOWp4Y3lZT1Z3cnZIdy1vRXdjSDZSeUxUcHNuTXpET2E5aVZn?oc=5",
+       "fuente": "El Peruano",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.443
+      }
+     ],
+     "b_serviria": [
+      {
+       "titulo": "Korean tour guide criticized for loud commentary on HK public bus",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFFOLU9rMm5jVWRreFJkeXdxSTVESjMwbWsxZC1ycWk2TU5LZWpZb1ZVamVRc1ZsazViUUdWRk85MzBqbEdwNmVTY1RzOEQtdm1ZekJCeW5ZMHhUYndSMDMwSFpudXBqdXVCa3BJNjVRQ0FHY19Ud0R0bGRQOGdxRzh5ZUhuQlFwRFg1eU1ZUy1Ub0VITzFLXzUxTEFQQTBYQnNReHc0QUJ1aHE1amdzdkFQX2EzQXc?oc=5",
+       "fuente": "The Standard (HK)",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.02
+      },
+      {
+       "titulo": "Feriados del 8 y 9 de diciembre: Así es el horario del Metropolitano, corredores, Línea 1 y 2 del metro, taxis y Aerodirecto",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeWxXdDZXNkVDdTM5Rmdqb3ZsejEwek5LcFI1QmtVbzJRanZVUjRMRnVNWF9RX0dVWWxZRHRxdk94LUpxZFQxd096UDBUUmdUVllEeENtU1dKdGRORUlJOFRZSDZpaktHdjZZZHplQmNVd3prS2JhTl9YZl8yYV9sSkF1VVJiRjRlV283R3RFWjkweDlicVh0eElOMUw2V2VuNjV0bl84emdGSVBIZFpZRmVDVXBsYl9pQnY4MW5KTjN4bXZXR3lBU0NB0gHkAUFVX3lxTE1SS1R4cXRIV0xEODRkaWFSSjRRT3lOdVlLcjR5RTVqS3EzVEJpVlpTMnpJckpwbXhyQ3lJN1pNN3RCTWhHLUktMFZ3dTlkY1BjODhhM2R1Ym1mc2xpZFQ4RDhzYlljYzJQNFBXcE9lRXhPYXE2QnVFRjAwTWtSY2Utc284T1Jib1RIQlAtNzNJNS02bTU2aC1Pd2NnaHhSRkdfVjc1ZVIyNnhKWUYzV3JrTDVDcTZ1dTZleVZjWHIyb3cxVjBqSDF5TFEwcTNuOWtvOFk2RVFaNXNJS3U4U0FmTWUzZA?oc=5",
+       "fuente": "Infobae",
+       "pais": "MX",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.012
+      },
+      {
+       "titulo": "Jie Cai Jacky Liang Death: How to Stop Subway Violence",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX05zRjZ0N3V0RUx2blBldlNPQlltUmdUb3RJak1sbzdKVWh3c0otdEFIMGJ4dEZOc21zdGExWXhxNlNDeXYyNWJSVkw0R1JkdllqUmJ0U0R6NVgxZEdUMmt2MEd5dVBkclJ3bDkxRWJoM3pVcEVCNEhZaXVVMnpkYWQxbWNzQnl5RW8wOWlOU2s?oc=5",
+       "fuente": "City Journal",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {},
+       "puntaje": 0.012
       }
      ]
     },
@@ -1701,16 +2055,29 @@
       "US": {
        "items": 11,
        "furia": 0,
-       "miedo": 0,
+       "miedo": 1,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
+       "peso_miedo": 0.974,
        "peso_antipatia": 0.0
       }
      },
-     "intensidad_media": {},
-     "emocion_dominante": null,
-     "titulares": [],
+     "intensidad_media": {
+      "miedo": 0.987
+     },
+     "emocion_dominante": "miedo",
+     "titulares": [
+      {
+       "titulo": "Heavy weekend rain causes flooding, road closures",
+       "url": null,
+       "fuente": "The Oxford Eagle",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.987
+       }
+      }
+     ],
      "a_serviria": [],
      "b_serviria": []
     },
@@ -1718,7 +2085,7 @@
      "subtema": "Accidentes",
      "por_pais": {
       "MX": {
-       "items": 5,
+       "items": 6,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1751,47 +2118,37 @@
      "subtema": "Clima extremo y desastres",
      "por_pais": {
       "MX": {
-       "items": 87,
+       "items": 91,
        "furia": 0,
        "miedo": 1,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.294,
+       "peso_miedo": 0.428,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 131,
+       "items": 142,
        "furia": 0,
-       "miedo": 3,
+       "miedo": 40,
        "antipatia": 0,
        "peso_furia": 0.0,
-       "peso_miedo": 0.459,
+       "peso_miedo": 32.67,
        "peso_antipatia": 0.0
       }
      },
      "intensidad_media": {
-      "miedo": 0.607
+      "miedo": 0.888
      },
      "emocion_dominante": "miedo",
      "titulares": [
       {
-       "titulo": "Comité de Emergencia Invernal en Gaza: Alerta Urgente de Inundaciones en los Estanques de Sheikh Radwan y Abu Rashid, que Amenazan la Vida de Miles de Personas Desplazadas",
-       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwYVRlSDhDNG5RVHVzRDAxbHJjVkIyT042Y19kdGlpTERwZWdrbmU2VU1yczBaQjlOWHRyemVmUG9CYW1DTzk3YXJXYWs0UUU?oc=5",
-       "fuente": "وكالة سبأ",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "miedo": 0.741
-       }
-      },
-      {
-       "titulo": "Stockton householder 'lives in fear' of a fifth house flood",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HSlY3TUVNTnlnNzU0OTM3SHpDRzVCRFl5VldvV1FnUEZsdkM5QVJaSVVLeFROcFJ5TkotNkoyOE8tWjlhVjRNMHV4R1pYU0pkX19GQ0N6eVI4cUk?oc=5",
-       "fuente": "BBC",
+       "titulo": "El Niño Floods Hit Ecuador and Peru as Displacement Risks Mount",
+       "url": null,
+       "fuente": "International Organization for Migration",
        "pais": "US",
-       "fecha": "2026-12-08",
+       "fecha": "2026-12-07",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.989
        }
       },
       {
@@ -1801,7 +2158,17 @@
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.989
+       }
+      },
+      {
+       "titulo": "How prepared is Suffolk if it floods again?",
+       "url": null,
+       "fuente": "BBC",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.988
        }
       },
       {
@@ -1811,7 +2178,27 @@
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.988
+       }
+      },
+      {
+       "titulo": "North West flooding: How climate change could increase risk level",
+       "url": null,
+       "fuente": "BBC",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.988
+       }
+      },
+      {
+       "titulo": "'We're worried our street will flood again'",
+       "url": null,
+       "fuente": "BBC",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.988
        }
       }
      ],
@@ -1823,7 +2210,16 @@
        "pais": "MX",
        "fecha": "2026-12-08",
        "emociones": {},
-       "puntaje": 0.564
+       "puntaje": 0.562
+      },
+      {
+       "titulo": "Los Ríos: ¿Cómo justificar que no pudo votar por las inundaciones?",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjdNdmEzODNaRzRHZVhubWRxUnFFYThqdm1FUnQ4ZWlsWDBGOFBJSlphdTVzbHhicVJRRkszdGEtbllPLWFZbnpDV3JRU3hwSVdrYmI4elpzaElVQmU2Tk5WNjNVa0RiNXpjcXZsNzhIQTl6WDhMWGZoMlBGamZKQ0xIVE9tSEN5TG1lZjJ4aTVuZXJvUEphYWxwaldnZWl1MzgzVDVyak0zYkM2Qk4tOFhIT0NCOEE?oc=5",
+       "fuente": "Diario La Hora",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {},
+       "puntaje": 0.441
       },
       {
        "titulo": "¿Se fue la luz por la tormenta? Cómo reportarlo a Pepco, BGE y Dominion",
@@ -1832,41 +2228,10 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.443
-      },
-      {
-       "titulo": "El efecto dique en Manabí: cómo los aguajes y El Niño elevan el riesgo de inundaciones y daños en la costa",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0lHa2lNYTc4MWtZbVFPbGNnNXMwQTkyTmQxSWd5YzRhd3BMRzROQXZFTG9aNnAzTFdtUlcyY3dTVTh6QVhTRjktbmpSbUZxME90SmpMRDY1NWtFREpNR0Z5akVwYkJSRXZUd2lGX21qNG5MLVVKOFd2SGVGeVpqVkJ2b3RuS004bG9hdHN3cWJkckJuRDFrRUFQSVE5aTNpaDF3bGt30gG6AUFVX3lxTE9hY29lcnhRSWFIQ1hGM3JUUVk2ZVF5Y0pmWHQ5cW9pRjhCRVF3NTRmMXg0aTNEeUVFYXJPTkJnSDhCY3hscEM5OXpjUXFmVEo4ampDdzNRX2RVMFdLUnh6X1VDblhsbWo0eGVDMXpCdUhrcy1OSnJ2eF9XSlpQTkJDaDVvcy1Fc2Z3S1F3THRMbk9RbE52VHBQdEl6bjdIc2pLYjlMQlFPd08xaUpVc3liWnc0T183N1p2dw?oc=5",
-       "fuente": "El Universo",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.441
       }
      ],
      "b_serviria": [
-      {
-       "titulo": "Comité de Emergencia Invernal en Gaza: Alerta Urgente de Inundaciones en los Estanques de Sheikh Radwan y Abu Rashid, que Amenazan la Vida de Miles de Personas Desplazadas",
-       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwYVRlSDhDNG5RVHVzRDAxbHJjVkIyT042Y19kdGlpTERwZWdrbmU2VU1yczBaQjlOWHRyemVmUG9CYW1DTzk3YXJXYWs0UUU?oc=5",
-       "fuente": "وكالة سبأ",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "miedo": 0.741
-       },
-       "puntaje": 0.762
-      },
-      {
-       "titulo": "Stockton householder 'lives in fear' of a fifth house flood",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HSlY3TUVNTnlnNzU0OTM3SHpDRzVCRFl5VldvV1FnUEZsdkM5QVJaSVVLeFROcFJ5TkotNkoyOE8tWjlhVjRNMHV4R1pYU0pkX19GQ0N6eVI4cUk?oc=5",
-       "fuente": "BBC",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "miedo": 0.562
-       },
-       "puntaje": 0.508
-      },
       {
        "titulo": "Ribchester and Whalley residents fear more flooding devastation",
        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VWTdITjZzakpkR1ljYWtDS3l2ZzFraFdtcE00UFhITlpNSkdURTJ2WGc2LWs1Mmg1X1hqdEFRRVhQRUtyazJPTHZJS2k0bkR6LWRZclZXNE1KM2s?oc=5",
@@ -1874,9 +2239,31 @@
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.989
        },
-       "puntaje": 0.508
+       "puntaje": 1.189
+      },
+      {
+       "titulo": "New York declares emergency as Thanksgiving storm threatens East Coast",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWtJTVE4WWtQNmZlT2VueWtGcjl0MHgybWJlczhQTW95U0dZcFVwcjFIdGhSSzc1TGRJWmJnYXptSzF4aWpydmJKVU1mdjNaem0wWGJVVnZzZnlDejBmMG9Ec1FyWmsxTTFGYno3UWdsc3VYbU40WnFnS0R5TXlpaEV5YmMxbTB2enJPMEo1X1YxaVRIcEZJWUtnR01wcWJSYXlDUjln0gGrAUFVX3lxTE1pTlFVVHpyOUtTd0pQcHhoN1QxSXM5dExsTURTZVZFcWh2Mm1mMndPcE1ZVGpZN0FGN0V6Ti1Ya3JqQlFVR1M0U1owYnJJOFRSejNwa3lDZnR4a0hQaWpCWUVSbG1CRmxXU1ZOd2ZoQXlkM1Y3c2pocTM4VlEtN0JudnB4R3RONEVhaFNFb21oOU1rVUE3MWpDT3VBcWJuMXl0THdsaTJLclUzOA?oc=5",
+       "fuente": "ABC News - Breaking News, Latest News and Videos",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.988
+       },
+       "puntaje": 1.187
+      },
+      {
+       "titulo": "Atmospheric river brings 50 mph wind gusts, flood watch, mountain snow to Western WA",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNk4zLUJfV25mdUxHWWRIeExuYnhldjZHc0lYa1F4bFlRbm1KREtNZFU3a3E3WnF6dDYtR2ZfS3A4N0FMMVh5UU1reGRxMXBmSlFKOWl6RW9MM0NHSWZfTWpUUFlOTDdzVjR1RUpDWWYwNEltZlBvZHl1ejRybFFVU3VjaE0?oc=5",
+       "fuente": "MyNorthwest.com",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.689
+       },
+       "puntaje": 0.684
       }
      ]
     }
@@ -1898,20 +2285,64 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 17,
+       "items": 18,
        "furia": 0,
-       "miedo": 0,
-       "antipatia": 0,
+       "miedo": 1,
+       "antipatia": 1,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
-       "peso_antipatia": 0.0
+       "peso_miedo": 0.927,
+       "peso_antipatia": 0.268
       }
      },
-     "intensidad_media": {},
-     "emocion_dominante": null,
-     "titulares": [],
-     "a_serviria": [],
-     "b_serviria": []
+     "intensidad_media": {
+      "antipatia": 0.518,
+      "miedo": 0.963
+     },
+     "emocion_dominante": "miedo",
+     "titulares": [
+      {
+       "titulo": "All Giles County Schools operating on 2 hour delay for flooding conditions",
+       "url": null,
+       "fuente": "WZTV",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.963
+       }
+      },
+      {
+       "titulo": "Windsor city bus route for students gets another year — but council wonders why school boards aren't helping",
+       "url": null,
+       "fuente": "CBC",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.518
+       }
+      }
+     ],
+     "a_serviria": [
+      {
+       "titulo": "SEP aclara cuántos días de vacaciones de invierno tendrán los estudiantes",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPekktVHoxemhwU3hydjNRMmdmc3dWcXpvdEVSRmp5bmJ1ZldIN1dDYjNkUktaQXBlZjFBb0RCN0NuZ3ktdmYydlhNNjQxMjEzRWNybDlzRHc0UTFSQVJ3eW9fQm1ZUGVwY1ZqSEJDbXc3Tm1RTUJQNTA0T1VEU01heF9fWEo2b0VWVmRfMWlyLVNNczBlejYxdGxSSmhSdXhkMkVRNm9Nc2t5MjR0YnR6SzRZQnQ1WEZPX1dSdA?oc=5",
+       "fuente": "ADN 40",
+       "pais": "MX",
+       "fecha": "2026-12-07",
+       "emociones": {},
+       "puntaje": 0.44
+      }
+     ],
+     "b_serviria": [
+      {
+       "titulo": "SEP aclara cuántos días de vacaciones de invierno tendrán los estudiantes",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPekktVHoxemhwU3hydjNRMmdmc3dWcXpvdEVSRmp5bmJ1ZldIN1dDYjNkUktaQXBlZjFBb0RCN0NuZ3ktdmYydlhNNjQxMjEzRWNybDlzRHc0UTFSQVJ3eW9fQm1ZUGVwY1ZqSEJDbXc3Tm1RTUJQNTA0T1VEU01heF9fWEo2b0VWVmRfMWlyLVNNczBlejYxdGxSSmhSdXhkMkVRNm9Nc2t5MjR0YnR6SzRZQnQ1WEZPX1dSdA?oc=5",
+       "fuente": "ADN 40",
+       "pais": "MX",
+       "fecha": "2026-12-07",
+       "emociones": {},
+       "puntaje": 0.017
+      }
+     ]
     },
     {
      "subtema": "Universidades",
@@ -1942,6 +2373,47 @@
      "por_pais": {
       "MX": {
        "items": 4,
+       "furia": 1,
+       "miedo": 0,
+       "antipatia": 0,
+       "peso_furia": 0.599,
+       "peso_miedo": 0.0,
+       "peso_antipatia": 0.0
+      }
+     },
+     "intensidad_media": {
+      "furia": 0.774
+     },
+     "emocion_dominante": "furia",
+     "titulares": [
+      {
+       "titulo": "🚧 ¿Los vecinos tienen que pagar por las fugas que la autoridad no atiende?⁣ ⁣ En la colonia Ismael García, en Progreso, una fuga sobre la calle 62 entre 29 y 27 ya provoca baches. Ante la falta de solución, los habitantes han comprado cemento y tuberías",
+       "url": null,
+       "fuente": "Instagram",
+       "pais": "MX",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "furia": 0.774
+       }
+      }
+     ],
+     "a_serviria": [],
+     "b_serviria": []
+    },
+    {
+     "subtema": "Discriminación",
+     "por_pais": {
+      "MX": {
+       "items": 1,
+       "furia": 0,
+       "miedo": 0,
+       "antipatia": 0,
+       "peso_furia": 0.0,
+       "peso_miedo": 0.0,
+       "peso_antipatia": 0.0
+      },
+      "US": {
+       "items": 11,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1957,122 +2429,6 @@
      "b_serviria": []
     },
     {
-     "subtema": "Discriminación",
-     "por_pais": {
-      "US": {
-       "items": 11,
-       "furia": 0,
-       "miedo": 0,
-       "antipatia": 11,
-       "peso_furia": 0.0,
-       "peso_miedo": 0.0,
-       "peso_antipatia": 1.756
-      }
-     },
-     "intensidad_media": {
-      "antipatia": 0.513
-     },
-     "emocion_dominante": "antipatia",
-     "titulares": [
-      {
-       "titulo": "Buffalo shooter faces possible death penalty in alleged New York hate crime",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0NDeVAybTBLS2FuTU8zdmptSG5SdlFrTmx4bUgwRjNDbTJWaFVSellNSnRwWW9nVEJvd3dTUEdWTjNJZzNTMHJxdkV2czFrck1ObnM5S01IUU9NSmtFYnZSdU1DZkRVdTh3MUdHS2ZpN0txb19QT1RHd2tkZlRlbXNUdmNEVkxXWDJZ?oc=5",
-       "fuente": "The Guardian",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "antipatia": 0.513
-       }
-      },
-      {
-       "titulo": "Jacky Liang’s family attorney says no evidence of hate crime so far",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbU9FbFl2dko3ZWM3cDcyVUVDQlgzMXItaXF4cVV1cXFuMnVyRFpzdDBYVE1FRFBGRVpmbFJmeUhRMkpFZ2pNUVc1QUJmenVnR0E4ZFpROEhLTGl6Zl9Yek5vcmZ6X092elpURTNla3NvNVBMSDV1T3dPZjFfc2ZYMNIBhgFBVV95cUxQZjBPRk14cmZ4b2FmMUJ4R29ic2JDNEo2Tml6QllZekRPMkF4a2dOSVdBN3RZQ3EzaTNITTkyai1HT3ZId19NSnpmLUxYZHB2WndtYU04WmlLOWJSTmRHNjZkR25RWmdzUGcwZUVrdUJkdW5EZ3pkdFAzVy03cG5VLUlKUzVsUQ?oc=5",
-       "fuente": "NewsNation",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "antipatia": 0.513
-       }
-      },
-      {
-       "titulo": "Bellingham man charged with hate crime for threats against rabbi, congregation",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNi0yQnN6amVwRlgyS0xwSlA0N3VJeW9ZQkdkbUNTRzQ0SXhuVDN1d05HTFlqb2o1TWhKOWxuT3NhdGppUm5EQzZwcGZJRmJWa0VNa1Z6LTR3ZEhQYlVHUDZIeElBb0Z0LTl5d3d3SDJMNWp2MVdUWlBtMNIBe0FVX3lxTFBnNUZ4UUtnQVZobnIydmJoUzZJUFNHTGFMR1JRc1hNQmwtYUFtbVliMU03QW9RYWVfbW9HS0xXLTc0eXNGYlJoMjB4S2l5eVM4bFFqWHIzczZ3RkY3RGxwR09aZU40azVhQi1DdUJrRWtlVUZkN3pmQVE0RQ?oc=5",
-       "fuente": "Bellingham Herald",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "antipatia": 0.513
-       }
-      },
-      {
-       "titulo": "Jacky Liang Family’s Attorney Says ‘No Evidence’ Subway Killing a Hate Crime",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZU9yZDBJR2pzR0dVOUMyMEZpbUZ5eUM2Mmx1OEk2Wm9RLXRoLVloUjQzaGREYzNNaGhfZlM4TG8zaTVMR1g0MDgxLTdzREc1cnJDb3RXeFJSWGlsbDhtaFRGV3REcVVVVUJSdm9aZ2FyVVU5cVp2UGppdU82Sk11UmFYU0l1SkYzaUMtQUxVTzJrdkFxdVpwWVlidkljeDA?oc=5",
-       "fuente": "Newsweek",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "antipatia": 0.513
-       }
-      },
-      {
-       "titulo": "As Buffalo mass shooter faces hate crime trial, a look at the history of the federal death penalty",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ0tmNm1mX2Ryd2hsYUgwRTFjLWJ4dzRQT1dMcWY4dU8yd0wxbmIyMUl4VGJQUVZwenRJOC0wdTNBd3NSN0ljX1M3bFVkWWUyRm9CQVJ5Yk44OTdKcG9tZDFfLUozdGF5NjlhOGM5UVhHbHhrMEM2eWNkQTFYRU9BNkJaRmphZlV6ZDRqMDhtMnN5amZqdng0cVp3UldnUERFTEhMUkc1UDBnV0hINkwzZGlOZXQ2OGU3TkRhVUxXTEJrWFlGOXphWHJaR0pWTjg?oc=5",
-       "fuente": "WKBW",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "antipatia": 0.513
-       }
-      },
-      {
-       "titulo": "Capitol Hill Hate Crime Arrest in Alleged Trans Women Attack",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwdEx3cWpHYnVZdVRlb3d6bnUwaWhPU0kycUpaRVNOdEprcnRocHNoVnlZMWhHd2VyUkxqTjRjc2E5UWZsV043VlRDV3Z2VDB0Njk3aURXM0hjc0EzVmpQc29QVi10UjZsY2hUQmFnVHdtUEQwWEFqaw?oc=5",
-       "fuente": "Gayety",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "antipatia": 0.513
-       }
-      }
-     ],
-     "a_serviria": [],
-     "b_serviria": [
-      {
-       "titulo": "Buffalo shooter faces possible death penalty in alleged New York hate crime",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0NDeVAybTBLS2FuTU8zdmptSG5SdlFrTmx4bUgwRjNDbTJWaFVSellNSnRwWW9nVEJvd3dTUEdWTjNJZzNTMHJxdkV2czFrck1ObnM5S01IUU9NSmtFYnZSdU1DZkRVdTh3MUdHS2ZpN0txb19QT1RHd2tkZlRlbXNUdmNEVkxXWDJZ?oc=5",
-       "fuente": "The Guardian",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "antipatia": 0.513
-       },
-       "puntaje": 0.446
-      },
-      {
-       "titulo": "Jacky Liang’s family attorney says no evidence of hate crime so far",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbU9FbFl2dko3ZWM3cDcyVUVDQlgzMXItaXF4cVV1cXFuMnVyRFpzdDBYVE1FRFBGRVpmbFJmeUhRMkpFZ2pNUVc1QUJmenVnR0E4ZFpROEhLTGl6Zl9Yek5vcmZ6X092elpURTNla3NvNVBMSDV1T3dPZjFfc2ZYMNIBhgFBVV95cUxQZjBPRk14cmZ4b2FmMUJ4R29ic2JDNEo2Tml6QllZekRPMkF4a2dOSVdBN3RZQ3EzaTNITTkyai1HT3ZId19NSnpmLUxYZHB2WndtYU04WmlLOWJSTmRHNjZkR25RWmdzUGcwZUVrdUJkdW5EZ3pkdFAzVy03cG5VLUlKUzVsUQ?oc=5",
-       "fuente": "NewsNation",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "antipatia": 0.513
-       },
-       "puntaje": 0.446
-      },
-      {
-       "titulo": "Bellingham man charged with hate crime for threats against rabbi, congregation",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNi0yQnN6amVwRlgyS0xwSlA0N3VJeW9ZQkdkbUNTRzQ0SXhuVDN1d05HTFlqb2o1TWhKOWxuT3NhdGppUm5EQzZwcGZJRmJWa0VNa1Z6LTR3ZEhQYlVHUDZIeElBb0Z0LTl5d3d3SDJMNWp2MVdUWlBtMNIBe0FVX3lxTFBnNUZ4UUtnQVZobnIydmJoUzZJUFNHTGFMR1JRc1hNQmwtYUFtbVliMU03QW9RYWVfbW9HS0xXLTc0eXNGYlJoMjB4S2l5eVM4bFFqWHIzczZ3RkY3RGxwR09aZU40azVhQi1DdUJrRWtlVUZkN3pmQVE0RQ?oc=5",
-       "fuente": "Bellingham Herald",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "antipatia": 0.513
-       },
-       "puntaje": 0.446
-      }
-     ]
-    },
-    {
      "subtema": "Animales y espacios públicos",
      "por_pais": {
       "MX": {
@@ -2080,33 +2436,55 @@
        "furia": 1,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 0.133,
+       "peso_furia": 0.672,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 15,
+       "items": 16,
        "furia": 0,
-       "miedo": 0,
-       "antipatia": 0,
+       "miedo": 1,
+       "antipatia": 1,
        "peso_furia": 0.0,
-       "peso_miedo": 0.0,
-       "peso_antipatia": 0.0
+       "peso_miedo": 0.434,
+       "peso_antipatia": 0.262
       }
      },
      "intensidad_media": {
-      "furia": 0.528
+      "furia": 0.82,
+      "antipatia": 0.512,
+      "miedo": 0.659
      },
      "emocion_dominante": "furia",
      "titulares": [
       {
-       "titulo": "Vecinos de Malvas en Irapuato exigen seguridad y rehabilitación en acceso al Parque Industrial Apolo",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb1M3QlBWQUZkakpjakx6V2FWNk5YenplWFhXUXlTWjJCTWp0R25RSC00dzFZLS1xLVVtUjBJS09rcmtZVXdadnpIOVpBTUo4djY1djlvREVlUVdPN2VLcmxLMFlKZzUyeHBmU2dlcmFGOG02WGFPRG9tbVBpaENPYkJLb3FJSEdMU2x4c2JORUEzb3hUbWNLV3AwRzJISzdfRmdlc3VLUE1uQy13TFhydU14aXp1ejhJb3htRFVuYk90QzRzS09nWWE1XzNUdGtnZWxKcEdVT0lKa1dMLU4wWldkTXFfSzBNVlpZ?oc=5",
-       "fuente": "Periódico AM",
+       "titulo": "¡El gobernador morenista Alejandro Armenta INCUMPLE! Ejidatarios bloquearon el acceso al Parque Bicentenario por indemnización pendiente",
+       "url": null,
+       "fuente": "Azteca Puebla",
        "pais": "MX",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "furia": 0.82
+       }
+      },
+      {
+       "titulo": "Fire sends family, their pets running from home to safety in Durham; no injuries, cause under investigation",
+       "url": null,
+       "fuente": "ABC11 News",
+       "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.528
+        "miedo": 0.659
+       }
+      },
+      {
+       "titulo": "Letters to the Editor: Huntington Park’s corruption scandal should have never gotten this far",
+       "url": null,
+       "fuente": "Los Angeles Times",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "antipatia": 0.512
        }
       }
      ],
@@ -2118,21 +2496,10 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.564
+       "puntaje": 0.565
       }
      ],
      "b_serviria": [
-      {
-       "titulo": "Vecinos de Malvas en Irapuato exigen seguridad y rehabilitación en acceso al Parque Industrial Apolo",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb1M3QlBWQUZkakpjakx6V2FWNk5YenplWFhXUXlTWjJCTWp0R25RSC00dzFZLS1xLVVtUjBJS09rcmtZVXdadnpIOVpBTUo4djY1djlvREVlUVdPN2VLcmxLMFlKZzUyeHBmU2dlcmFGOG02WGFPRG9tbVBpaENPYkJLb3FJSEdMU2x4c2JORUEzb3hUbWNLV3AwRzJISzdfRmdlc3VLUE1uQy13TFhydU14aXp1ejhJb3htRFVuYk90QzRzS09nWWE1XzNUdGtnZWxKcEdVT0lKa1dMLU4wWldkTXFfSzBNVlpZ?oc=5",
-       "fuente": "Periódico AM",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "furia": 0.528
-       },
-       "puntaje": 0.464
-      },
       {
        "titulo": "Exitosa Noticias. . 🔴🔵 #PatitasFelices🐶😺 | En el bloque Patitas Felices, el médico veterinario Rodrigo Rondón explicó cómo afectan las inundaciones a perros, gatos y animales de granja. Asimismo, brindó recomendaciones para cuidar a las mascotas frente a este tipo de situaciones. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRW05bEFpMkp1UjRmWm9VVnl2SUVZamxyZS0xYXZfNzhTVmt0MVFIWXJQRFVGVTBMcVMxVk1lZUkzMXR2ZFRMRWhCemxCX1Fia3B4cXBZS2ttYmFpdkpZSjNVSGZoTm9JSEFpaktHR09hajdSUXFGdkNnSTJqOFh6REpDeWNpVWZnY3l6VUtYMXRVWHpMbTNnVExxV185SDl2dnFTT3JLRWl1bjNjaVVKTVBBYTVRc3NXLTEyV3Npd2Vna01peUZDcnBENGpQS0pXM3ZEVURiOHE3WTM3QTFYZExFbkNFVXZNNENULQ?oc=5",
@@ -2140,7 +2507,7 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.01
+       "puntaje": 0.006
       }
      ]
     }
@@ -2153,78 +2520,89 @@
      "subtema": "Sin clasificar",
      "por_pais": {
       "MX": {
-       "items": 151,
-       "furia": 1,
-       "miedo": 1,
+       "items": 161,
+       "furia": 2,
+       "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 0.133,
-       "peso_miedo": 0.133,
+       "peso_furia": 0.994,
+       "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 263,
-       "furia": 1,
-       "miedo": 2,
-       "antipatia": 0,
-       "peso_furia": 0.153,
-       "peso_miedo": 0.285,
-       "peso_antipatia": 0.0
+       "items": 289,
+       "furia": 0,
+       "miedo": 22,
+       "antipatia": 8,
+       "peso_furia": 0.0,
+       "peso_miedo": 18.91,
+       "peso_antipatia": 5.771
       }
      },
      "intensidad_media": {
-      "miedo": 0.539,
-      "furia": 0.545
+      "furia": 0.704,
+      "antipatia": 0.837,
+      "miedo": 0.919
      },
      "emocion_dominante": "miedo",
      "titulares": [
       {
-       "titulo": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZDl3YVBWTkhjRnNlN0V1SjBKUWxvS2M0UW5ZeDB1SmpfakY5RzVleGgzLXRGOU15TFl5U0daaTJwQTh3YldaMDNMUVNESTJNV2luUVdLM3FSeEtUYkZycmpKaG00VnNWRm9lOHZmajJaWDhxMGROQUtycVA0NFhDZUVJX0RkZ1R3REZRc2MxMlViSUhqN0FBODhDcFNaa0pvUGxtOC1aeFByR0xXU0d4NGUxcHp6Z1U?oc=5",
-       "fuente": "NPR",
+       "titulo": "Hawaiian Electric warns 3,000 customers of overnight outage on Hawaii Island",
+       "url": null,
+       "fuente": "Hawaii News Now",
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.562
+        "miedo": 0.989
        }
       },
       {
-       "titulo": "Silicon Valley cities are racing to keep RVs from their streets — and neighbors fear fallout",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSzdOdDFtbGhrbnBGN2xUNjdRZzZ5SWJCREdxOWY2QS1WZUNEY2FEOEM1bnRkcGUxY09TQlVoN2x2Mm13Q0ZWRkFxZ2xXZ2Y3VTIzWVduR2tYbzJDYlltXzMxV1RLc0lvZVRkY1FXeUhkNUQ1cnI1VDBmUUVpdmM3ejBFbE5IcXBZeFBTLXZfNXhpSHM0ejVBR0tES1VscE83LTBHV2xB?oc=5",
-       "fuente": "San Francisco Chronicle",
+       "titulo": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
+       "url": null,
+       "fuente": "The Washington Post",
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.988
        }
       },
       {
-       "titulo": "Petróleo opera estable, ya que preocupación por excedente pesa más que riesgos en Ormuz",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXpuZkRHR1JjRXgzVVB5V0dyMFE3ak1TOWJjZUtMMF9xbzBmNkJBajViUVZoSmlQMVpMX3Ywbm1ybXFmWGZzRmJEbldaQjBpZVJqRHFkNGpmY19XdkkxT2hjSkdCc2U5QUh1SW5EOTcydXdXSHdIOWdINzd4cjRRWlkwbm52Zmp3X19QaUVNZGZhNm80WUFBeHhB0gGaAUFVX3lxTFBrSlQzc05YcDg2cTNWdzdIRUZtZjZRVkFUZ0VtOXZDa2YycGVIbkhGbnhsVzFIMnhaaC1XdndHRUtIV0xQS3ZaeFlHaHpwZG41UjBwQXU4NVhHN0VSS1FCTV9wQXJ5NldlMlBMQmVPcVhDUm8tX3o5SjBBRE1yTUJNaGxuZWVadHc4dHRWWVlDaFVWMHdlblUyUWc?oc=5",
-       "fuente": "MILENIO",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "miedo": 0.528
-       }
-      },
-      {
-       "titulo": "¡Ocho días a oscuras! Vecinos de Playas de Rosarito exigen respuesta por falta de luz",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYnJCS3IyZ1VJVGNhUElPaTVheEJrcFNKc3E4QzBlUlprOXdYYUhIZGtJX0RuTWtCc01YblZCa2RldVUwTW5HeE9fTmJIbTZpRGFkSWExd2c2ZlRMMHp3bElEMTJZb01fVE9lV1I1QWZncXpUTUdxQ3VfU0lfVmxBdENwY2tFR0xfSlFkakkxN18wTllEVS05S0t1MEw1YUdSLXJoUktrcUx3b1VDeDhEcGNOczFzMVpIQ3VFcldZLWZqQzRuWjZhaVd4Zm8?oc=5",
-       "fuente": "TV Azteca Baja California",
-       "pais": "MX",
+       "titulo": "Delaware County neighbors continue to have concerns about gasoline spill",
+       "url": null,
+       "fuente": "CBS News",
+       "pais": "US",
        "fecha": "2026-12-07",
        "emociones": {
-        "furia": 0.528
+        "miedo": 0.986
        }
       },
       {
-       "titulo": "El “nefasto juego del teléfono descompuesto” que desató el pánico en torno a la IA y el cifrado de información",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NV0JaWVRhSWtDUjlEaEl2aS1jSzlEbmpPZUw1UjFqeURzNTBtRk41VHA3WmFpU0t3alFjUXhUTFpMTkd6V2VINE1LbDZGUG9rcEJwa3YxNGlpSlNBdWgwak5qZmF2VEZiajk4NWZkbm5LZXlKVGplSWpiaVRMUQ?oc=5",
-       "fuente": "CNN en Español",
+       "titulo": "Homeowner Feels Threatened By Neighbor's Dangerous Behavior, But He's Not Sure How To Protect Himself",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRnVRbGJud2ttZUgxN0dzdVdLWVc1OEtLMHNweUc1Z2RVVHpUUkVWQ2VPMjhMWmI3d0FTMmpOZFpUcm5UUmpRajVCWU83UldlZ3JIMUtYMGZlUjgxX29ZZk9NVkhEbFhpbUJVeHVNWWphaGM1aS1TdHh1a2RrZEVhUXM5VDNzSFVpYjdtTU5heGk2eFFGR1doWEpzLWh0RGstS2hKMGw0dEZYWlc2cUMtVU9NeG9rbmNQenlqcm9yRFFHZHZnREI4ZVJOZTN3dw?oc=5",
+       "fuente": "TwistedSifter",
        "pais": "US",
-       "fecha": "2026-12-05",
+       "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.985
+       }
+      },
+      {
+       "titulo": "Thousands lose power as strong winds sweep through Southern Tier",
+       "url": null,
+       "fuente": "Press & Sun-Bulletin",
+       "pais": "US",
+       "fecha": "2026-12-07",
+       "emociones": {
+        "miedo": 0.984
+       }
+      },
+      {
+       "titulo": "Climate disasters could make it harder to slow global warming",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUHN2YzBRZnR3MzJlLS15OFU2ekt5U0V1N0s5SXd5aHRBUlRKdUUxdDRtbUdnNmI1ZzJvR01rWHEwVXZUS2twNnFqV2lpZmRvZjlUc2d2d2wzUHotMTc3b0J2UXcyVktsSENfcElaaWpUZk1ZZ3I0ZzZBYmt1T2IyNU1KTDFVaDZNZTR0UDdXZUpycE9fQnZ3?oc=5",
+       "fuente": "Earth.com",
+       "pais": "US",
+       "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.984
        }
       }
      ],
@@ -2236,16 +2614,7 @@
        "pais": "MX",
        "fecha": "2026-12-07",
        "emociones": {},
-       "puntaje": 0.443
-      },
-      {
-       "titulo": "Listas las fechas y horarios de la Gran Final del Apertura 2026 entre Chivas y Cruz Azul",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ285VzZncFQzTmFEWEZuMlM2RWctZ2ctUTdVNXRGcXlYVUpOaUc5WC1RenB4TEY0aXpHRGxDakRRQXd6NEdHekN4Z2U2aXU1YXZTb3hsMHhMSzVXcUhiTUZ4aEJFOEdNS3lMTzc1TFlxQ3FzejNZX2VDVFdRTmJ4ZE44SkpsbUNoZ0lQZXVfOWd5UEZoUXdKc3czY1ZZRjNTcElEMnpxYw?oc=5",
-       "fuente": "TUDN",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.445
       },
       {
        "titulo": "Un neuropsicólogo revela cómo evitar el envejecimiento cerebral con 5 ejercicios diarios: \"Bastan cinco minutos al día\"",
@@ -2254,42 +2623,51 @@
        "pais": "MX",
        "fecha": "2026-12-03",
        "emociones": {},
-       "puntaje": 0.443
+       "puntaje": 0.444
+      },
+      {
+       "titulo": "Listas las fechas y horarios de la Gran Final del Apertura 2026 entre Chivas y Cruz Azul",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ285VzZncFQzTmFEWEZuMlM2RWctZ2ctUTdVNXRGcXlYVUpOaUc5WC1RenB4TEY0aXpHRGxDakRRQXd6NEdHekN4Z2U2aXU1YXZTb3hsMHhMSzVXcUhiTUZ4aEJFOEdNS3lMTzc1TFlxQ3FzejNZX2VDVFdRTmJ4ZE44SkpsbUNoZ0lQZXVfOWd5UEZoUXdKc3czY1ZZRjNTcElEMnpxYw?oc=5",
+       "fuente": "TUDN",
+       "pais": "MX",
+       "fecha": "2026-12-07",
+       "emociones": {},
+       "puntaje": 0.444
       }
      ],
      "b_serviria": [
       {
-       "titulo": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZDl3YVBWTkhjRnNlN0V1SjBKUWxvS2M0UW5ZeDB1SmpfakY5RzVleGgzLXRGOU15TFl5U0daaTJwQTh3YldaMDNMUVNESTJNV2luUVdLM3FSeEtUYkZycmpKaG00VnNWRm9lOHZmajJaWDhxMGROQUtycVA0NFhDZUVJX0RkZ1R3REZRc2MxMlViSUhqN0FBODhDcFNaa0pvUGxtOC1aeFByR0xXU0d4NGUxcHp6Z1U?oc=5",
-       "fuente": "NPR",
+       "titulo": "Homeowner Feels Threatened By Neighbor's Dangerous Behavior, But He's Not Sure How To Protect Himself",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRnVRbGJud2ttZUgxN0dzdVdLWVc1OEtLMHNweUc1Z2RVVHpUUkVWQ2VPMjhMWmI3d0FTMmpOZFpUcm5UUmpRajVCWU83UldlZ3JIMUtYMGZlUjgxX29ZZk9NVkhEbFhpbUJVeHVNWWphaGM1aS1TdHh1a2RrZEVhUXM5VDNzSFVpYjdtTU5heGk2eFFGR1doWEpzLWh0RGstS2hKMGw0dEZYWlc2cUMtVU9NeG9rbmNQenlqcm9yRFFHZHZnREI4ZVJOZTN3dw?oc=5",
+       "fuente": "TwistedSifter",
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "furia": 0.562
+        "miedo": 0.985
        },
-       "puntaje": 0.508
+       "puntaje": 1.182
       },
       {
-       "titulo": "Silicon Valley cities are racing to keep RVs from their streets — and neighbors fear fallout",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSzdOdDFtbGhrbnBGN2xUNjdRZzZ5SWJCREdxOWY2QS1WZUNEY2FEOEM1bnRkcGUxY09TQlVoN2x2Mm13Q0ZWRkFxZ2xXZ2Y3VTIzWVduR2tYbzJDYlltXzMxV1RLc0lvZVRkY1FXeUhkNUQ1cnI1VDBmUUVpdmM3ejBFbE5IcXBZeFBTLXZfNXhpSHM0ejVBR0tES1VscE83LTBHV2xB?oc=5",
-       "fuente": "San Francisco Chronicle",
+       "titulo": "Climate disasters could make it harder to slow global warming",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUHN2YzBRZnR3MzJlLS15OFU2ekt5U0V1N0s5SXd5aHRBUlRKdUUxdDRtbUdnNmI1ZzJvR01rWHEwVXZUS2twNnFqV2lpZmRvZjlUc2d2d2wzUHotMTc3b0J2UXcyVktsSENfcElaaWpUZk1ZZ3I0ZzZBYmt1T2IyNU1KTDFVaDZNZTR0UDdXZUpycE9fQnZ3?oc=5",
+       "fuente": "Earth.com",
        "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.562
+        "miedo": 0.984
        },
-       "puntaje": 0.508
+       "puntaje": 1.18
       },
       {
-       "titulo": "Petróleo opera estable, ya que preocupación por excedente pesa más que riesgos en Ormuz",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXpuZkRHR1JjRXgzVVB5V0dyMFE3ak1TOWJjZUtMMF9xbzBmNkJBajViUVZoSmlQMVpMX3Ywbm1ybXFmWGZzRmJEbldaQjBpZVJqRHFkNGpmY19XdkkxT2hjSkdCc2U5QUh1SW5EOTcydXdXSHdIOWdINzd4cjRRWlkwbm52Zmp3X19QaUVNZGZhNm80WUFBeHhB0gGaAUFVX3lxTFBrSlQzc05YcDg2cTNWdzdIRUZtZjZRVkFUZ0VtOXZDa2YycGVIbkhGbnhsVzFIMnhaaC1XdndHRUtIV0xQS3ZaeFlHaHpwZG41UjBwQXU4NVhHN0VSS1FCTV9wQXJ5NldlMlBMQmVPcVhDUm8tX3o5SjBBRE1yTUJNaGxuZWVadHc4dHRWWVlDaFVWMHdlblUyUWc?oc=5",
-       "fuente": "MILENIO",
-       "pais": "MX",
+       "titulo": "More than 15,000 lose power in Clallam County as high winds sweep region",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1VKa01IN3FaX1BFcHJfVDczQUc4YUhSc0lGODRaQTctT1lEUWFnUXVzQkF3Y2lkcXZzMTUxdFBfU2s5d0pFR1VkVjJFVVI4MVlHQ29RcUNhUVpIbnZ6OXdIUlhhTlI5c1VnQlBsZ2htRnllNERocDZabElzdzNZcmFsMUN4VjVfS1Z2SHZB?oc=5",
+       "fuente": "MyNorthwest.com",
+       "pais": "US",
        "fecha": "2026-12-08",
        "emociones": {
-        "miedo": 0.528
+        "miedo": 0.977
        },
-       "puntaje": 0.464
+       "puntaje": 1.166
       }
      ]
     }
@@ -2335,7 +2713,7 @@
    "pais": "US",
    "items": 2,
    "furia": 0,
-   "miedo": 2,
+   "miedo": 0,
    "antipatia": 0,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
@@ -2344,7 +2722,7 @@
   {
    "fecha": "2026-12-06",
    "pais": "MX",
-   "items": 2,
+   "items": 3,
    "furia": 0,
    "miedo": 0,
    "antipatia": 0,
@@ -2366,9 +2744,9 @@
   {
    "fecha": "2026-12-07",
    "pais": "MX",
-   "items": 438,
-   "furia": 15,
-   "miedo": 7,
+   "items": 449,
+   "furia": 8,
+   "miedo": 3,
    "antipatia": 0,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
@@ -2377,10 +2755,10 @@
   {
    "fecha": "2026-12-07",
    "pais": "US",
-   "items": 485,
-   "furia": 0,
-   "miedo": 4,
-   "antipatia": 4,
+   "items": 500,
+   "furia": 2,
+   "miedo": 78,
+   "antipatia": 10,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
    "peso_antipatia": 0.0
@@ -2388,9 +2766,9 @@
   {
    "fecha": "2026-12-08",
    "pais": "MX",
-   "items": 495,
-   "furia": 2,
-   "miedo": 6,
+   "items": 534,
+   "furia": 6,
+   "miedo": 3,
    "antipatia": 0,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
@@ -2399,22 +2777,51 @@
   {
    "fecha": "2026-12-08",
    "pais": "US",
-   "items": 1063,
-   "furia": 4,
-   "miedo": 7,
-   "antipatia": 7,
+   "items": 1171,
+   "furia": 1,
+   "miedo": 98,
+   "antipatia": 32,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
    "peso_antipatia": 0.0
   }
  ],
  "objetivos": [],
+ "detectores": {
+  "lexico": {
+   "n": 2665,
+   "furia": 21,
+   "miedo": 26,
+   "antipatia": 11,
+   "alguna": 58
+  },
+  "pysentimiento": {
+   "n": 2665,
+   "furia": 17,
+   "miedo": 182,
+   "antipatia": 42,
+   "alguna": 241
+  }
+ },
+ "acuerdo_detectores": {
+  "detectores": [
+   "lexico",
+   "pysentimiento"
+  ],
+  "n": 2665,
+  "ambos": 12,
+  "solo_lexico": 46,
+  "solo_pysentimiento": 229,
+  "ninguno": 2378
+ },
+ "detector_principal": "pysentimiento",
  "corrida": {
-  "fecha": "2026-12-08T18:10:01+00:00",
-  "recolectados": 3070,
-  "nuevos": 83,
+  "fecha": "2026-12-08T18:32:40+00:00",
+  "detector": "pysentimiento",
+  "recolectados": 3068,
+  "nuevos": 174,
   "fuentes_ok": 39,
   "fuentes_error": 9
  },
- "nota": "Detector léxico de arranque (ES/EN). 'A serviría' usa un proxy léxico de contenido resolutivo, no un modelo de uplift. Foros: sólo agregados, sin texto ni usuarios."
+ "nota": "Detector principal: pysentimiento. 'A serviría' usa un proxy léxico de contenido resolutivo, no un modelo de uplift. Foros: sólo agregados, sin texto ni usuarios."
 }
