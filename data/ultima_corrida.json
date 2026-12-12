@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-11T06:13:09+00:00",
+ "fecha": "2026-12-12T06:12:03+00:00",
  "detector": "pysentimiento",
  "detectores": [
   "pysentimiento",
   "lexico"
  ],
- "recolectados": 4576,
- "nuevos": 3727,
- "con_emocion": 571,
+ "recolectados": 4438,
+ "nuevos": 3577,
+ "con_emocion": 596,
  "rellenados": 0,
  "fuentes_ok": 72,
  "fuentes_error": 0,
@@ -21,22 +21,22 @@
   {
    "fuente": "google-news MX-es · portada",
    "ok": true,
-   "items": 34
+   "items": 33
   },
   {
    "fuente": "google-news MX-es · falta de agua",
    "ok": true,
-   "items": 68
+   "items": 67
   },
   {
    "fuente": "google-news MX-es · apagón",
    "ok": true,
-   "items": 58
+   "items": 57
   },
   {
    "fuente": "google-news MX-es · inseguridad",
    "ok": true,
-   "items": 90
+   "items": 61
   },
   {
    "fuente": "google-news MX-es · precios",
@@ -56,7 +56,7 @@
   {
    "fuente": "google-news MX-es · deportaciones",
    "ok": true,
-   "items": 56
+   "items": 53
   },
   {
    "fuente": "google-news MX-es · corrupción",
@@ -76,12 +76,12 @@
   {
    "fuente": "google-news MX-es · vecinos protestan",
    "ok": true,
-   "items": 57
+   "items": 44
   },
   {
    "fuente": "google-news MX-es · rentas vivienda",
    "ok": true,
-   "items": 52
+   "items": 50
   },
   {
    "fuente": "google-news US-en · portada",
@@ -91,7 +91,7 @@
   {
    "fuente": "google-news US-en · water outage",
    "ok": true,
-   "items": 54
+   "items": 49
   },
   {
    "fuente": "google-news US-en · power outage",
@@ -151,22 +151,22 @@
   {
    "fuente": "google-news US-es · portada",
    "ok": true,
-   "items": 32
+   "items": 33
   },
   {
    "fuente": "google-news US-es · falta de agua",
    "ok": true,
-   "items": 66
+   "items": 70
   },
   {
    "fuente": "google-news US-es · apagón",
    "ok": true,
-   "items": 57
+   "items": 60
   },
   {
    "fuente": "google-news US-es · inseguridad",
    "ok": true,
-   "items": 95
+   "items": 59
   },
   {
    "fuente": "google-news US-es · precios",
@@ -186,7 +186,7 @@
   {
    "fuente": "google-news US-es · deportaciones",
    "ok": true,
-   "items": 57
+   "items": 53
   },
   {
    "fuente": "google-news US-es · corrupción",
@@ -206,12 +206,12 @@
   {
    "fuente": "google-news US-es · vecinos protestan",
    "ok": true,
-   "items": 58
+   "items": 44
   },
   {
    "fuente": "google-news US-es · rentas vivienda",
    "ok": true,
-   "items": 51
+   "items": 50
   },
   {
    "fuente": "bluesky MX-es · agua CDMX",
@@ -236,7 +236,7 @@
   {
    "fuente": "bluesky MX-es · precios México",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "fuente": "bluesky MX-es · metro CDMX",
@@ -251,22 +251,22 @@
   {
    "fuente": "bluesky MX-es · corrupción México",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "fuente": "bluesky MX-es · hospital México",
    "ok": true,
-   "items": 0
+   "items": 1
   },
   {
    "fuente": "bluesky MX-es · inundaciones México",
    "ok": true,
-   "items": 0
+   "items": 1
   },
   {
    "fuente": "bluesky MX-es · vecinos CDMX",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "fuente": "bluesky MX-es · renta CDMX",
@@ -276,7 +276,7 @@
   {
    "fuente": "bluesky US-en · water outage",
    "ok": true,
-   "items": 13
+   "items": 4
   },
   {
    "fuente": "bluesky US-en · power outage",
@@ -286,12 +286,12 @@
   {
    "fuente": "bluesky US-en · crime",
    "ok": true,
-   "items": 99
+   "items": 96
   },
   {
    "fuente": "bluesky US-en · grocery prices",
    "ok": true,
-   "items": 62
+   "items": 54
   },
   {
    "fuente": "bluesky US-en · public transit",
@@ -301,7 +301,7 @@
   {
    "fuente": "bluesky US-en · immigration",
    "ok": true,
-   "items": 95
+   "items": 99
   },
   {
    "fuente": "bluesky US-en · deportation",
@@ -311,42 +311,42 @@
   {
    "fuente": "bluesky US-en · corruption",
    "ok": true,
-   "items": 93
+   "items": 92
   },
   {
    "fuente": "bluesky US-en · hospital",
    "ok": true,
-   "items": 98
+   "items": 95
   },
   {
    "fuente": "bluesky US-en · flooding",
    "ok": true,
-   "items": 98
+   "items": 95
   },
   {
    "fuente": "bluesky US-en · neighbors",
    "ok": true,
-   "items": 95
+   "items": 99
   },
   {
    "fuente": "bluesky US-en · rent",
    "ok": true,
-   "items": 99
+   "items": 94
   },
   {
    "fuente": "mastodon MX · #mexico",
    "ok": true,
-   "items": 29
+   "items": 25
   },
   {
    "fuente": "mastodon MX · #cdmx",
    "ok": true,
-   "items": 29
+   "items": 21
   },
   {
    "fuente": "mastodon MX · #monterrey",
    "ok": true,
-   "items": 31
+   "items": 30
   },
   {
    "fuente": "mastodon MX · #guadalajara",
@@ -356,22 +356,22 @@
   {
    "fuente": "mastodon US · #usnews",
    "ok": true,
-   "items": 36
+   "items": 38
   },
   {
    "fuente": "mastodon US · #uspol",
    "ok": true,
-   "items": 40
+   "items": 38
   },
   {
    "fuente": "mastodon US · #losangeles",
    "ok": true,
-   "items": 33
+   "items": 34
   },
   {
    "fuente": "mastodon US · #chicago",
    "ok": true,
-   "items": 39
+   "items": 40
   },
   {
    "fuente": "mastodon US · #nyc",
