@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T06:09:09+00:00",
+ "generado": "2026-12-16T21:26:31+00:00",
  "ventana_dias": 30,
  "emociones": [
   "furia",
@@ -7,20 +7,20 @@
   "antipatia"
  ],
  "totales": {
-  "items": 29243,
-  "con_emocion": 5019,
-  "registros": 5114,
+  "items": 32560,
+  "con_emocion": 5571,
+  "registros": 5680,
   "por_pais": {
-   "MX": 8185,
-   "US": 21058
+   "MX": 9057,
+   "US": 23503
   },
   "por_tipo": {
-   "noticia": 19305,
-   "foro": 9938
+   "noticia": 21446,
+   "foro": 11114
   },
   "por_idioma": {
-   "es": 10539,
-   "en": 18704
+   "es": 11724,
+   "en": 20836
   }
  },
  "temas": [
@@ -31,28 +31,28 @@
      "subtema": "Agua",
      "por_pais": {
       "MX": {
-       "items": 421,
-       "furia": 7,
+       "items": 466,
+       "furia": 8,
        "miedo": 3,
        "antipatia": 0,
-       "peso_furia": 4.305,
+       "peso_furia": 4.768,
        "peso_miedo": 1.336,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 434,
+       "items": 484,
        "furia": 1,
-       "miedo": 192,
-       "antipatia": 6,
+       "miedo": 215,
+       "antipatia": 7,
        "peso_furia": 0.96,
-       "peso_miedo": 159.647,
-       "peso_antipatia": 3.996
+       "peso_miedo": 176.599,
+       "peso_antipatia": 4.887
       }
      },
      "intensidad_media": {
-      "miedo": 0.901,
-      "antipatia": 0.793,
-      "furia": 0.8
+      "miedo": 0.895,
+      "antipatia": 0.815,
+      "furia": 0.787
      },
      "emocion_dominante": "miedo",
      "titulares": [
@@ -87,6 +87,16 @@
        }
       },
       {
+       "titulo": "Koppal: Tungabhadra Reservoir water level drops sharply; drinking water shortage feared",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN3RYUGotTUhKUGhCNUl3NklnRlkyaWxubFNVdlJJS0IzX3NWNWRzUENKbmJickZ4VHJHVS05aWZIUnUxR1piWlpnTi1ONk5BajBHOG84MEo3Ui1RTk00alBvUXFlSkg2VXNEdk10NFF2V1hUbXRMVmpzZTh5MzdGUmZpNElpU09jMGZXRjZOblphc1NJS3ZYaEY4SXZNXzczTmlLMnJjVnltZkMz?oc=5",
+       "fuente": "Hospet.online",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "miedo": 0.989
+       }
+      },
+      {
        "titulo": "HMU Issues Precautionary Boil Water Advisory After Main Break",
        "url": null,
        "fuente": "KSOM",
@@ -102,16 +112,6 @@
        "fuente": "Udayavani",
        "pais": "US",
        "fecha": "2026-12-09",
-       "emociones": {
-        "miedo": 0.988
-       }
-      },
-      {
-       "titulo": "Nairobi to face water shortage by April 2027 if rainfall remains low",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHZicFpBZ2tlakltbnZpM2l3bURNeS1IdjJHVGdGUVRCdk0weXlxWjBHNU1JenZodXdwNlB6dGdQR0c1THBIOVlrRU9JQTZaWmlmcUh1cDE1a09nMGo5MnJQRDNOLXVfbGtMNjBnaWlveWxhTGxJVWFLSHd5OVJVWF91ZlVtbXN0TXRmRVRUenFWOVJOU1I1aQ?oc=5",
-       "fuente": "TheCable",
-       "pais": "US",
-       "fecha": "2026-12-10",
        "emociones": {
         "miedo": 0.988
        }
@@ -137,11 +137,11 @@
        "puntaje": 0.444
       },
       {
-       "titulo": "Mapa colaborativo revela dónde faltan luz, agua e internet tras temporal en Asunción y Central",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWkRiZWxBVE5iVmlDdWRmVC1LR29RTVZNVmFuY0hWQkNBak1NY1dDaEF3UnMzbVZ4aWQ5RDR6OVNzT0FibjB2RnBWZkpIVUtpYlFudmktb1ZFdmJicmo2UWhhZlZWZjFqQmRJdjBQZzU3QXpqWFpKYnBGUDVLdkVaN3h3bkt3Rkpvamx6bWpDaFp3VUVheW54RlV5WU9DT21JclcxZk40QzVSWW1mX1NSUUVra0g4NTlyX20xN9IBygFBVV95cUxQNnVPYmJRTHlvcWU4clpEZTRzNUxuMTJwZkZWNWVCWms3NzdlY2ZzRWRKX2lIYXF2cFNnRGdvYlBDcERQdzVpaFd3RHplODNsRS1KcTB1cEJHWnBwSUoxdWdpT01VdUNvR3ZkSzBRd0x6Y2NoZHF2T2w5OVhQcjdYWUgtQnBsZHpwSm9xN2VfdFdjakNCZUQyQ0tmd0FrM2hXS1lSemVVRENvOVpZdEQ5SXFuY1loX3Fib1NjUWtRT2t1bVI5bGppaWpB?oc=5",
-       "fuente": "Última Hora",
+       "titulo": "Corte de agua para este 17 de diciembre por más de 15 horas: conoce los horarios y zonas afectadas, según Sedapal",
+       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUXNRdlFYNTVRVXc5UU52Qzh1M2ZyR09YbUg1a1hBTDI3Rk9PS1BYUnppaVRLQUdkQjFFYVlWamh2S0oxMFU0dldISGRWa3hmV0VtSlRQYVZxNXpRdkkzUHhLTTVjQzVzeHl1dDd1RVY3a1I5SkttLUhhS3ZlSW02UzZGejdOdGtvYlNGRW1LQ2dlOXZFX0xlQ3prc21rR0pkWkVvd3lXYzFHSFd0VmtwVlBFb240MDZseWVnZ2oxMXBWb2dlYnQ4Nzl0TFQ2d0pvODFLTHBPNzZBY3VZUVJUbklYdjlJVm9TWkxsTzNHdm9YLVl1czlhQ1lpWdIBgAJBVV95cUxPTlVpeWc5ZnpMY21NMTdzUTY0ZERIdnR0ZWVUMWtyZUp3aHVNQ0pwTmZFSGhFTkxYaXQ3R1hBU3AzSkpHOFQ2VXFCZnFYeXI3WXl5d1pOb2JHdW5oYjhtb0RJS0ZJakNJd2VGUnJRQk1KTVJ4c3ZtRzhPd0ptNF9MeVI2VGV3YnhvRzNUc3hOYTRTTmtFeXItNURiSWRFRVF6R2lWUEFRNF9NQnFUN0ZLVmt0QkNQY1M5cUlSRDVHamxCck96OGFJbUp2UGl3LVFMcmc2V0tqRWxxM2pCc2N4RFB1S21saFljWUNYQUFuTkRCQnY3NGF2LWRFRjREOHVo?oc=5",
+       "fuente": "La República",
        "pais": "MX",
-       "fecha": "2026-12-13",
+       "fecha": "2026-12-16",
        "emociones": {},
        "puntaje": 0.444
       }
@@ -186,7 +186,7 @@
      "subtema": "Electricidad",
      "por_pais": {
       "MX": {
-       "items": 265,
+       "items": 292,
        "furia": 3,
        "miedo": 1,
        "antipatia": 1,
@@ -195,19 +195,19 @@
        "peso_antipatia": 0.691
       },
       "US": {
-       "items": 722,
-       "furia": 2,
-       "miedo": 379,
-       "antipatia": 8,
-       "peso_furia": 1.718,
-       "peso_miedo": 313.727,
-       "peso_antipatia": 4.572
+       "items": 790,
+       "furia": 3,
+       "miedo": 418,
+       "antipatia": 10,
+       "peso_furia": 2.264,
+       "peso_miedo": 345.973,
+       "peso_antipatia": 6.177
       }
      },
      "intensidad_media": {
-      "furia": 0.787,
+      "furia": 0.779,
       "miedo": 0.901,
-      "antipatia": 0.722
+      "antipatia": 0.753
      },
      "emocion_dominante": "miedo",
      "titulares": [
@@ -394,27 +394,27 @@
      "subtema": "Basura y limpieza",
      "por_pais": {
       "MX": {
-       "items": 7,
-       "furia": 0,
+       "items": 8,
+       "furia": 1,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 0.0,
+       "peso_furia": 0.281,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 16,
-       "furia": 1,
+       "items": 18,
+       "furia": 2,
        "miedo": 0,
-       "antipatia": 3,
-       "peso_furia": 0.85,
+       "antipatia": 4,
+       "peso_furia": 1.776,
        "peso_miedo": 0.0,
-       "peso_antipatia": 2.568
+       "peso_antipatia": 3.507
       }
      },
      "intensidad_media": {
-      "antipatia": 0.922,
-      "furia": 0.922
+      "antipatia": 0.933,
+      "furia": 0.805
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -426,6 +426,16 @@
        "fecha": "2026-12-11",
        "emociones": {
         "furia": 0.922
+       }
+      },
+      {
+       "titulo": "¡Basura, muebles abandonados y agua estancada! Así luce un arroyo en Tonalá",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSUtlS29nS3N0U3ozLXBuRFlXRldPZkM2NG5mWjlZeDZGVVRiX0l6VkVDU04yUjg4X0ktOFcxZG5TaDV2UkdUU3pmZVk3UDVsekhQT011NXNIYkZONkcxVVBFRDJuUDl0VlFLZmpXQUhkS3JGT085NmpuNkFobWJocjl5Q1FnZXRta29EemdUd2NZMUstUUtrVTZVZzJmd0RWZEU2ZU55c2t5a3FILVdZNGE4UktjMEJmeTN4ZHRzQkVwM0RMRVBobzAxcmxjQmM?oc=5",
+       "fuente": "TV Azteca Jalisco",
+       "pais": "MX",
+       "fecha": "2026-12-15",
+       "emociones": {
+        "furia": 0.53
        }
       }
      ],
@@ -451,6 +461,17 @@
         "furia": 0.922
        },
        "puntaje": 1.065
+      },
+      {
+       "titulo": "¡Basura, muebles abandonados y agua estancada! Así luce un arroyo en Tonalá",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSUtlS29nS3N0U3ozLXBuRFlXRldPZkM2NG5mWjlZeDZGVVRiX0l6VkVDU04yUjg4X0ktOFcxZG5TaDV2UkdUU3pmZVk3UDVsekhQT011NXNIYkZONkcxVVBFRDJuUDl0VlFLZmpXQUhkS3JGT085NmpuNkFobWJocjl5Q1FnZXRta29EemdUd2NZMUstUUtrVTZVZzJmd0RWZEU2ZU55c2t5a3FILVdZNGE4UktjMEJmeTN4ZHRzQkVwM0RMRVBobzAxcmxjQmM?oc=5",
+       "fuente": "TV Azteca Jalisco",
+       "pais": "MX",
+       "fecha": "2026-12-15",
+       "emociones": {
+        "furia": 0.53
+       },
+       "puntaje": 0.467
       },
       {
        "titulo": "Tierra Estella estrena un punto limpio móvil para facilitar el reciclaje a sus vecinos: horarios y residuos que se admiten",
@@ -502,28 +523,28 @@
      "subtema": "Robos y delitos",
      "por_pais": {
       "MX": {
-       "items": 423,
-       "furia": 9,
-       "miedo": 9,
+       "items": 470,
+       "furia": 12,
+       "miedo": 11,
        "antipatia": 0,
-       "peso_furia": 4.274,
-       "peso_miedo": 4.202,
+       "peso_furia": 5.599,
+       "peso_miedo": 5.158,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 945,
-       "furia": 21,
+       "items": 1060,
+       "furia": 29,
        "miedo": 20,
-       "antipatia": 290,
-       "peso_furia": 16.555,
+       "antipatia": 333,
+       "peso_furia": 23.283,
        "peso_miedo": 15.487,
-       "peso_antipatia": 226.686
+       "peso_antipatia": 261.706
       }
      },
      "intensidad_media": {
-      "furia": 0.818,
-      "miedo": 0.804,
-      "antipatia": 0.872
+      "furia": 0.825,
+      "miedo": 0.795,
+      "antipatia": 0.874
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -657,7 +678,7 @@
      "subtema": "Violencia",
      "por_pais": {
       "MX": {
-       "items": 59,
+       "items": 63,
        "furia": 1,
        "miedo": 1,
        "antipatia": 0,
@@ -666,18 +687,18 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 165,
+       "items": 181,
        "furia": 8,
        "miedo": 8,
-       "antipatia": 26,
+       "antipatia": 30,
        "peso_furia": 6.374,
        "peso_miedo": 5.669,
-       "peso_antipatia": 19.906
+       "peso_antipatia": 22.554
       }
      },
      "intensidad_media": {
       "miedo": 0.82,
-      "antipatia": 0.864,
+      "antipatia": 0.855,
       "furia": 0.865
      },
      "emocion_dominante": "antipatia",
@@ -713,6 +734,16 @@
        }
       },
       {
+       "titulo": "Baltimore homicides: View map, records of killings since 2007",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84cTZFX0lRU1NCQkVxcGlEUm15WXNIZG4ydHJMdk5mVHYyemgxdWVkaFpTZkZTSWdOU2JTWjJRZ19wakQ1OFRzYjBCS2VZX2haelRVRnI2RFphRWFnNDhsdVQ0ZGZKMDlSME9EUkk4UWJzS21EamdPTDZOVFBwdw?oc=5",
+       "fuente": "Baltimore Sun",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "antipatia": 0.925
+       }
+      },
+      {
        "titulo": "Police report declines in homicides, shootings and robberies in Indianapolis",
        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX1d5VXNrMnZWZ0t2NGxDcFZZdUxLbzR1cEZUaHpOQnA1eFozVVBxbV96anNMbFZqXy14UUV6ZTdHbC1kOEtGMHN0dWZNVExzcGdIZ29mTmNvekZhaEZOc1MtN3VYSWxnX3dRU2VzX1pBc21GMllWMnQxcW9fdFlYSkljenJJcEZRdzhhRU80VzdQVHhqakVkLUFHOUJQS3VkTXl1blI5aGEtUEpZT1g1eWVLd0xUSkdtcGpYSmNPaDJ6NXBURFJtYS1lY3dVN0FmOExhd1pzVXZDc0xTbklhZ0Z3?oc=5",
        "fuente": "WTHR",
@@ -730,16 +761,6 @@
        "fecha": "2026-12-11",
        "emociones": {
         "miedo": 0.838
-       }
-      },
-      {
-       "titulo": "Drones, asesinatos, heridos y miedo paralizan actividades en zonas de Guadalupe y Calvo",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMUdFbHIwN0xvcGJTc1dOeFcwMUlpcXpzNjdrLXRvQ2FqYURONlZERy1rWlRmN095ZlRVVDZnQ0Z4WlAxMFdsZDc5MlR2d0ZoYUhiYm10REhLOHY2YmFmUGxyMmRHODZBaWpCUWVwY3gzM3A1Y1BCRk1UMmVqY3VQM1ZSTkhVQnFwVXRzZlVQNDg5LTVTeHB6NnpVclp6azRiOFNFVmRrcC1aRGJaWVBUZ19uWHNQM0pfVnRTalBJNWU?oc=5",
-       "fuente": "Revista Espejo",
-       "pais": "MX",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "miedo": 0.792
        }
       }
      ],
@@ -778,15 +799,15 @@
        "puntaje": 1.166
       },
       {
-       "titulo": "Police report declines in homicides, shootings and robberies in Indianapolis",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX1d5VXNrMnZWZ0t2NGxDcFZZdUxLbzR1cEZUaHpOQnA1eFozVVBxbV96anNMbFZqXy14UUV6ZTdHbC1kOEtGMHN0dWZNVExzcGdIZ29mTmNvekZhaEZOc1MtN3VYSWxnX3dRU2VzX1pBc21GMllWMnQxcW9fdFlYSkljenJJcEZRdzhhRU80VzdQVHhqakVkLUFHOUJQS3VkTXl1blI5aGEtUEpZT1g1eWVLd0xUSkdtcGpYSmNPaDJ6NXBURFJtYS1lY3dVN0FmOExhd1pzVXZDc0xTbklhZ0Z3?oc=5",
-       "fuente": "WTHR",
+       "titulo": "Baltimore homicides: View map, records of killings since 2007",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84cTZFX0lRU1NCQkVxcGlEUm15WXNIZG4ydHJMdk5mVHYyemgxdWVkaFpTZkZTSWdOU2JTWjJRZ19wakQ1OFRzYjBCS2VZX2haelRVRnI2RFphRWFnNDhsdVQ0ZGZKMDlSME9EUkk4UWJzS21EamdPTDZOVFBwdw?oc=5",
+       "fuente": "Baltimore Sun",
        "pais": "US",
-       "fecha": "2026-12-14",
+       "fecha": "2026-12-16",
        "emociones": {
-        "antipatia": 0.921
+        "antipatia": 0.925
        },
-       "puntaje": 1.063
+       "puntaje": 1.071
       }
      ]
     },
@@ -794,7 +815,7 @@
      "subtema": "Desaparecidos",
      "por_pais": {
       "MX": {
-       "items": 7,
+       "items": 9,
        "furia": 1,
        "miedo": 0,
        "antipatia": 0,
@@ -862,28 +883,28 @@
      "subtema": "Policía y justicia",
      "por_pais": {
       "MX": {
-       "items": 114,
-       "furia": 3,
+       "items": 124,
+       "furia": 4,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 1.539,
+       "peso_furia": 1.861,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 469,
-       "furia": 8,
-       "miedo": 22,
-       "antipatia": 64,
-       "peso_furia": 5.751,
-       "peso_miedo": 18.554,
-       "peso_antipatia": 46.195
+       "items": 519,
+       "furia": 9,
+       "miedo": 23,
+       "antipatia": 73,
+       "peso_furia": 6.707,
+       "peso_miedo": 19.497,
+       "peso_antipatia": 53.138
       }
      },
      "intensidad_media": {
-      "furia": 0.803,
-      "miedo": 0.915,
-      "antipatia": 0.837
+      "furia": 0.798,
+      "miedo": 0.917,
+      "antipatia": 0.839
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -928,6 +949,16 @@
        }
       },
       {
+       "titulo": "Water crisis reaches police headquarters",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOanRIM1ZlbTZ4b1k2dGRhb0c0WU1hcTh5TThBdW5hMk1TTjZIZU51QnhhVVl4V3RCbE1XZ3JYeTFqdzNtNWU2clVVdDdPS1NBTXNJajBickFUNENDSndqdkM2aDVhWVg1NzEwYVA0VkpRNGFMS0FUTjBGcm05YV9wQW5uMndESWVXQ2Y1NA?oc=5",
+       "fuente": "Mumbai Mirror",
+       "pais": "US",
+       "fecha": "2026-12-15",
+       "emociones": {
+        "miedo": 0.971
+       }
+      },
+      {
        "titulo": "Virginia State Police warn of cryptocurrency scam calls from fake detectives",
        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeE4zdmZpcUc1LTlxUWd2b0lqYktxY3dpc2plTGFsdTJDcnh0MG1mNXptc3VxVm9TWFdrN2NRMnBqblBGQ3lobVhDSnFKeTVkOGJFalR2V3BQWVV0TDZpcXJDN2F5NlE0UUE0Q2RvUkJ0cTBVSUhocWN2MFFZZ0xVVGpfUllCdGx6d0VPbUQ2TmNIbHctRjBVZW1wMUV5UTFwYVNiMEdhcF93UHZzcjYtdGFqcHAwLURPRnQ4OEhBVlM?oc=5",
        "fuente": "Rappahannock News",
@@ -936,19 +967,18 @@
        "emociones": {
         "miedo": 0.957
        }
-      },
-      {
-       "titulo": "Henry County sheriff warning of scammers posing as Internet Crime Affairs agents",
-       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdC14dkhmZEQxUUU5YlRVNENFaHJOUGMwXzdpSmhaTEo2Qk9ZVUxJWmF6RVJzaVN3S3R6WXZueGQ0dTZsam41VXZEYTJJMEpwRm56Q3JXMkh4SDVtZ3pfZ1plMEpOMmtHV21zb2xEUUdnU3V4VEs5d09xU2V6OHI2bmFGSVdVZjA5RjF1aTZzOGlSVlR0M0pSVmhsV1ZDbTk1YVBjWi1lTzdqTDZoNnhCTXA0RHpJZVVFSkxlbXV0VTZVV2pqWFVpVV8yUzZTeDVPMnNLZjRyT1JyMy05elFnRzFJaWkyYkQ0NnRTQkd2bGE?oc=5",
-       "fuente": "WQAD",
-       "pais": "US",
-       "fecha": "2026-12-10",
-       "emociones": {
-        "miedo": 0.947
-       }
       }
      ],
      "a_serviria": [
+      {
+       "titulo": "Investigators with the Atlanta Police Department’s Auto Crimes Enforcement (A.C.E.) Unit are seeking the public’s assistance in locating wanted suspect Juan Castro-Nieto. Preliminary Information: On January 1, 2026, at approximately 5:45 a.m., officers assigned to the A.C.E. Unit responded to 70 Centennial Olympic Park Dr. NW regarding reports of street racing at the location. Officers made multiple arrests at the scene. Through further investigation, detectives identified Juan Castro-Nieto as the organizer of the street racing event. Investigators are currently seeking his whereabouts and encourage anyone with information on his location to submit a tip to Crime Stoppers. Persons do not have to give their name or any identifying information to be eligible for the reward of up to $5,000 for the arrest and indictment of the suspect. Tips can be submitted anonymously in the following ways: Call the CSGA tip line at 404-577-8477 Visit www.stopcrimeatl.org Use the P3 Tips app Text C",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU0g4aXNKUHFlM0diakJSY3pMWGg1M2hsVEFidGF5bFJIcUpiTXNBZVotVmpWTGU5aUxicGxMcWFmbEJFUkhBWmlvRFFVTGZMTlZDNTNkazE1VzhMN1laWWRoQTZoWlRJeVhlWjFla21qNk9PamdLb0NrVHN1bDNYRml0Q3pIN3F6MTNxLURIQ29OYmFuYVV4X2lEcTRQdGQyX3VPQlJ4THlibS1PeVpBOXA5NFJIa29JY1B1LUZKbVdKSllYRUpvSHZ3VTJJVHZYUktBLUpZTmtabGJfelY0?oc=5",
+       "fuente": "Facebook",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {},
+       "puntaje": 0.56
+      },
       {
        "titulo": "Supreme Court grapples over how to resolve Ohio zoning case involving Orthodox Jewish prayer group",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSXZCVWoxZG0ySFZRN2ttZjdDWnlDd2dOR2ttSHk0OWlJcGhIUFhMWTRWNWlsV2VydjQ3Wl9xV2YtSHdJYU9CYUY0VE9oN1Etb3RtRkQzU0NyMlg0bmttUHN4ejhWQW9Ybll4QV9OX0ZyR215MTJyb0VtY25LZ053d2pGM3NsMXh6X3JkM2lWc3Y1OTRiQldjZVQ3anU?oc=5",
@@ -966,15 +996,6 @@
        "fecha": "2026-12-13",
        "emociones": {},
        "puntaje": 0.44
-      },
-      {
-       "titulo": "San Diego police offer holiday crime-prevention tips",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3lnQ1ZfazRXZi1UODBNMlRMOE1IbzlsbF9hd1p6R01xeno5LWg0UVQ3aXpDTGhUd1Vpak0xaDAzWXZpUmtOUGZ6TEtfVndVNzRZV3J5M3Z2SVV1RXcyOXE2a200TlRrWU9BeU1rNHpUMW5YV2FrcGpTUlJIVjhXbHRESWkwQ3JBWTlKWFdYY3QzV2pUV08xTktGRURsdHFodmpuX9IBrAFBVV95cUxPVmZRQmZCR29tMGpZR0lDN1B0SFRRM25Jbm9kZjM2NW9UTl96ejlWM1dzT1JEMW51RkttZ0RZNFY1em1HT2tqbEZyRkxqZk00YVpYVnJrVW5laG8xdTQxRE5GZnNBaWFveXZDREJVMlY5LS12UWVWSTlCclRrU19hOTQ5SlM2dll5eS01eWRoVzI4cEFmSEJBUC1xazF2d0xNMUFNeUhPYjlIVTZw?oc=5",
-       "fuente": "NBC 7 San Diego",
-       "pais": "US",
-       "fecha": "2026-12-11",
-       "emociones": {},
-       "puntaje": 0.432
       }
      ],
      "b_serviria": [
@@ -1022,7 +1043,7 @@
      "subtema": "Hospitales y medicinas",
      "por_pais": {
       "MX": {
-       "items": 702,
+       "items": 779,
        "furia": 3,
        "miedo": 0,
        "antipatia": 3,
@@ -1031,19 +1052,19 @@
        "peso_antipatia": 1.51
       },
       "US": {
-       "items": 1535,
-       "furia": 12,
-       "miedo": 51,
-       "antipatia": 86,
-       "peso_furia": 8.068,
-       "peso_miedo": 40.187,
-       "peso_antipatia": 66.683
+       "items": 1716,
+       "furia": 14,
+       "miedo": 54,
+       "antipatia": 97,
+       "peso_furia": 8.752,
+       "peso_miedo": 42.978,
+       "peso_antipatia": 74.193
       }
      },
      "intensidad_media": {
-      "antipatia": 0.856,
-      "miedo": 0.877,
-      "furia": 0.784
+      "antipatia": 0.852,
+      "miedo": 0.881,
+      "furia": 0.76
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -1078,6 +1099,16 @@
        }
       },
       {
+       "titulo": "Federal Medicaid rules threaten 30 central Illinois rural hospitals; 300,000 people statewide could lose coverage in July",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN0JPRV8yaDd3YkVmNmpzdkRwZWVrYkpValpKdWRtbEZmOWMyNFgwOUVCZzhPMGxveGg4SGZxeWlEdDFkM1pNMDMxMVhOc1pfR1p4dmQzekxhVWwtQ24wTmUyYVZDVFhvQ1o2MnhFaGNEODJySEo4QmdGb21iSzJ1Q25Nam9sUkgzTXRuMVgzS2VheU53dTBDUGN1VFJsTk9KTjFRdWJaYXp5Rlp6amNCczRjbVNFZHZRdjdjWTdEY3A1VVZXNWJNQW9VRm9QZTU0SzY0UnlMWVJmUTdYRzlUZUp4TlFDNzBPUWs0d1NR?oc=5",
+       "fuente": "CU-CitizenAccess.org",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "miedo": 0.985
+       }
+      },
+      {
        "titulo": "After a Tenor Health hospital shut its doors in Western Pennsylvania, local leaders worry about a repeat in NEPA",
        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQN3dKeFVkMVZaMk5mbmxnZm53UkltdlYtX1d1Z29lZThfb2xUV2VmVzAzNEo2b2Nha3pPYkk5dXhBa05XQVlCTnZFb1dmdlJPUG5uZ2FaV3ZtWWFyWDdmc004X1RWMXhpaXg3YVkxaFpQYzVNS0I2Si02akdBLXBpSl9BVnpLa0RSVEJWZXpfSUdLSzJvTnRNN1hnZ29BU1J1eWs2cHNPRXJzSzR1TXpnUFdySWw1VGhJekI3YnVnYm1XNUZqSkdOOVdBdTB2RzBPbmhQRlp6Qy0zeGx5NWVLcUl5Z081bVBwSlRwTGNUZTZPbjdJTzV5WVJLMGJ3RDFGSUk5a0hCZ3h6ZndCb2wtLXlmVUotNk5qRk5WdkQxdHNEbU9u?oc=5",
        "fuente": "WNEP",
@@ -1095,16 +1126,6 @@
        "fecha": "2026-12-08",
        "emociones": {
         "miedo": 0.964
-       }
-      },
-      {
-       "titulo": "He Eats Undercooked Bear at Hunting Camp at 66 and Spends 24 Days in the Hospital on a $300,000 Bill. Medicare Covers the Hospital for One Flat Fee, Then the Doctors’ Bills Start Arriving",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXdkYlRNMTctUEI0Q193LXRnV2p4aEdaS3I1YXNZS2d3TVRsNE4tamc4Ny1oWkt5S0ttaVd3SEpFV29CbGlMRTVyaElMNHZSOHRHUVJVOEVXUFhHTkN3b3RWOWIwX19uMjlJM2h5bXdjLWtWa3FDTGw5T3RzNzlSaW03UXpQb0g1d2FzY0R0ckQ3dDNvZGE2am1MVQ?oc=5",
-       "fuente": "Yahoo Finance",
-       "pais": "US",
-       "fecha": "2026-12-13",
-       "emociones": {
-        "antipatia": 0.956
        }
       }
      ],
@@ -1161,15 +1182,15 @@
        "puntaje": 1.183
       },
       {
-       "titulo": "After a Tenor Health hospital shut its doors in Western Pennsylvania, local leaders worry about a repeat in NEPA",
-       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQN3dKeFVkMVZaMk5mbmxnZm53UkltdlYtX1d1Z29lZThfb2xUV2VmVzAzNEo2b2Nha3pPYkk5dXhBa05XQVlCTnZFb1dmdlJPUG5uZ2FaV3ZtWWFyWDdmc004X1RWMXhpaXg3YVkxaFpQYzVNS0I2Si02akdBLXBpSl9BVnpLa0RSVEJWZXpfSUdLSzJvTnRNN1hnZ29BU1J1eWs2cHNPRXJzSzR1TXpnUFdySWw1VGhJekI3YnVnYm1XNUZqSkdOOVdBdTB2RzBPbmhQRlp6Qy0zeGx5NWVLcUl5Z081bVBwSlRwTGNUZTZPbjdJTzV5WVJLMGJ3RDFGSUk5a0hCZ3h6ZndCb2wtLXlmVUotNk5qRk5WdkQxdHNEbU9u?oc=5",
-       "fuente": "WNEP",
+       "titulo": "Federal Medicaid rules threaten 30 central Illinois rural hospitals; 300,000 people statewide could lose coverage in July",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN0JPRV8yaDd3YkVmNmpzdkRwZWVrYkpValpKdWRtbEZmOWMyNFgwOUVCZzhPMGxveGg4SGZxeWlEdDFkM1pNMDMxMVhOc1pfR1p4dmQzekxhVWwtQ24wTmUyYVZDVFhvQ1o2MnhFaGNEODJySEo4QmdGb21iSzJ1Q25Nam9sUkgzTXRuMVgzS2VheU53dTBDUGN1VFJsTk9KTjFRdWJaYXp5Rlp6amNCczRjbVNFZHZRdjdjWTdEY3A1VVZXNWJNQW9VRm9QZTU0SzY0UnlMWVJmUTdYRzlUZUp4TlFDNzBPUWs0d1NR?oc=5",
+       "fuente": "CU-CitizenAccess.org",
        "pais": "US",
-       "fecha": "2026-12-09",
+       "fecha": "2026-12-16",
        "emociones": {
-        "miedo": 0.979
+        "miedo": 0.985
        },
-       "puntaje": 1.17
+       "puntaje": 1.182
       }
      ]
     },
@@ -1186,18 +1207,18 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 77,
+       "items": 87,
        "furia": 0,
-       "miedo": 26,
-       "antipatia": 4,
+       "miedo": 28,
+       "antipatia": 5,
        "peso_furia": 0.0,
-       "peso_miedo": 19.229,
-       "peso_antipatia": 2.397
+       "peso_miedo": 20.874,
+       "peso_antipatia": 2.696
       }
      },
      "intensidad_media": {
-      "miedo": 0.835,
-      "antipatia": 0.76
+      "miedo": 0.84,
+      "antipatia": 0.718
      },
      "emocion_dominante": "miedo",
      "titulares": [
@@ -1348,7 +1369,7 @@
      "subtema": "Precios e inflación",
      "por_pais": {
       "MX": {
-       "items": 787,
+       "items": 884,
        "furia": 4,
        "miedo": 0,
        "antipatia": 0,
@@ -1357,18 +1378,18 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 1717,
-       "furia": 10,
-       "miedo": 43,
-       "antipatia": 105,
-       "peso_furia": 8.699,
-       "peso_miedo": 29.472,
-       "peso_antipatia": 79.624
+       "items": 1926,
+       "furia": 12,
+       "miedo": 46,
+       "antipatia": 119,
+       "peso_furia": 10.597,
+       "peso_miedo": 31.362,
+       "peso_antipatia": 90.088
       }
      },
      "intensidad_media": {
-      "furia": 0.879,
-      "miedo": 0.811,
+      "furia": 0.891,
+      "miedo": 0.809,
       "antipatia": 0.854
      },
      "emocion_dominante": "antipatia",
@@ -1503,7 +1524,7 @@
      "subtema": "Empleo y salarios",
      "por_pais": {
       "MX": {
-       "items": 120,
+       "items": 127,
        "furia": 3,
        "miedo": 0,
        "antipatia": 2,
@@ -1512,18 +1533,18 @@
        "peso_antipatia": 0.784
       },
       "US": {
-       "items": 209,
+       "items": 232,
        "furia": 6,
        "miedo": 11,
-       "antipatia": 44,
+       "antipatia": 50,
        "peso_furia": 4.596,
        "peso_miedo": 8.414,
-       "peso_antipatia": 32.24
+       "peso_antipatia": 36.884
       }
      },
      "intensidad_media": {
       "miedo": 0.866,
-      "antipatia": 0.831,
+      "antipatia": 0.835,
       "furia": 0.824
      },
      "emocion_dominante": "antipatia",
@@ -1559,6 +1580,16 @@
        }
       },
       {
+       "titulo": "DR workers in Colorado deal with ‘the most mud we’ve ever seen’",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWC1Mb0RLS2NTZ3FCWEZrVENycDhYUG4ydWhxaTAtcTNqWENGMm5rd2NNaHQyTDRxbzRXMlZKZVROUVdZQU5jSktNNnBsMXpKcTU1SktZRDdaZnhYYWxnbElNdEJqTmYzSjVpLTF4dlU5bHc4WVVnR3FOV2N6d0Q0cEQ4QW1LbDZ0Y0poY0IyMjZJLTRkT0xYeUgxenBKWWJBX1VUWlUxdFN6a0pQMEx1YWJ3?oc=5",
+       "fuente": "Baptist Press",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "antipatia": 0.969
+       }
+      },
+      {
        "titulo": "Russian forces strike public transport in Zaporizhzhia, killing five people",
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVoyT0pEWGFmanJjSTFLQ2pUODdRZG9tbEpDSWVYc1VwT1dEakF2ZDB1d1JZb09SOVVXOG1VaFhaa0d1bjZTcWQ2em1iZFExMi1ibFNzODZxcUo1MENTczVHWWxjS0tOOTZtcVJHdEt5QUFjTGpnSUEtZXptY29HQW9tOHJlMDFWTlV2WkVLYUptNjc5WUI3dVVtN0RrdUJFQTRUV3hSOF9iVU3SAbABQVVfeXFMTXpDS3BHd0pYaUNHX1lpVXBONGMzM1NhQXpNZDE4eXl5Zll6YzhvWUprbkVpSURtS3VSMjN0anhVVkt3TW5uOVZzQW5qM2ZjQ1lSbklYSEVVc1R1M1U2NDdvWVgxZUtPdzBrYnRUSmlEUDBkQmgyMGlqallvTF9EaTEyXzZWZFo1Z1I0RzEtRThoTnBFM3FvUmY5Z0dxVFpUWmZiUXlvRFpUOG1qeWptaC0?oc=5",
        "fuente": "Головне в Україні",
@@ -1576,16 +1607,6 @@
        "fecha": "2026-12-11",
        "emociones": {
         "antipatia": 0.946
-       }
-      },
-      {
-       "titulo": "Lawsuit: Iowa company exploited and intimidated immigrant workers",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV0xTLXNhUTNYMHlUWWZRc2JqNWhxSDROaHlmZDJXdk4tRi1wSFpNQm5kQV9hbWlkeG1xdUJkQk1RNEV1bXJVYXVwZ2xoQXhSSHc4TGVES2ZVeUIxaVYtYjNPUGptMWt0U1Eyc1V0Rk15d3pTSmV0bWdYQ3VPa09zWmxTOWwyeEtSNjlsa2dvYnRNVGIyLVd0SW1NckNKaEtFV1NMQ3ZpS1NWN3hy?oc=5",
-       "fuente": "Iowa Capital Dispatch",
-       "pais": "US",
-       "fecha": "2026-12-11",
-       "emociones": {
-        "antipatia": 0.925
        }
       }
      ],
@@ -1662,7 +1683,7 @@
      "subtema": "Vivienda y rentas",
      "por_pais": {
       "MX": {
-       "items": 399,
+       "items": 491,
        "furia": 2,
        "miedo": 0,
        "antipatia": 2,
@@ -1671,19 +1692,19 @@
        "peso_antipatia": 1.172
       },
       "US": {
-       "items": 1396,
-       "furia": 16,
-       "miedo": 21,
-       "antipatia": 214,
-       "peso_furia": 11.703,
-       "peso_miedo": 15.543,
-       "peso_antipatia": 163.969
+       "items": 1546,
+       "furia": 17,
+       "miedo": 22,
+       "antipatia": 244,
+       "peso_furia": 12.664,
+       "peso_miedo": 16.476,
+       "peso_antipatia": 185.723
       }
      },
      "intensidad_media": {
-      "antipatia": 0.861,
-      "miedo": 0.849,
-      "furia": 0.826
+      "antipatia": 0.857,
+      "miedo": 0.854,
+      "furia": 0.834
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -1817,7 +1838,7 @@
      "subtema": "Impuestos y aranceles",
      "por_pais": {
       "MX": {
-       "items": 25,
+       "items": 27,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1826,17 +1847,17 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 127,
-       "furia": 6,
+       "items": 137,
+       "furia": 7,
        "miedo": 0,
-       "antipatia": 53,
-       "peso_furia": 5.062,
+       "antipatia": 60,
+       "peso_furia": 5.903,
        "peso_miedo": 0.0,
-       "peso_antipatia": 43.787
+       "peso_antipatia": 49.397
       }
      },
      "intensidad_media": {
-      "antipatia": 0.904,
+      "antipatia": 0.9,
       "furia": 0.913
      },
      "emocion_dominante": "antipatia",
@@ -1916,28 +1937,28 @@
      "subtema": "Corrupción",
      "por_pais": {
       "MX": {
-       "items": 648,
-       "furia": 22,
+       "items": 714,
+       "furia": 29,
        "miedo": 1,
        "antipatia": 4,
-       "peso_furia": 12.415,
+       "peso_furia": 15.892,
        "peso_miedo": 0.298,
        "peso_antipatia": 1.636
       },
       "US": {
-       "items": 1413,
-       "furia": 51,
-       "miedo": 11,
-       "antipatia": 515,
-       "peso_furia": 41.501,
-       "peso_miedo": 8.473,
-       "peso_antipatia": 417.359
+       "items": 1592,
+       "furia": 58,
+       "miedo": 12,
+       "antipatia": 579,
+       "peso_furia": 46.605,
+       "peso_miedo": 9.427,
+       "peso_antipatia": 468.482
       }
      },
      "intensidad_media": {
-      "furia": 0.845,
-      "antipatia": 0.889,
-      "miedo": 0.844
+      "furia": 0.833,
+      "antipatia": 0.888,
+      "miedo": 0.854
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -1949,6 +1970,16 @@
        "fecha": "2026-12-11",
        "emociones": {
         "miedo": 0.985
+       }
+      },
+      {
+       "titulo": "Trump’s corruption and treachery are on full display at the G20 in Miami",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmwwTUlpVVM2V1V5Q3AteHNadE9Ia3ByZno0WjFMaldoMEtkaDlEOTE0eFRnaWZCUFN3WjFuVll4MzhUNUtZNjZDaGZGSTJMa1o4bHE4NG84TkU5bHVwSXdUa3llX2N1SmFtQW1JWTBlejdXLTJTT1o3UXozOGNVYVBSVW1Fc0NPM0d6XzJBYnBJYWU4TW5HSEtmY0c4THNNX3N1UTRMNnc?oc=5",
+       "fuente": "Inquirer.com",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "antipatia": 0.979
        }
       },
       {
@@ -1972,6 +2003,16 @@
        }
       },
       {
+       "titulo": "Bribes, sex and corruption: California prison officials smuggle phones to inmates",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjN5bVdqeGRmTWE3ZldEYm5tLU5qUFNqM0VzZnNKcXhydHU3T0EwODRZNFRrbHFfeWJlQ3hFQWVsMnVpaG1sT1ZQTkVjS3IzVFBOaWQwZDd4WDlBNjBMQU5sOC05cFZUQzN6WHlERzY4ME5yNDBBbnl3Rjl0X1pFR1ZxOTZISVAyeDAzZ3JOemE3ZXJrSDBRVEFVVDMtNl81cWhpbjVxejdXaUFHQTVRamlvNA?oc=5",
+       "fuente": "Los Angeles Times",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "antipatia": 0.978
+       }
+      },
+      {
        "titulo": "Bribes at every turn - Nation Online",
        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aNnRtZk1RX0s3eTdQLWF0czN5R1pjRzJsbm9Ra3NwUWhOQ0NIdW5QSUQzWHVKVDZKa0d0MVotMGJDNG42VlkzSVl2TzhzSnBqOVozTQ?oc=5",
        "fuente": "Nation Online",
@@ -1979,26 +2020,6 @@
        "fecha": "2026-12-12",
        "emociones": {
         "antipatia": 0.977
-       }
-      },
-      {
-       "titulo": "How ex-top aide to Gavin Newsom, Xavier Becerra elevated corruption to a sick art",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWVreF9wRjZhdk9wcENFMXF2dGVtYnZNYmhaNS1QQURhSldhNmlVYXl6RExYY3dRdUxoREgzN3hYbWJYZjc4VlBiREt6cm1JTzk0OXRBZFVjcGpBeklFMmszNjFjQVl6Y0hETnpvUUtrajA5S01FbHd5bm1NUldUSm9lQzdmVFVkdV9md1BVNjFCLXNpVzduZnNBYlRhMFhUOVZjVFVIUVBJTjdkaUg0Sk02SHItdFdxMUFz?oc=5",
-       "fuente": "New York Post",
-       "pais": "US",
-       "fecha": "2026-12-10",
-       "emociones": {
-        "antipatia": 0.975
-       }
-      },
-      {
-       "titulo": "Letter: Corruption runs rampant. Utahns deserve leaders who put the people first.",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSGd3RzdhN3VOMnBjbjhNaHJJVUdWVWtqZm1nbXBRS3FrT0E2bG5peUVSNzhMbVlnYWJHbEpYTVQyRVI1akNHV0Z0azI0R09kUjhMQzZEd0JFLWJwSkM4YWZORGo4bFM0aHRkdnNQUmVUN3hWcVEtdWxjR1NVM2NhRGdQRXVyTUY3?oc=5",
-       "fuente": "The Salt Lake Tribune",
-       "pais": "US",
-       "fecha": "2026-12-13",
-       "emociones": {
-        "antipatia": 0.975
        }
       }
      ],
@@ -2044,22 +2065,22 @@
        "puntaje": 1.182
       },
       {
+       "titulo": "Trump’s corruption and treachery are on full display at the G20 in Miami",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmwwTUlpVVM2V1V5Q3AteHNadE9Ia3ByZno0WjFMaldoMEtkaDlEOTE0eFRnaWZCUFN3WjFuVll4MzhUNUtZNjZDaGZGSTJMa1o4bHE4NG84TkU5bHVwSXdUa3llX2N1SmFtQW1JWTBlejdXLTJTT1o3UXozOGNVYVBSVW1Fc0NPM0d6XzJBYnBJYWU4TW5HSEtmY0c4THNNX3N1UTRMNnc?oc=5",
+       "fuente": "Inquirer.com",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "antipatia": 0.979
+       },
+       "puntaje": 1.17
+      },
+      {
        "titulo": "Congressional Democrats might need to ignore much of the corruption in Trump’s orbit",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMFU2OFBkaGt2S1RxYXlMNUlNeE9nMDNBU0xDOEcwY0RTWG9oX2dIb0dfLW5yQ0g0U3JvTkNUNkdHZ1ptb0ltTkF1aHI4MUNKQkY3VmsxUzVzb1JJbkgwYlIxNExMWW1GM2lhOHB2RklhUWMwWmJ5cDloVjBtUG9adGdiaDdaMTNER2ZDUFBn?oc=5",
        "fuente": "AOL.com",
        "pais": "US",
        "fecha": "2026-12-09",
-       "emociones": {
-        "antipatia": 0.978
-       },
-       "puntaje": 1.168
-      },
-      {
-       "titulo": "Corruption, Cowards & Crooks — Day 1 at the G20 Is Vintage Trump",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3BUR0JKRnp1Ym1weE12Mk5LeW5Vam4ybm1GdVhUS3BlSmdNN1dEcjRxSDJWN2paX0JyR0ttYl9UYTBYUG5LbFA4UDM1TXBhdkYwX1RCNFRzM3djbmo2aTZhRWYyNU9walkzNkxxSElfZVViWWlRa3ZRa1VYUE54WlhkNV9fYWxJMi1xaUptMV9kTUwyQk44a1NiRXVLdw?oc=5",
-       "fuente": "WhoWhatWhy",
-       "pais": "US",
-       "fecha": "2026-12-14",
        "emociones": {
         "antipatia": 0.978
        },
@@ -2071,7 +2092,7 @@
      "subtema": "Elecciones y partidos",
      "por_pais": {
       "MX": {
-       "items": 97,
+       "items": 107,
        "furia": 1,
        "miedo": 0,
        "antipatia": 0,
@@ -2080,18 +2101,18 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 437,
-       "furia": 24,
+       "items": 499,
+       "furia": 27,
        "miedo": 4,
-       "antipatia": 110,
-       "peso_furia": 18.707,
+       "antipatia": 118,
+       "peso_furia": 21.371,
        "peso_miedo": 3.33,
-       "peso_antipatia": 83.345
+       "peso_antipatia": 89.871
       }
      },
      "intensidad_media": {
-      "antipatia": 0.861,
-      "furia": 0.871,
+      "antipatia": 0.863,
+      "furia": 0.879,
       "miedo": 0.908
      },
      "emocion_dominante": "antipatia",
@@ -2217,7 +2238,7 @@
      "subtema": "Programas y políticas públicas",
      "por_pais": {
       "MX": {
-       "items": 38,
+       "items": 40,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -2226,18 +2247,18 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 171,
+       "items": 189,
        "furia": 1,
        "miedo": 4,
-       "antipatia": 28,
+       "antipatia": 31,
        "peso_furia": 0.955,
        "peso_miedo": 3.268,
-       "peso_antipatia": 20.913
+       "peso_antipatia": 23.176
       }
      },
      "intensidad_media": {
       "miedo": 0.9,
-      "antipatia": 0.848,
+      "antipatia": 0.849,
       "furia": 0.977
      },
      "emocion_dominante": "antipatia",
@@ -2362,16 +2383,16 @@
      "subtema": "Protestas y marchas",
      "por_pais": {
       "MX": {
-       "items": 176,
-       "furia": 2,
+       "items": 197,
+       "furia": 4,
        "miedo": 0,
        "antipatia": 0,
-       "peso_furia": 1.145,
+       "peso_furia": 2.079,
        "peso_miedo": 0.0,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 108,
+       "items": 112,
        "furia": 1,
        "miedo": 1,
        "antipatia": 8,
@@ -2382,7 +2403,7 @@
      },
      "intensidad_media": {
       "antipatia": 0.938,
-      "furia": 0.819,
+      "furia": 0.758,
       "miedo": 0.685
      },
      "emocion_dominante": "antipatia",
@@ -2395,6 +2416,16 @@
        "fecha": "2026-12-11",
        "emociones": {
         "furia": 0.904
+       }
+      },
+      {
+       "titulo": "¡14 AÑOS ESPERANDO! VECINOS DE JARDINES DE GUADALUPE PROTESTAN CONTRA INMOBILIARIA EN TAPACHULA",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVpOMlQ5anZBSktrTVd1ZmxJTU5mV0gwUFgtU01rSktzTjVvV3pVRnJfZ3VSNGJfdDRfQ3l4ZzNJemRqME5kd0ZoTnJnVzFzTEVTUEFXRURIeFQweHVYdDA0SnVCQ01TYmZ6eHB6RFZRNkJqQUNQRWFqVHE4NHR3bDhhbGt6dnJZTzd3R3pkMGJkQQ?oc=5",
+       "fuente": "NAU Noticias A Tiempo Universales",
+       "pais": "MX",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "furia": 0.816
        }
       },
       {
@@ -2422,6 +2453,17 @@
        "puntaje": 1.033
       },
       {
+       "titulo": "¡14 AÑOS ESPERANDO! VECINOS DE JARDINES DE GUADALUPE PROTESTAN CONTRA INMOBILIARIA EN TAPACHULA",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVpOMlQ5anZBSktrTVd1ZmxJTU5mV0gwUFgtU01rSktzTjVvV3pVRnJfZ3VSNGJfdDRfQ3l4ZzNJemRqME5kd0ZoTnJnVzFzTEVTUEFXRURIeFQweHVYdDA0SnVCQ01TYmZ6eHB6RFZRNkJqQUNQRWFqVHE4NHR3bDhhbGt6dnJZTzd3R3pkMGJkQQ?oc=5",
+       "fuente": "NAU Noticias A Tiempo Universales",
+       "pais": "MX",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "furia": 0.816
+       },
+       "puntaje": 0.882
+      },
+      {
        "titulo": "Thousands FLOOD streets of Israel in rival protests over newly-formed",
        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vUFNKQVozaXJrVXVTcXJrUEFDbDJaUXFmcDhkZzk0c0drZ0Y4WG1VWlBWa0gxTEZxa2RWc3RLYVFfdkd6SUVVYjdMQmRjUUF5bDVfRUtBMVh4WDVzZkhV0gFcQVVfeXFMT3JlUzY1aXNJcmxNWV9Za012SF84WmJCd09OdG9obnV1cnhqRXFidXRZd1FLRG0zc3g5SGtyVGpTcUtlTWxHZmQxcjVPZTB6cDJlQWFnTDFjNzlyUXg?oc=5",
        "fuente": "Modern Ghana",
@@ -2443,28 +2485,28 @@
      "subtema": "Deportaciones y redadas",
      "por_pais": {
       "MX": {
-       "items": 291,
-       "furia": 8,
+       "items": 312,
+       "furia": 10,
        "miedo": 1,
        "antipatia": 5,
-       "peso_furia": 3.923,
+       "peso_furia": 5.418,
        "peso_miedo": 0.3,
        "peso_antipatia": 2.226
       },
       "US": {
-       "items": 1248,
-       "furia": 63,
+       "items": 1408,
+       "furia": 72,
        "miedo": 26,
-       "antipatia": 254,
-       "peso_furia": 53.592,
+       "antipatia": 286,
+       "peso_furia": 60.934,
        "peso_miedo": 19.994,
-       "peso_antipatia": 187.296
+       "peso_antipatia": 212.001
       }
      },
      "intensidad_media": {
       "miedo": 0.858,
-      "antipatia": 0.842,
-      "furia": 0.891
+      "antipatia": 0.845,
+      "furia": 0.89
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -2598,28 +2640,28 @@
      "subtema": "Cruce y frontera",
      "por_pais": {
       "MX": {
-       "items": 709,
-       "furia": 5,
+       "items": 780,
+       "furia": 6,
        "miedo": 2,
        "antipatia": 2,
-       "peso_furia": 2.697,
+       "peso_furia": 3.203,
        "peso_miedo": 1.418,
        "peso_antipatia": 0.626
       },
       "US": {
-       "items": 1114,
-       "furia": 19,
-       "miedo": 29,
-       "antipatia": 180,
-       "peso_furia": 16.123,
-       "peso_miedo": 19.609,
-       "peso_antipatia": 134.664
+       "items": 1248,
+       "furia": 24,
+       "miedo": 31,
+       "antipatia": 205,
+       "peso_furia": 19.358,
+       "peso_miedo": 21.31,
+       "peso_antipatia": 152.493
       }
      },
      "intensidad_media": {
-      "furia": 0.876,
-      "miedo": 0.806,
-      "antipatia": 0.843
+      "furia": 0.856,
+      "miedo": 0.813,
+      "antipatia": 0.842
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -2753,7 +2795,7 @@
      "subtema": "Remesas y comercio binacional",
      "por_pais": {
       "MX": {
-       "items": 4,
+       "items": 5,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -2786,7 +2828,7 @@
      "subtema": "Transporte público",
      "por_pais": {
       "MX": {
-       "items": 608,
+       "items": 681,
        "furia": 4,
        "miedo": 1,
        "antipatia": 1,
@@ -2795,19 +2837,19 @@
        "peso_antipatia": 0.466
       },
       "US": {
-       "items": 1417,
+       "items": 1572,
        "furia": 14,
-       "miedo": 30,
-       "antipatia": 177,
+       "miedo": 34,
+       "antipatia": 188,
        "peso_furia": 10.664,
-       "peso_miedo": 22.822,
-       "peso_antipatia": 137.334
+       "peso_miedo": 25.339,
+       "peso_antipatia": 145.227
       }
      },
      "intensidad_media": {
       "furia": 0.83,
-      "miedo": 0.85,
-      "antipatia": 0.869
+      "miedo": 0.84,
+      "antipatia": 0.868
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -2819,6 +2861,16 @@
        "fecha": "2026-12-15",
        "emociones": {
         "miedo": 0.988
+       }
+      },
+      {
+       "titulo": "Major Public Transit Cuts Affect Oregon If Lawmakers Don’t Act",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHZWa1JwZ3JGeDRCMU5qRkx1M2NISzBkLXFySXNVRjdCbUg0algzNEpIcjl2bXdoV1U5U3BlUEhZQ25LLU1WWlBmWUdpUzFoRll1djhfNVduZXpLV0otREpDWC1zRDl1dEFLZVRrZ0U1aFM4NW42Q0dFLVRoTkg2SVBNNmhqcDRwZFE?oc=5",
+       "fuente": "FM News 101 KXL",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "miedo": 0.986
        }
       },
       {
@@ -2859,16 +2911,6 @@
        "fecha": "2026-12-12",
        "emociones": {
         "miedo": 0.975
-       }
-      },
-      {
-       "titulo": "Kyiv authorities warned of risks of free public transportation and proposed targeted payments to city residents",
-       "url": null,
-       "fuente": "Цензор.НЕТ",
-       "pais": "US",
-       "fecha": "2026-12-08",
-       "emociones": {
-        "miedo": 0.97
        }
       }
      ],
@@ -2914,6 +2956,17 @@
        "puntaje": 1.187
       },
       {
+       "titulo": "Major Public Transit Cuts Affect Oregon If Lawmakers Don’t Act",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHZWa1JwZ3JGeDRCMU5qRkx1M2NISzBkLXFySXNVRjdCbUg0algzNEpIcjl2bXdoV1U5U3BlUEhZQ25LLU1WWlBmWUdpUzFoRll1djhfNVduZXpLV0otREpDWC1zRDl1dEFLZVRrZ0U1aFM4NW42Q0dFLVRoTkg2SVBNNmhqcDRwZFE?oc=5",
+       "fuente": "FM News 101 KXL",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "miedo": 0.986
+       },
+       "puntaje": 1.183
+      },
+      {
        "titulo": "Officials in Chernihiv have warned of financial risks associated with the introduction of free public transportation",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXN3V1FUZlk0MjZLeFctc1dQM3BxTVhMTFlFN0tnTHpyN040UUNHZ1lVeHNnOWtTUVlyTUJnb2Y2cVVUeDNZUXUwakFwbGhIRV9MZVVldW5IdDhwelBsMHNHQmdJQlUxbUtIYm1tVjBZdVI4LWFUSVRaZFRtQkVsczB5bGhWcDBjalJobFNDd21WX01SWm0zTGlBOUs0X0lTdENFYTN6Q1d1ZVE5OUZiMmw2aU0?oc=5",
        "fuente": "UA.NEWS",
@@ -2923,17 +2976,6 @@
         "miedo": 0.983
        },
        "puntaje": 1.178
-      },
-      {
-       "titulo": "The City of West Plains has suspended public transit services for the remainder of Monday, Dec. 14, and all day Tuesday, Dec. 15, due to winter weather and hazardous road conditions.",
-       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbmxzbEdzcU96ZWw1WmlSOGJWQ1J2ZmVmUGxpbFJYOHJMS1lQZVVSVHdNUDJ2emRwVENoNlFNU2tFcTFjUlQyUkx1VklnN0RKSXNYc1gtb3ZQT3RKazhiZU43OE0wRWFSYWhzZlc1TDVzSVB3c0N2S2tQMkRjNFVoU2hmNVpyLVBhMy0wNnFEODFNTnU1dklwSUNtZndzNE1qOHZkU1NNQnhqSnRQYUFZdkNjejBOa0ZDekRYOXBVanF6bEFrWXJrZ1oxWjBLUTh6eW5Dc2lsanBkN2M3Q2swWDBYS3ZYbmE4MklyR3I5cno2TEQyYXlJX3RzU0libXZ0NEVZRUVYd09TMTdMLWhkdm1XUnpiZ0dsS1RPMkRPSnBmYzdDSFVWcmh5MTZ1aUVzNTBmLTNjTmhQSEhQWHRyVll3?oc=5",
-       "fuente": "West Plains Daily Quill",
-       "pais": "US",
-       "fecha": "2026-12-14",
-       "emociones": {
-        "miedo": 0.982
-       },
-       "puntaje": 1.176
       }
      ]
     },
@@ -2941,7 +2983,7 @@
      "subtema": "Tráfico y vialidades",
      "por_pais": {
       "MX": {
-       "items": 31,
+       "items": 34,
        "furia": 1,
        "miedo": 1,
        "antipatia": 0,
@@ -2950,19 +2992,19 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 59,
+       "items": 68,
        "furia": 0,
-       "miedo": 15,
-       "antipatia": 2,
+       "miedo": 16,
+       "antipatia": 3,
        "peso_furia": 0.0,
-       "peso_miedo": 11.883,
-       "peso_antipatia": 1.886
+       "peso_miedo": 12.843,
+       "peso_antipatia": 2.844
       }
      },
      "intensidad_media": {
-      "miedo": 0.866,
+      "miedo": 0.873,
       "furia": 0.677,
-      "antipatia": 0.971
+      "antipatia": 0.974
      },
      "emocion_dominante": "miedo",
      "titulares": [
@@ -3080,7 +3122,7 @@
      "subtema": "Accidentes",
      "por_pais": {
       "MX": {
-       "items": 41,
+       "items": 42,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -3089,7 +3131,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 137,
+       "items": 146,
        "furia": 0,
        "miedo": 5,
        "antipatia": 4,
@@ -3191,28 +3233,28 @@
      "subtema": "Clima extremo y desastres",
      "por_pais": {
       "MX": {
-       "items": 725,
+       "items": 800,
        "furia": 4,
-       "miedo": 13,
+       "miedo": 14,
        "antipatia": 0,
        "peso_furia": 2.127,
-       "peso_miedo": 4.209,
+       "peso_miedo": 4.465,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 1648,
-       "furia": 9,
-       "miedo": 757,
-       "antipatia": 79,
-       "peso_furia": 7.738,
-       "peso_miedo": 661.976,
-       "peso_antipatia": 61.184
+       "items": 1816,
+       "furia": 11,
+       "miedo": 801,
+       "antipatia": 92,
+       "peso_furia": 9.452,
+       "peso_miedo": 699.491,
+       "peso_antipatia": 71.958
       }
      },
      "intensidad_media": {
-      "miedo": 0.924,
-      "antipatia": 0.865,
-      "furia": 0.859
+      "miedo": 0.923,
+      "antipatia": 0.871,
+      "furia": 0.868
      },
      "emocion_dominante": "miedo",
      "titulares": [
@@ -3346,7 +3388,7 @@
      "subtema": "Sequía",
      "por_pais": {
       "MX": {
-       "items": 12,
+       "items": 13,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -3494,7 +3536,7 @@
      "subtema": "Escuelas y maestros",
      "por_pais": {
       "MX": {
-       "items": 34,
+       "items": 37,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -3503,19 +3545,19 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 204,
-       "furia": 2,
-       "miedo": 14,
-       "antipatia": 19,
-       "peso_furia": 0.956,
-       "peso_miedo": 11.51,
-       "peso_antipatia": 14.577
+       "items": 240,
+       "furia": 3,
+       "miedo": 16,
+       "antipatia": 27,
+       "peso_furia": 1.639,
+       "peso_miedo": 12.979,
+       "peso_antipatia": 21.883
       }
      },
      "intensidad_media": {
-      "antipatia": 0.872,
-      "miedo": 0.896,
-      "furia": 0.691
+      "antipatia": 0.897,
+      "miedo": 0.89,
+      "furia": 0.736
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -3570,13 +3612,13 @@
        }
       },
       {
-       "titulo": "All Giles County Schools operating on 2 hour delay for flooding conditions",
-       "url": null,
-       "fuente": "WZTV",
+       "titulo": "Flooding forces Sumter County schools to close",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PMjNBdlRIaTRQSDdqa2pSUkVmZTU0dDViWUl2RnlWcE10WS1LZlpwRFhMbnVVYjFjaE9ONzhsRDBYc0ozYmNSTW5PeDFMalVqUzdydG1NQmdvQ19YaGRnVEdXZk91d9IBa0FVX3lxTE9SM0NhbWJicy1MeUhqTk15Rm9xOEt4NzdMUzl2SjFsdlBvNlRzbW0tQ0UxdGZYR1paUXMzRFBQUVBhelJzSXVLYzQxNXpiRW8yU2o0aUhvMUtqNWg3VlpZUXc5UU1qUmpqWllB?oc=5",
+       "fuente": "FOX 35 Orlando",
        "pais": "US",
-       "fecha": "2026-12-07",
+       "fecha": "2026-12-15",
        "emociones": {
-        "miedo": 0.963
+        "miedo": 0.966
        }
       }
      ],
@@ -3631,7 +3673,7 @@
      "subtema": "Universidades",
      "por_pais": {
       "MX": {
-       "items": 39,
+       "items": 43,
        "furia": 1,
        "miedo": 0,
        "antipatia": 0,
@@ -3640,7 +3682,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 86,
+       "items": 90,
        "furia": 1,
        "miedo": 1,
        "antipatia": 15,
@@ -3753,7 +3795,7 @@
      "subtema": "Conflictos vecinales",
      "por_pais": {
       "MX": {
-       "items": 17,
+       "items": 18,
        "furia": 2,
        "miedo": 0,
        "antipatia": 0,
@@ -3762,18 +3804,18 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 21,
+       "items": 32,
        "furia": 3,
        "miedo": 1,
-       "antipatia": 2,
+       "antipatia": 3,
        "peso_furia": 1.911,
        "peso_miedo": 0.361,
-       "peso_antipatia": 1.818
+       "peso_antipatia": 2.242
       }
      },
      "intensidad_media": {
       "furia": 0.782,
-      "antipatia": 0.954,
+      "antipatia": 0.853,
       "miedo": 0.601
      },
      "emocion_dominante": "furia",
@@ -3796,6 +3838,16 @@
        "fecha": "2026-12-10",
        "emociones": {
         "furia": 0.774
+       }
+      },
+      {
+       "titulo": "Trump Snaps at CNN’s Kaitlan Collins to ‘Listen’ and Calls Her a ‘Corrupt Person’ in Latest Attack amid Ongoing Feud",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWEZVcWVhbDlBN1pZandoc1ZMemJJWncycTB0YlhkQWwxOFlmanF2NEJMa0FfVGd4Mk5jalJObVQ2U1hscTlCRDJMdnh3eEFsR2dVbVY2TlJzV2VJMUduWHBPTmpVb3I0aG44VFV2ZjFNb1FCZDI3d2RiZWNxQXMyWlRwMWJJbWhwLW5LcVR6X1NpTkQ4QTl6VU14dFQ5YUpROWFXaF9SdzZyak9kRnNORHFRS1FGdw?oc=5",
+       "fuente": "People.com",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "antipatia": 0.651
        }
       },
       {
@@ -3823,6 +3875,17 @@
        "puntaje": 0.814
       },
       {
+       "titulo": "Trump Snaps at CNN’s Kaitlan Collins to ‘Listen’ and Calls Her a ‘Corrupt Person’ in Latest Attack amid Ongoing Feud",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWEZVcWVhbDlBN1pZandoc1ZMemJJWncycTB0YlhkQWwxOFlmanF2NEJMa0FfVGd4Mk5jalJObVQ2U1hscTlCRDJMdnh3eEFsR2dVbVY2TlJzV2VJMUduWHBPTmpVb3I0aG44VFV2ZjFNb1FCZDI3d2RiZWNxQXMyWlRwMWJJbWhwLW5LcVR6X1NpTkQ4QTl6VU14dFQ5YUpROWFXaF9SdzZyak9kRnNORHFRS1FGdw?oc=5",
+       "fuente": "People.com",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "antipatia": 0.651
+       },
+       "puntaje": 0.629
+      },
+      {
        "titulo": "South Shore residents raise concerns about flooding, noise and property damage",
        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS2s3M25ld3V0Y21fem51TTgwNWFmajIxUG5JdVVKVlR1TE90M2xWVmI4WTViMEtEQ1B6SHlmTkVpZ3RjMkhjYlBFSTdLTlBDNVRpdTc2aDdBcV9DZXV1QXdGUU5zd0szMDVwQ3c5Y2NZMDlLTUE3bzhySlVPMHRubkhpYTJ3N0tQRXJVQUh1QllPU0szaUFINFk1a0JXaGx5WmprdEp2M0xmRTR1Rm1YZFhPTjA3Um16TzRtXzg5Q1l3R2ZRM1QxYlR1VGdsUlpzMTJrOHhtem9BMFVhMVRfZ1JyOXQ2STJjR3Vjcl93?oc=5",
        "fuente": "The Daily News | Texas' Oldest Newspaper",
@@ -3848,18 +3911,18 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 169,
-       "furia": 4,
+       "items": 189,
+       "furia": 6,
        "miedo": 0,
-       "antipatia": 64,
-       "peso_furia": 3.426,
+       "antipatia": 72,
+       "peso_furia": 5.209,
        "peso_miedo": 0.0,
-       "peso_antipatia": 50.367
+       "peso_antipatia": 57.144
       }
      },
      "intensidad_media": {
-      "antipatia": 0.874,
-      "furia": 0.925
+      "antipatia": 0.879,
+      "furia": 0.931
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -3955,7 +4018,7 @@
      "subtema": "Animales y espacios públicos",
      "por_pais": {
       "MX": {
-       "items": 35,
+       "items": 36,
        "furia": 2,
        "miedo": 0,
        "antipatia": 0,
@@ -3964,19 +4027,19 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 214,
-       "furia": 1,
-       "miedo": 7,
-       "antipatia": 19,
-       "peso_furia": 0.834,
-       "peso_miedo": 5.873,
-       "peso_antipatia": 15.557
+       "items": 240,
+       "furia": 2,
+       "miedo": 8,
+       "antipatia": 23,
+       "peso_furia": 1.759,
+       "peso_miedo": 6.808,
+       "peso_antipatia": 18.784
       }
      },
      "intensidad_media": {
-      "furia": 0.862,
-      "antipatia": 0.903,
-      "miedo": 0.91
+      "furia": 0.887,
+      "antipatia": 0.899,
+      "miedo": 0.917
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -3988,6 +4051,16 @@
        "fecha": "2026-12-10",
        "emociones": {
         "miedo": 0.989
+       }
+      },
+      {
+       "titulo": "Disneyland Park Loses Power Last Night, Sends Attractions into Darkness",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSi13bVZDWFFDM1dFWmM5Z0hJbnpXNUFlZzlETEFuQmhVX1dURDZNUDdxTkt2d0lNYzBwUWFzOXBzdTVPRmJ1eWtQc1RZQVB2YWJ0SHRvV0dYVmY4MEdabFJwek9uanByT0VKaUtsRDl2WUdBY0ZWZEhXUVMxcXVfUzdrUTBsaUFkd3V2UnNIOFBKc3Q3aC1HM0FYV1NMQQ?oc=5",
+       "fuente": "WDW News Today",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "miedo": 0.967
        }
       },
       {
@@ -4028,16 +4101,6 @@
        "fecha": "2026-12-13",
        "emociones": {
         "furia": 0.853
-       }
-      },
-      {
-       "titulo": "¡El gobernador morenista Alejandro Armenta INCUMPLE! Ejidatarios bloquearon el acceso al Parque Bicentenario por indemnización pendiente",
-       "url": null,
-       "fuente": "Azteca Puebla",
-       "pais": "MX",
-       "fecha": "2026-12-07",
-       "emociones": {
-        "furia": 0.82
        }
       }
      ],
@@ -4083,6 +4146,17 @@
        "puntaje": 1.189
       },
       {
+       "titulo": "Disneyland Park Loses Power Last Night, Sends Attractions into Darkness",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSi13bVZDWFFDM1dFWmM5Z0hJbnpXNUFlZzlETEFuQmhVX1dURDZNUDdxTkt2d0lNYzBwUWFzOXBzdTVPRmJ1eWtQc1RZQVB2YWJ0SHRvV0dYVmY4MEdabFJwek9uanByT0VKaUtsRDl2WUdBY0ZWZEhXUVMxcXVfUzdrUTBsaUFkd3V2UnNIOFBKc3Q3aC1HM0FYV1NMQQ?oc=5",
+       "fuente": "WDW News Today",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "miedo": 0.967
+       },
+       "puntaje": 1.148
+      },
+      {
        "titulo": "Neighbors say warnings about roaming dog that attacked woman in northeast Bexar County went unheeded",
        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV1pEalc3UURMUnp1MFRfRmhwMFhCc3Vicm1FRnlRZm9kZ3g2Tkw4SURZLTV2VkdNTFVrNFczUDRtaF91MjM5cnhYeHRlQ29RaE41M0lfYkJQTHAyUWJlOXFTeHVkSUpZNzliWEhMME1Nb0IxUFUzbVpwSkdwUzBIOUpEamNBR2ZzVXV1ZlAzM3ZQYXEzdGV6WVpIekZQeXh1eXE1Y0NBZUNET2RMWXNYOXNRNTJnWGd2TUJEdmZDQU1Gb2ZNYzJtb05SN2lmOTBPMXVGU2F5N2FiS18z?oc=5",
        "fuente": "KSAT",
@@ -4092,17 +4166,6 @@
         "miedo": 0.961
        },
        "puntaje": 1.137
-      },
-      {
-       "titulo": "Gulf Breeze couple's life becomes 'nightmare' after reporting alleged dog abuse",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRk83VHhJY2JCejFEOVBSS1FjRDM0a1lOV0ZHeWV6OUhfUmstM0RxRXJYSy0zTTJ6aDFLdmRpbnJ0cDFwTDVIa0dsTEVPRm1tcWpqeFBERkZid1VWdkVscG5qWGRmRm1NWU1NNDl2WGp5a1BpelJ3c1ZzdkdPTjhRcmpZeDlmNVJYeGhnbU1XdkM2U0dtbUtFU08yUXNIckZsRGhrc1ZWS2NhbmMxcGlXWHhYYUVVak1nOUhNZHVad2E5WFJycjhn?oc=5",
-       "fuente": "Pensacola News Journal",
-       "pais": "US",
-       "fecha": "2026-12-13",
-       "emociones": {
-        "miedo": 0.936
-       },
-       "puntaje": 1.091
       }
      ]
     }
@@ -4115,28 +4178,28 @@
      "subtema": "Sin clasificar",
      "por_pais": {
       "MX": {
-       "items": 1274,
-       "furia": 20,
+       "items": 1381,
+       "furia": 21,
        "miedo": 2,
-       "antipatia": 3,
-       "peso_furia": 11.16,
+       "antipatia": 4,
+       "peso_furia": 11.65,
        "peso_miedo": 0.904,
-       "peso_antipatia": 1.683
+       "peso_antipatia": 2.163
       },
       "US": {
-       "items": 4760,
-       "furia": 50,
-       "miedo": 233,
-       "antipatia": 317,
-       "peso_furia": 37.58,
-       "peso_miedo": 188.128,
-       "peso_antipatia": 239.621
+       "items": 5326,
+       "furia": 63,
+       "miedo": 254,
+       "antipatia": 345,
+       "peso_furia": 44.636,
+       "peso_miedo": 205.472,
+       "peso_antipatia": 261.868
       }
      },
      "intensidad_media": {
-      "furia": 0.821,
-      "antipatia": 0.856,
-      "miedo": 0.887
+      "furia": 0.805,
+      "antipatia": 0.857,
+      "miedo": 0.888
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -4146,6 +4209,16 @@
        "fuente": "Hawaii News Now",
        "pais": "US",
        "fecha": "2026-12-08",
+       "emociones": {
+        "miedo": 0.989
+       }
+      },
+      {
+       "titulo": "Santa Cruz METRO warns of service delays and trip cancellations as fleet challenges hit routes",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODV0M0hPMTQxcVdmdW9JMXBVSFB3RDlaVU9wNVVISzJBMGEwS3BQcTFkV3BIMm1BaUhyU0lMalZsOWJnejhFQ191ZUQzM2p0T1lEa1Y2QTBTV3V5bVhUVTdnSk13VjZtX2RvQjZkYnFEWGJQT3FiR1VGcXIxR01ab1RhSnRZVXBOWl9R?oc=5",
+       "fuente": "KSBW",
+       "pais": "US",
+       "fecha": "2026-12-16",
        "emociones": {
         "miedo": 0.989
        }
@@ -4189,16 +4262,6 @@
        "emociones": {
         "miedo": 0.988
        }
-      },
-      {
-       "titulo": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJ2VlRkdWVnVWE5MnFzR2dYZ2JMOFFzVk5Qc0hhZE9kWnNiYmRtVHF6MGpsVnVjdHFHSU0xc0s2U3h3NHZZUXA2Tk4wb3FpTEQtUEF4T0pKUWVleTAxb3lnSUhDVWRvdmRpbE1TWkFIaDRnRTljRE1qWWpfbm90NF84SGJuWGMycGN4Y3BrV21hNE1rWGdmOS1oUzd1dUlIdFBnbE9Ia1VMV19EeFF0WEpB?oc=5",
-       "fuente": "Bloomberg.com",
-       "pais": "US",
-       "fecha": "2026-12-13",
-       "emociones": {
-        "miedo": 0.988
-       }
       }
      ],
      "a_serviria": [
@@ -4232,6 +4295,17 @@
      ],
      "b_serviria": [
       {
+       "titulo": "Santa Cruz METRO warns of service delays and trip cancellations as fleet challenges hit routes",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODV0M0hPMTQxcVdmdW9JMXBVSFB3RDlaVU9wNVVISzJBMGEwS3BQcTFkV3BIMm1BaUhyU0lMalZsOWJnejhFQ191ZUQzM2p0T1lEa1Y2QTBTV3V5bVhUVTdnSk13VjZtX2RvQjZkYnFEWGJQT3FiR1VGcXIxR01ab1RhSnRZVXBOWl9R?oc=5",
+       "fuente": "KSBW",
+       "pais": "US",
+       "fecha": "2026-12-16",
+       "emociones": {
+        "miedo": 0.989
+       },
+       "puntaje": 1.189
+      },
+      {
        "titulo": "Hawaiian Electric Power Shutoff Watch Continued Overnight",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeEh2YVRfeFl5SzRUTlhQRjIxVGRRSGZVQ3ZBRzB0YkJOejdkVm5hWDh1cXZGUGROYkt3NnV2Tnc1aU14RWVkMlRPdFhKc3VuT0R0aEVlYTktdTVHRXFZYmV6Tl9YMlNPeHJmWFhTYnliNEFaQ2VZTGQ1dW9NXzU1ejNzbG5JTWxVeVpTdHRSOVVnbmlfQ2RpUGtlTkdubWdvQ044aHpZSQ?oc=5",
        "fuente": "Big Island Video News",
@@ -4252,17 +4326,6 @@
         "miedo": 0.988
        },
        "puntaje": 1.187
-      },
-      {
-       "titulo": "When will PSE restore power? Windstorm outages hit tens of thousands; estimates may take 24 hours",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdlRlX24zUVBDX2ItbF9qV3RyZ1NnZGY3bHdwSXJ0dkFDcmt3QjhTOGVFaFBDdERqUXVUUHR4NFRrX1RMTVlZcHNXV2RyMU90V2l4eTd2dkM4Y0lLbXN0U19VZ05RMjV4TUE5VEd2MGt0Ukl6YjNGUmhtM1RiMy1Sb0QxaE5MY29tMDg1MktUc1JSa1A0SHFIS3BXZk1JQ1Yyc2VwU0VjSlhQQm9ndEZrOHlzS0k4YmM?oc=5",
-       "fuente": "Nacionale",
-       "pais": "US",
-       "fecha": "2026-12-10",
-       "emociones": {
-        "miedo": 0.988
-       },
-       "puntaje": 1.187
       }
      ]
     }
@@ -4270,17 +4333,6 @@
   }
  ],
  "serie_diaria": [
-  {
-   "fecha": "2026-11-16",
-   "pais": "MX",
-   "items": 2,
-   "furia": 0,
-   "miedo": 0,
-   "antipatia": 0,
-   "peso_furia": 0.0,
-   "peso_miedo": 0.0,
-   "peso_antipatia": 0.0
-  },
   {
    "fecha": "2026-11-17",
    "pais": "MX",
@@ -4647,7 +4699,7 @@
   {
    "fecha": "2026-12-14",
    "pais": "US",
-   "items": 1660,
+   "items": 1661,
    "furia": 14,
    "miedo": 224,
    "antipatia": 132,
@@ -4658,8 +4710,8 @@
   {
    "fecha": "2026-12-15",
    "pais": "MX",
-   "items": 1158,
-   "furia": 13,
+   "items": 1206,
+   "furia": 14,
    "miedo": 7,
    "antipatia": 1,
    "peso_furia": 0.0,
@@ -4669,10 +4721,10 @@
   {
    "fecha": "2026-12-15",
    "pais": "US",
-   "items": 3501,
+   "items": 3587,
    "furia": 61,
-   "miedo": 313,
-   "antipatia": 504,
+   "miedo": 320,
+   "antipatia": 506,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
    "peso_antipatia": 0.0
@@ -4680,10 +4732,10 @@
   {
    "fecha": "2026-12-16",
    "pais": "MX",
-   "items": 6,
-   "furia": 0,
-   "miedo": 0,
-   "antipatia": 0,
+   "items": 832,
+   "furia": 18,
+   "miedo": 3,
+   "antipatia": 1,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
    "peso_antipatia": 0.0
@@ -4691,10 +4743,10 @@
   {
    "fecha": "2026-12-16",
    "pais": "US",
-   "items": 86,
-   "furia": 2,
-   "miedo": 5,
-   "antipatia": 32,
+   "items": 2444,
+   "furia": 62,
+   "miedo": 146,
+   "antipatia": 365,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
    "peso_antipatia": 0.0
@@ -4720,18 +4772,18 @@
  ],
  "detectores": {
   "lexico": {
-   "n": 29243,
-   "furia": 236,
-   "miedo": 304,
-   "antipatia": 194,
-   "alguna": 721
+   "n": 32560,
+   "furia": 267,
+   "miedo": 326,
+   "antipatia": 219,
+   "alguna": 799
   },
   "pysentimiento": {
-   "n": 29243,
-   "furia": 443,
-   "miedo": 1951,
-   "antipatia": 2722,
-   "alguna": 5021
+   "n": 32560,
+   "furia": 522,
+   "miedo": 2102,
+   "antipatia": 3058,
+   "alguna": 5573
   }
  },
  "acuerdo_detectores": {
@@ -4739,18 +4791,18 @@
    "lexico",
    "pysentimiento"
   ],
-  "n": 29243,
-  "ambos": 272,
-  "solo_lexico": 449,
-  "solo_pysentimiento": 4749,
-  "ninguno": 23773
+  "n": 32560,
+  "ambos": 310,
+  "solo_lexico": 489,
+  "solo_pysentimiento": 5263,
+  "ninguno": 26498
  },
  "detector_principal": "pysentimiento",
  "corrida": {
-  "fecha": "2026-12-16T06:09:09+00:00",
+  "fecha": "2026-12-16T21:26:31+00:00",
   "detector": "pysentimiento",
-  "recolectados": 4592,
-  "nuevos": 3638,
+  "recolectados": 4655,
+  "nuevos": 3319,
   "fuentes_ok": 72,
   "fuentes_error": 0
  },
