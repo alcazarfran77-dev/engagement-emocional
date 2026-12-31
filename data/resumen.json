@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T23:35:59+00:00",
+ "generado": "2026-12-31T20:16:26+00:00",
  "ventana_dias": 30,
  "emociones": [
   "furia",
@@ -7,20 +7,20 @@
   "antipatia"
  ],
  "totales": {
-  "items": 81822,
-  "con_emocion": 15067,
-  "registros": 15384,
+  "items": 85162,
+  "con_emocion": 15678,
+  "registros": 16001,
   "por_pais": {
-   "MX": 22715,
-   "US": 59107
+   "MX": 23610,
+   "US": 61552
   },
   "por_tipo": {
-   "noticia": 53528,
-   "foro": 28294
+   "noticia": 55684,
+   "foro": 29478
   },
   "por_idioma": {
-   "es": 29506,
-   "en": 52316
+   "es": 30670,
+   "en": 54492
   }
  },
  "temas": [
@@ -31,7 +31,7 @@
      "subtema": "Agua",
      "por_pais": {
       "MX": {
-       "items": 1323,
+       "items": 1369,
        "furia": 24,
        "miedo": 5,
        "antipatia": 1,
@@ -40,17 +40,17 @@
        "peso_antipatia": 0.436
       },
       "US": {
-       "items": 1174,
+       "items": 1227,
        "furia": 1,
-       "miedo": 523,
+       "miedo": 544,
        "antipatia": 15,
        "peso_furia": 0.96,
-       "peso_miedo": 427.052,
+       "peso_miedo": 444.605,
        "peso_antipatia": 10.979
       }
      },
      "intensidad_media": {
-      "miedo": 0.892,
+      "miedo": 0.893,
       "antipatia": 0.823,
       "furia": 0.738
      },
@@ -186,7 +186,7 @@
      "subtema": "Electricidad",
      "por_pais": {
       "MX": {
-       "items": 986,
+       "items": 1016,
        "furia": 11,
        "miedo": 3,
        "antipatia": 1,
@@ -195,19 +195,19 @@
        "peso_antipatia": 0.691
       },
       "US": {
-       "items": 2250,
-       "furia": 5,
-       "miedo": 1261,
-       "antipatia": 21,
-       "peso_furia": 3.596,
-       "peso_miedo": 1053.055,
-       "peso_antipatia": 13.12
+       "items": 2332,
+       "furia": 6,
+       "miedo": 1302,
+       "antipatia": 23,
+       "peso_furia": 4.03,
+       "peso_miedo": 1085.808,
+       "peso_antipatia": 14.337
       }
      },
      "intensidad_media": {
-      "furia": 0.754,
-      "miedo": 0.905,
-      "antipatia": 0.755
+      "furia": 0.748,
+      "miedo": 0.904,
+      "antipatia": 0.756
      },
      "emocion_dominante": "miedo",
      "titulares": [
@@ -350,7 +350,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 24,
+       "items": 26,
        "furia": 0,
        "miedo": 3,
        "antipatia": 0,
@@ -457,7 +457,7 @@
      "subtema": "Basura y limpieza",
      "por_pais": {
       "MX": {
-       "items": 27,
+       "items": 30,
        "furia": 2,
        "miedo": 0,
        "antipatia": 0,
@@ -466,17 +466,17 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 42,
+       "items": 43,
        "furia": 4,
        "miedo": 1,
-       "antipatia": 8,
+       "antipatia": 9,
        "peso_furia": 3.46,
        "peso_miedo": 0.964,
-       "peso_antipatia": 6.592
+       "peso_antipatia": 7.515
       }
      },
      "intensidad_media": {
-      "antipatia": 0.884,
+      "antipatia": 0.893,
       "furia": 0.798,
       "miedo": 0.982
      },
@@ -632,7 +632,7 @@
      "subtema": "Robos y delitos",
      "por_pais": {
       "MX": {
-       "items": 1012,
+       "items": 1058,
        "furia": 29,
        "miedo": 30,
        "antipatia": 2,
@@ -641,19 +641,19 @@
        "peso_antipatia": 0.754
       },
       "US": {
-       "items": 2674,
-       "furia": 112,
-       "miedo": 37,
-       "antipatia": 857,
-       "peso_furia": 90.98,
-       "peso_miedo": 27.313,
-       "peso_antipatia": 680.505
+       "items": 2810,
+       "furia": 113,
+       "miedo": 39,
+       "antipatia": 889,
+       "peso_furia": 91.939,
+       "peso_miedo": 29.213,
+       "peso_antipatia": 707.487
       }
      },
      "intensidad_media": {
-      "furia": 0.845,
-      "miedo": 0.769,
-      "antipatia": 0.88
+      "furia": 0.846,
+      "miedo": 0.775,
+      "antipatia": 0.881
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -787,7 +787,7 @@
      "subtema": "Violencia",
      "por_pais": {
       "MX": {
-       "items": 136,
+       "items": 140,
        "furia": 4,
        "miedo": 1,
        "antipatia": 0,
@@ -796,19 +796,19 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 359,
-       "furia": 15,
+       "items": 377,
+       "furia": 16,
        "miedo": 19,
-       "antipatia": 71,
-       "peso_furia": 12.014,
+       "antipatia": 77,
+       "peso_furia": 12.934,
        "peso_miedo": 13.906,
-       "peso_antipatia": 55.135
+       "peso_antipatia": 59.642
       }
      },
      "intensidad_media": {
       "miedo": 0.837,
       "antipatia": 0.865,
-      "furia": 0.839
+      "furia": 0.845
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -942,7 +942,7 @@
      "subtema": "Desaparecidos",
      "por_pais": {
       "MX": {
-       "items": 23,
+       "items": 24,
        "furia": 2,
        "miedo": 1,
        "antipatia": 0,
@@ -1043,7 +1043,7 @@
      "subtema": "Policía y justicia",
      "por_pais": {
       "MX": {
-       "items": 302,
+       "items": 310,
        "furia": 8,
        "miedo": 0,
        "antipatia": 0,
@@ -1052,19 +1052,19 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 1243,
+       "items": 1290,
        "furia": 18,
-       "miedo": 60,
-       "antipatia": 152,
+       "miedo": 61,
+       "antipatia": 156,
        "peso_furia": 14.498,
-       "peso_miedo": 43.602,
-       "peso_antipatia": 110.52
+       "peso_miedo": 43.874,
+       "peso_antipatia": 112.775
       }
      },
      "intensidad_media": {
       "furia": 0.837,
-      "miedo": 0.84,
-      "antipatia": 0.838
+      "miedo": 0.835,
+      "antipatia": 0.835
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -1203,28 +1203,28 @@
      "subtema": "Hospitales y medicinas",
      "por_pais": {
       "MX": {
-       "items": 1923,
+       "items": 2010,
        "furia": 6,
        "miedo": 1,
-       "antipatia": 4,
+       "antipatia": 5,
        "peso_furia": 2.872,
        "peso_miedo": 0.34,
-       "peso_antipatia": 1.889
+       "peso_antipatia": 2.221
       },
       "US": {
-       "items": 4429,
-       "furia": 35,
-       "miedo": 128,
-       "antipatia": 242,
-       "peso_furia": 23.673,
-       "peso_miedo": 101.422,
-       "peso_antipatia": 185.828
+       "items": 4612,
+       "furia": 36,
+       "miedo": 134,
+       "antipatia": 252,
+       "peso_furia": 24.424,
+       "peso_miedo": 105.57,
+       "peso_antipatia": 194.34
       }
      },
      "intensidad_media": {
-      "antipatia": 0.861,
-      "miedo": 0.876,
-      "furia": 0.79
+      "antipatia": 0.864,
+      "miedo": 0.873,
+      "furia": 0.792
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -1358,7 +1358,7 @@
      "subtema": "Enfermedades y brotes",
      "por_pais": {
       "MX": {
-       "items": 73,
+       "items": 79,
        "furia": 0,
        "miedo": 1,
        "antipatia": 0,
@@ -1367,17 +1367,17 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 217,
+       "items": 233,
        "furia": 0,
-       "miedo": 77,
+       "miedo": 81,
        "antipatia": 18,
        "peso_furia": 0.0,
-       "peso_miedo": 61.773,
+       "peso_miedo": 64.647,
        "peso_antipatia": 12.038
       }
      },
      "intensidad_media": {
-      "miedo": 0.882,
+      "miedo": 0.879,
       "antipatia": 0.8
      },
      "emocion_dominante": "miedo",
@@ -1512,7 +1512,7 @@
      "subtema": "Calidad del agua y alimentos",
      "por_pais": {
       "MX": {
-       "items": 14,
+       "items": 15,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -1567,28 +1567,28 @@
      "subtema": "Precios e inflación",
      "por_pais": {
       "MX": {
-       "items": 2202,
+       "items": 2286,
        "furia": 4,
        "miedo": 0,
-       "antipatia": 3,
+       "antipatia": 4,
        "peso_furia": 2.348,
        "peso_miedo": 0.0,
-       "peso_antipatia": 1.651
+       "peso_antipatia": 2.185
       },
       "US": {
-       "items": 4813,
-       "furia": 39,
-       "miedo": 155,
-       "antipatia": 376,
-       "peso_furia": 32.934,
-       "peso_miedo": 109.632,
-       "peso_antipatia": 284.184
+       "items": 4992,
+       "furia": 40,
+       "miedo": 162,
+       "antipatia": 397,
+       "peso_furia": 33.511,
+       "peso_miedo": 114.27,
+       "peso_antipatia": 300.73
       }
      },
      "intensidad_media": {
-      "furia": 0.898,
-      "miedo": 0.831,
-      "antipatia": 0.85
+      "furia": 0.895,
+      "miedo": 0.83,
+      "antipatia": 0.851
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -1722,7 +1722,7 @@
      "subtema": "Empleo y salarios",
      "por_pais": {
       "MX": {
-       "items": 265,
+       "items": 271,
        "furia": 8,
        "miedo": 0,
        "antipatia": 2,
@@ -1731,19 +1731,19 @@
        "peso_antipatia": 0.784
       },
       "US": {
-       "items": 625,
-       "furia": 12,
-       "miedo": 47,
-       "antipatia": 130,
-       "peso_furia": 8.685,
-       "peso_miedo": 35.907,
-       "peso_antipatia": 99.322
+       "items": 658,
+       "furia": 13,
+       "miedo": 56,
+       "antipatia": 136,
+       "peso_furia": 9.649,
+       "peso_miedo": 42.625,
+       "peso_antipatia": 104.255
       }
      },
      "intensidad_media": {
-      "miedo": 0.86,
-      "antipatia": 0.861,
-      "furia": 0.811
+      "miedo": 0.859,
+      "antipatia": 0.862,
+      "furia": 0.819
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -1788,6 +1788,16 @@
        }
       },
       {
+       "titulo": "Iran warns US against renewed strikes as oil prices jump",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWHZMVDQweHdtTXBwVHBoXzNBUjgtb1B6WXJXM2tCUlFQQ2NUZDFsRFl2TWNSQW5QdmFhWGpmblVJc2NvTjZwTXVtYkh0MTlBSnNtM0M4MFU2RTViU1ZUeFp3ME5EOXFLT2pORnlzdnQ4bUpQVGU4U0VuVFZWR0NwckRGRFo5dVhybm00TGcxSkQ0dGFMOU9EWURFVW9MM0pGUGxz0gGoAUFVX3lxTE14alpXOER0R0N2MVk0SklHZ3ZkTHRxNWZCQ1BZSmhTVXJQZGhsa2cxSFcxN01MSkdhMThQd3kyNmZrUmVaOXRSQWUyZy16SnZ0Ti1rejBiMXlkbV9Ibk1jcFIyNjR4NFU2R2c1b1k4MkNkQVBrLTBPRl8wR3pUU1FmMjl5Xy1CcDA2YU1ialFZQUMtcnRQdlluXzVOci1rdnZDRW1pMUdCQg?oc=5",
+       "fuente": "The Hill",
+       "pais": "US",
+       "fecha": "2026-12-31",
+       "emociones": {
+        "miedo": 0.987
+       }
+      },
+      {
        "titulo": "Saudi Arabia says Missile Strike on Jazan Power Station, No Casualties",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNVhaMElaY2VmYS15Um9pUEIyQThfYV8ybVBSYkhKNTJ6dHFRNXF3a1NSYkpkbEpWemt6czgwbWdlZWZ5YTR6V1gtQUVVeVpMeHlkQUZBUmVfdC1uLXRXUjNKejloWFlDekhIX3NraDM3R2hJZ1JnZGEzSWh1Z2E3dGR4STJMSzAyelBMcDNnbjg0U2pNaWZjM0lES3QtOENKdHlwWmx3UTdldzlpaW5aVDV4RQ?oc=5",
        "fuente": "Kurdistan24",
@@ -1795,16 +1805,6 @@
        "fecha": "2026-12-19",
        "emociones": {
         "miedo": 0.985
-       }
-      },
-      {
-       "titulo": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5",
-       "fuente": "The Guardian",
-       "pais": "US",
-       "fecha": "2026-12-23",
-       "emociones": {
-        "miedo": 0.983
        }
       }
      ],
@@ -1877,7 +1877,7 @@
      "subtema": "Vivienda y rentas",
      "por_pais": {
       "MX": {
-       "items": 1199,
+       "items": 1242,
        "furia": 6,
        "miedo": 0,
        "antipatia": 7,
@@ -1886,19 +1886,19 @@
        "peso_antipatia": 3.612
       },
       "US": {
-       "items": 3618,
-       "furia": 35,
-       "miedo": 54,
-       "antipatia": 585,
-       "peso_furia": 26.644,
-       "peso_miedo": 43.604,
-       "peso_antipatia": 454.529
+       "items": 3773,
+       "furia": 38,
+       "miedo": 60,
+       "antipatia": 604,
+       "peso_furia": 28.895,
+       "peso_miedo": 47.876,
+       "peso_antipatia": 468.237
       }
      },
      "intensidad_media": {
-      "antipatia": 0.865,
-      "miedo": 0.889,
-      "furia": 0.849
+      "antipatia": 0.864,
+      "miedo": 0.883,
+      "furia": 0.848
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -2032,7 +2032,7 @@
      "subtema": "Impuestos y aranceles",
      "por_pais": {
       "MX": {
-       "items": 90,
+       "items": 107,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -2041,22 +2041,32 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 347,
+       "items": 379,
        "furia": 11,
-       "miedo": 5,
-       "antipatia": 131,
+       "miedo": 8,
+       "antipatia": 134,
        "peso_furia": 8.514,
-       "peso_miedo": 3.483,
-       "peso_antipatia": 106.575
+       "peso_miedo": 5.226,
+       "peso_antipatia": 109.37
       }
      },
      "intensidad_media": {
-      "antipatia": 0.897,
+      "antipatia": 0.899,
       "furia": 0.868,
-      "miedo": 0.815
+      "miedo": 0.787
      },
      "emocion_dominante": "antipatia",
      "titulares": [
+      {
+       "titulo": "US sugar consumers worry about higher prices from proposed tariff increase",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWlFWRlFER0I3M3FoYnRtLWNCaFZwcU16TGhuSEJYd011V0VGY0hlQjVaa3M1UklFeXE4V2pCRU9sekZZSkQwZDJFUm9vT2k4NFlPMXdiTUlsUkJkY19DZkk3S2xfNWlzTFZSMFZlemVLRVo5NV9UbzJ0Z0dQX1QyXzZPZDlpZFVGR0UwZFo3TkhUcmFZX2dnMWd0MA?oc=5",
+       "fuente": "SRN News",
+       "pais": "US",
+       "fecha": "2026-12-31",
+       "emociones": {
+        "miedo": 0.986
+       }
+      },
       {
        "titulo": "Mamdani’s tax hikes and lax crime policies aren’t working — NYC business leaders are fed up",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOem42R0NOSGQ4NUdXR0hOV2pzVTA4X09zVHNnUmZKT1VEemNUUzJnNVRRVkVPTzVTbnpVREx2cnhMTkVnWmJIUmNLa3JLX0lJTDF3cWNGcUZRSmxDc09ENnh0cGExWlVYakhCMlpoQkJtWjZWakd2T3hlTldIV2t1VXNNNXl6UTZkdmdEYjlURnl1Wmc3eDJn?oc=5",
@@ -2106,16 +2116,6 @@
        "emociones": {
         "miedo": 0.954
        }
-      },
-      {
-       "titulo": "We Left DC for a $925K Beach House in South Carolina—Then a Tax Surprise Cut Our Bill by $14,000",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFVtUXlQSm5KWWRCbmEtT1l0VThCMzAzU3JWZVhqc0dkcTQtdk42MUE2S1A2UVFQUHVFUFl3MWdGNGRyWnVyQlYxVERXTERvS3NFWHpBTWxkRWVQZnUtZTJmQklyRDZEaEFQYkZZR1dFTDF1TVpLR0xrQjhLZ0VralJHQTRHQ2NYTmpPdWhqRUFVSU9Fd3JiX1dYcldGUS1GYWww?oc=5",
-       "fuente": "Realtor.com",
-       "pais": "US",
-       "fecha": "2026-12-25",
-       "emociones": {
-        "antipatia": 0.93
-       }
       }
      ],
      "a_serviria": [
@@ -2149,6 +2149,17 @@
      ],
      "b_serviria": [
       {
+       "titulo": "US sugar consumers worry about higher prices from proposed tariff increase",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWlFWRlFER0I3M3FoYnRtLWNCaFZwcU16TGhuSEJYd011V0VGY0hlQjVaa3M1UklFeXE4V2pCRU9sekZZSkQwZDJFUm9vT2k4NFlPMXdiTUlsUkJkY19DZkk3S2xfNWlzTFZSMFZlemVLRVo5NV9UbzJ0Z0dQX1QyXzZPZDlpZFVGR0UwZFo3TkhUcmFZX2dnMWd0MA?oc=5",
+       "fuente": "SRN News",
+       "pais": "US",
+       "fecha": "2026-12-31",
+       "emociones": {
+        "miedo": 0.986
+       },
+       "puntaje": 1.183
+      },
+      {
        "titulo": "Mamdani’s tax hikes and lax crime policies aren’t working — NYC business leaders are fed up",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOem42R0NOSGQ4NUdXR0hOV2pzVTA4X09zVHNnUmZKT1VEemNUUzJnNVRRVkVPTzVTbnpVREx2cnhMTkVnWmJIUmNLa3JLX0lJTDF3cWNGcUZRSmxDc09ENnh0cGExWlVYakhCMlpoQkJtWjZWakd2T3hlTldIV2t1VXNNNXl6UTZkdmdEYjlURnl1Wmc3eDJn?oc=5",
        "fuente": "Yahoo Finance",
@@ -2169,17 +2180,6 @@
         "antipatia": 0.974
        },
        "puntaje": 1.161
-      },
-      {
-       "titulo": "Property tax in Toronto is threatened with an increase exceeding inflation during 2027 due to the funding crisis",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcjhCbTZCQ1lzLXloSmYwLTlKaVkySzRid1hDa3RDMDh5NFlQRC1zMy1WdFNEckdWTzVzY2lieDI3aDMyY0E4ZlkyOUd4cm94UzhuTjMtTzNwdG1mVEpVblZNMkpFcE54NDNwWlFfU2NXSVJmSEJnU1dXa2tmNGJEdzF1OU4wdF9RenI1YWZjdDJOenJmc3lwYTdqOThXRk9Oa3NBODJlRUM5R1Q0ZFdoa09sR1N2b3l3emVJd3N5OEhWLThoT0JtaTctcDRTb28zU2NLUURObVkzTk9aWldGT1FYcw?oc=5",
-       "fuente": "arabcanadanews.ca",
-       "pais": "US",
-       "fecha": "2026-12-26",
-       "emociones": {
-        "miedo": 0.974
-       },
-       "puntaje": 1.161
       }
      ]
     }
@@ -2192,28 +2192,28 @@
      "subtema": "Corrupción",
      "por_pais": {
       "MX": {
-       "items": 1658,
-       "furia": 72,
+       "items": 1719,
+       "furia": 73,
        "miedo": 3,
        "antipatia": 7,
-       "peso_furia": 36.999,
+       "peso_furia": 37.536,
        "peso_miedo": 1.302,
        "peso_antipatia": 3.266
       },
       "US": {
-       "items": 3805,
-       "furia": 166,
-       "miedo": 26,
-       "antipatia": 1523,
-       "peso_furia": 125.142,
-       "peso_miedo": 19.523,
-       "peso_antipatia": 1259.03
+       "items": 3922,
+       "furia": 168,
+       "miedo": 27,
+       "antipatia": 1564,
+       "peso_furia": 126.767,
+       "peso_miedo": 20.15,
+       "peso_antipatia": 1292.068
       }
      },
      "intensidad_media": {
       "furia": 0.81,
       "antipatia": 0.9,
-      "miedo": 0.835
+      "miedo": 0.833
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -2347,7 +2347,7 @@
      "subtema": "Elecciones y partidos",
      "por_pais": {
       "MX": {
-       "items": 212,
+       "items": 216,
        "furia": 4,
        "miedo": 0,
        "antipatia": 1,
@@ -2356,13 +2356,13 @@
        "peso_antipatia": 0.507
       },
       "US": {
-       "items": 1146,
+       "items": 1168,
        "furia": 62,
        "miedo": 10,
-       "antipatia": 345,
+       "antipatia": 352,
        "peso_furia": 49.681,
        "peso_miedo": 8.424,
-       "peso_antipatia": 267.391
+       "peso_antipatia": 272.462
       }
      },
      "intensidad_media": {
@@ -2502,7 +2502,7 @@
      "subtema": "Programas y políticas públicas",
      "por_pais": {
       "MX": {
-       "items": 107,
+       "items": 108,
        "furia": 1,
        "miedo": 0,
        "antipatia": 0,
@@ -2511,18 +2511,18 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 492,
+       "items": 504,
        "furia": 3,
        "miedo": 17,
-       "antipatia": 72,
+       "antipatia": 77,
        "peso_furia": 2.245,
        "peso_miedo": 13.324,
-       "peso_antipatia": 56.92
+       "peso_antipatia": 60.354
       }
      },
      "intensidad_media": {
       "miedo": 0.876,
-      "antipatia": 0.875,
+      "antipatia": 0.871,
       "furia": 0.771
      },
      "emocion_dominante": "antipatia",
@@ -2657,7 +2657,7 @@
      "subtema": "Protestas y marchas",
      "por_pais": {
       "MX": {
-       "items": 413,
+       "items": 421,
        "furia": 10,
        "miedo": 1,
        "antipatia": 0,
@@ -2666,18 +2666,18 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 249,
-       "furia": 3,
+       "items": 256,
+       "furia": 4,
        "miedo": 11,
-       "antipatia": 25,
-       "peso_furia": 2.287,
+       "antipatia": 28,
+       "peso_furia": 3.21,
        "peso_miedo": 9.051,
-       "peso_antipatia": 20.462
+       "peso_antipatia": 22.389
       }
      },
      "intensidad_media": {
-      "antipatia": 0.885,
-      "furia": 0.778,
+      "antipatia": 0.874,
+      "furia": 0.791,
       "miedo": 0.875
      },
      "emocion_dominante": "antipatia",
@@ -2817,26 +2817,26 @@
      "subtema": "Deportaciones y redadas",
      "por_pais": {
       "MX": {
-       "items": 692,
+       "items": 720,
        "furia": 17,
        "miedo": 2,
-       "antipatia": 18,
+       "antipatia": 20,
        "peso_furia": 8.501,
        "peso_miedo": 1.002,
-       "peso_antipatia": 9.812
+       "peso_antipatia": 11.055
       },
       "US": {
-       "items": 3522,
-       "furia": 130,
-       "miedo": 120,
-       "antipatia": 744,
-       "peso_furia": 109.638,
-       "peso_miedo": 90.417,
-       "peso_antipatia": 547.618
+       "items": 3660,
+       "furia": 131,
+       "miedo": 126,
+       "antipatia": 776,
+       "peso_furia": 110.322,
+       "peso_miedo": 96.151,
+       "peso_antipatia": 570.418
       }
      },
      "intensidad_media": {
-      "miedo": 0.853,
+      "miedo": 0.859,
       "antipatia": 0.838,
       "furia": 0.886
      },
@@ -2972,28 +2972,28 @@
      "subtema": "Cruce y frontera",
      "por_pais": {
       "MX": {
-       "items": 1994,
-       "furia": 20,
+       "items": 2072,
+       "furia": 21,
        "miedo": 3,
-       "antipatia": 15,
-       "peso_furia": 9.482,
+       "antipatia": 18,
+       "peso_furia": 9.735,
        "peso_miedo": 2.109,
-       "peso_antipatia": 8.027
+       "peso_antipatia": 9.529
       },
       "US": {
-       "items": 3136,
+       "items": 3259,
        "furia": 54,
        "miedo": 98,
-       "antipatia": 616,
+       "antipatia": 642,
        "peso_furia": 40.905,
        "peso_miedo": 75.856,
-       "peso_antipatia": 465.502
+       "peso_antipatia": 484.755
       }
      },
      "intensidad_media": {
-      "furia": 0.809,
+      "furia": 0.805,
       "miedo": 0.867,
-      "antipatia": 0.845
+      "antipatia": 0.844
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -3136,7 +3136,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 20,
+       "items": 22,
        "furia": 1,
        "miedo": 1,
        "antipatia": 1,
@@ -3206,7 +3206,7 @@
      "subtema": "Transporte público",
      "por_pais": {
       "MX": {
-       "items": 1734,
+       "items": 1810,
        "furia": 9,
        "miedo": 2,
        "antipatia": 3,
@@ -3215,19 +3215,19 @@
        "peso_antipatia": 1.149
       },
       "US": {
-       "items": 3784,
-       "furia": 29,
-       "miedo": 83,
-       "antipatia": 410,
-       "peso_furia": 21.108,
-       "peso_miedo": 60.439,
-       "peso_antipatia": 319.871
+       "items": 3973,
+       "furia": 31,
+       "miedo": 90,
+       "antipatia": 425,
+       "peso_furia": 22.098,
+       "peso_miedo": 65.508,
+       "peso_antipatia": 332.34
       }
      },
      "intensidad_media": {
-      "furia": 0.821,
-      "miedo": 0.829,
-      "antipatia": 0.871
+      "furia": 0.814,
+      "miedo": 0.83,
+      "antipatia": 0.872
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -3262,6 +3262,16 @@
        }
       },
       {
+       "titulo": "Seoul Issues Level 1 Snow Emergency Response, Advises Public to Use Public Transit",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tb2dldmxoTnd2eUtldlh1SlFDOHdNLTA5RlZzN3I3ZmVGaDFMWW8yMUNLQlFzc2otT0wxaVExUl9FaG56N2ZNQkd4UzJHSE9ueS1aNUFISFUzSURKVUJNZW5mVU1Vd9IBZkFVX3lxTE4tb2dldmxoTnd2eUtldlh1SlFDOHdNLTA5RlZzN3I3ZmVGaDFMWW8yMUNLQlFzc2otT0wxaVExUl9FaG56N2ZNQkd4UzJHSE9ueS1aNUFISFUzSURKVUJNZW5mVU1Vdw?oc=5",
+       "fuente": "SBS 뉴스",
+       "pais": "US",
+       "fecha": "2026-12-30",
+       "emociones": {
+        "miedo": 0.987
+       }
+      },
+      {
        "titulo": "Major Public Transit Cuts Affect Oregon If Lawmakers Don’t Act",
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHZWa1JwZ3JGeDRCMU5qRkx1M2NISzBkLXFySXNVRjdCbUg0algzNEpIcjl2bXdoV1U5U3BlUEhZQ25LLU1WWlBmWUdpUzFoRll1djhfNVduZXpLV0otREpDWC1zRDl1dEFLZVRrZ0U1aFM4NW42Q0dFLVRoTkg2SVBNNmhqcDRwZFE?oc=5",
        "fuente": "FM News 101 KXL",
@@ -3280,19 +3290,18 @@
        "emociones": {
         "miedo": 0.986
        }
-      },
-      {
-       "titulo": "Israel faces nationwide public transport shutdown as attacks on Arab bus drivers escalate",
-       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVZmFiSE13Q01Wc09UbnlKMFE1QzF2ZzJOZ2lQbUZwVEZZTlVXdmJwRW56Y3dxSlVYVVJuOTBWS3g0Sy0yOXF5SWJYcXpBaEVsMXdzUTNNU2o?oc=5",
-       "fuente": "Ynetnews",
-       "pais": "US",
-       "fecha": "2026-12-27",
-       "emociones": {
-        "miedo": 0.984
-       }
       }
      ],
      "a_serviria": [
+      {
+       "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaPerú 🇵🇪🇵🇪 | La Autoridad de Transporte Urbano para Lima y Callao (ATU), informó a los usuarios sobre los horarios que tendrán los servicios de transporte público autorizados el viernes 1 de enero de 2027, por el feriado por Año Nuevo. La Línea 1 del Metro de Lima atenderá de 5:30 a. m. a 10 p. m. La Línea 2 del Metro de Lima y Callao funcionará en su horario habitual de 6 a. m. a 11 p. m. En el caso del Metropolitano, tendrá los siguientes horarios: El viernes 1 de enero funcionarán los servicios regulares A, B y C de 5 a. m. a 10 p. m., el servicio Expreso 1 de 6:30 a. m. a 9 p. m. y el servicio Expreso 5 de 6 a. m. a 9 p. m. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV0FEYmNhV21PWU16djQxRzFrZ19Qdm9Icm5EME5qOHhBYmprQmJnLUViM3BtWjJvQnVhd2JYbGJkUHRnMGtzV0FKZTVfYXR2MDN2RF9KcjZ3ZXQ2bDFEVVJrN25HVHRHZ2N3amo3bmJja3ZDd0U1MGJxYVk1ZW10OVk3eUNuMlVpR0JGTWRkc0YydGF2RXJJNGlkMVNsUkNXQURfazlvcy1xV1kyQUR5dWpMX3ZlQ0llNi1ndFIzcFlDa19NV1pXQ1Myanh5Vm43M3Q3S00wYXNBcmRRYmlqTmhKX0M3NEJWaHRYMQ?oc=5",
+       "fuente": "Facebook",
+       "pais": "MX",
+       "fecha": "2026-12-31",
+       "emociones": {},
+       "puntaje": 0.597
+      },
       {
        "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaPerú 🇵🇪🇵🇪 | La Autoridad de Transporte Urbano (ATU) dio a conocer las rutas y horarios especiales del transporte público en Lima y Callao por Navidad. Según la ATU, el Metropolitano contará con rutas y horarios especiales el 24 y 25, mientras que el Metro de Lima (Línea 1 y Línea 2) tendrá horarios modificados el 25 de diciembre. También anunció horarios especiales para los Corredores Complementarios, y solo se mantendrá las rutas y horarios habituales del Aerodirecto. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐http://exitosanoticias.pe",
        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQW1sQlBSbGFlWVpVZE9USEFBamktaUdoclc2VHJENUpYcEw2d2hyX1l6UklocDBpMHlPYUd4SWMxNU5PNERneVdCMjg3a01rZkZOd3pXNHR4THY0bXpEaDRHWkpDVTk0NTZzRGtnTUxGNWhpaGNKT0k4d1B0ZGlKQXVnMEpqdFYwLTM1bFJHektWUGJmd0xzSVFjQkVqMmd3dGRVZ2lpcnl5SXhDV2dIUEx4WXZHaDdxczZCVHRaTk8zZGZxRUlXcExid2VpUW1xTzlyRkh0TlJLY3ZwcmRtSVhfb0N4dw?oc=5",
@@ -3307,15 +3316,6 @@
        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYmtQSEphWkpRVE5lNGRYX0tXQTdhNUpwX193Y1BNaXBRV2ZNWTFtd3JEaUtzdFRtY2lrSzM1MWpJWHUyc3ZaVkpob1k3TVZCTEhyY3lDUkY5d3F5QjU0akRSbzdnQ0M3NjRzN3NpRkpISnIzZk1CVEpsVDRyU2xaZGpjck5ZakR5UkdwWUtuVjZuN1FJT1Q1Z1JiQWRGTFhSeTZPeEhLZ05JcEtzeHR4cnlhWVNZdkxKVE91dG9fRmV0UHFEX1ZzdDZpay1pQi1ZTTFEcmpPcw?oc=5",
        "fuente": "El Confidencial",
        "pais": "US",
-       "fecha": "2026-12-30",
-       "emociones": {},
-       "puntaje": 0.565
-      },
-      {
-       "titulo": "Horarios del transporte público en CDMX y Edomex para el 31 de diciembre y 1 de enero: guía completa",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWJvenFDVzY3S1JNTjJtMGt2NURJemo0OFVUVzZuaWJaMVBsOUVGWkdLZEExb2Jlek9Bc0drdmxqa2xXcGk5LTVxeXRPSXY2aGxKdnIxRWNVaXQtdW5xSlUtZm9DVElabG10SnZJTi1ySjdpZi1NVjFTbUZvUHJOWXFtMHRUWkItSmR4YXo5Z1l6cFhEV1BTVFROeXNBYjFqZEhfVEdNX29VNGdJMG1QYld4VWN5WGNYWndRbWdYRlc2b1lnNGdwNVJHMGNISUp5ZUszUzJsYklUZ9IB9AFBVV95cUxPWUM3T3pxX3FtSHp1X2hoNVZwdjRmX2lVcVE5VHlvM0NfMEc0NHV2S3VNR2ZTNWJoRjJ6Z204Y3pUMVI4aDBSb2h0U1RadWxzTkJwb2Z0TE9GTlpvVEhxcjRfdlA0N0c3OXIyaDduMGF2T3YyaU9UclgwYXpfeEdudV8wd3BjTE9qYUg1a3pvcDdvaGlRMjBMdkNZRVA5ajVRTkZzVV9ycDA1dE4wRGloaWpvTVU1dml6MjA5TWQ5RUVXM2xQcThCWnVNaFhaQmM1TEZoblVjenA2djlEMkxJakdCZlFybUQ5ZjNqRUh4YU5pTkRk?oc=5",
-       "fuente": "Infobae",
-       "pais": "MX",
        "fecha": "2026-12-30",
        "emociones": {},
        "puntaje": 0.565
@@ -3361,7 +3361,7 @@
      "subtema": "Tráfico y vialidades",
      "por_pais": {
       "MX": {
-       "items": 73,
+       "items": 74,
        "furia": 2,
        "miedo": 1,
        "antipatia": 0,
@@ -3370,12 +3370,12 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 158,
+       "items": 159,
        "furia": 0,
-       "miedo": 46,
+       "miedo": 47,
        "antipatia": 11,
        "peso_furia": 0.0,
-       "peso_miedo": 39.852,
+       "peso_miedo": 40.73,
        "peso_antipatia": 9.0
       }
      },
@@ -3516,7 +3516,7 @@
      "subtema": "Accidentes",
      "por_pais": {
       "MX": {
-       "items": 145,
+       "items": 150,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -3525,17 +3525,17 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 335,
+       "items": 359,
        "furia": 0,
-       "miedo": 19,
+       "miedo": 20,
        "antipatia": 12,
        "peso_furia": 0.0,
-       "peso_miedo": 12.59,
+       "peso_miedo": 13.284,
        "peso_antipatia": 10.026
       }
      },
      "intensidad_media": {
-      "miedo": 0.797,
+      "miedo": 0.798,
       "antipatia": 0.905
      },
      "emocion_dominante": "miedo",
@@ -3666,28 +3666,28 @@
      "subtema": "Clima extremo y desastres",
      "por_pais": {
       "MX": {
-       "items": 2183,
+       "items": 2286,
        "furia": 13,
-       "miedo": 33,
+       "miedo": 36,
        "antipatia": 0,
        "peso_furia": 7.46,
-       "peso_miedo": 10.994,
+       "peso_miedo": 12.043,
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 4992,
-       "furia": 18,
-       "miedo": 2622,
-       "antipatia": 177,
-       "peso_furia": 15.273,
-       "peso_miedo": 2336.421,
-       "peso_antipatia": 136.499
+       "items": 5236,
+       "furia": 19,
+       "miedo": 2770,
+       "antipatia": 182,
+       "peso_furia": 16.232,
+       "peso_miedo": 2467.468,
+       "peso_antipatia": 139.986
       }
      },
      "intensidad_media": {
       "miedo": 0.935,
-      "antipatia": 0.863,
-      "furia": 0.844
+      "antipatia": 0.862,
+      "furia": 0.848
      },
      "emocion_dominante": "miedo",
      "titulares": [
@@ -3821,7 +3821,7 @@
      "subtema": "Sequía",
      "por_pais": {
       "MX": {
-       "items": 40,
+       "items": 42,
        "furia": 0,
        "miedo": 1,
        "antipatia": 0,
@@ -4055,7 +4055,7 @@
      "subtema": "Escuelas y maestros",
      "por_pais": {
       "MX": {
-       "items": 63,
+       "items": 64,
        "furia": 0,
        "miedo": 0,
        "antipatia": 0,
@@ -4064,17 +4064,17 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 419,
+       "items": 431,
        "furia": 9,
        "miedo": 30,
-       "antipatia": 52,
+       "antipatia": 55,
        "peso_furia": 6.561,
        "peso_miedo": 23.909,
-       "peso_antipatia": 40.394
+       "peso_antipatia": 43.061
       }
      },
      "intensidad_media": {
-      "antipatia": 0.872,
+      "antipatia": 0.876,
       "miedo": 0.883,
       "furia": 0.842
      },
@@ -4192,7 +4192,7 @@
      "subtema": "Universidades",
      "por_pais": {
       "MX": {
-       "items": 93,
+       "items": 97,
        "furia": 1,
        "miedo": 0,
        "antipatia": 0,
@@ -4201,7 +4201,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 197,
+       "items": 204,
        "furia": 1,
        "miedo": 7,
        "antipatia": 27,
@@ -4343,7 +4343,7 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 81,
+       "items": 84,
        "furia": 3,
        "miedo": 1,
        "antipatia": 6,
@@ -4470,17 +4470,17 @@
        "peso_antipatia": 0.872
       },
       "US": {
-       "items": 427,
+       "items": 434,
        "furia": 26,
        "miedo": 0,
-       "antipatia": 169,
+       "antipatia": 174,
        "peso_furia": 20.905,
        "peso_miedo": 0.0,
-       "peso_antipatia": 135.22
+       "peso_antipatia": 139.931
       }
      },
      "intensidad_media": {
-      "antipatia": 0.884,
+      "antipatia": 0.887,
       "furia": 0.89
      },
      "emocion_dominante": "antipatia",
@@ -4606,7 +4606,7 @@
      "subtema": "Animales y espacios públicos",
      "por_pais": {
       "MX": {
-       "items": 85,
+       "items": 87,
        "furia": 2,
        "miedo": 0,
        "antipatia": 0,
@@ -4615,19 +4615,19 @@
        "peso_antipatia": 0.0
       },
       "US": {
-       "items": 612,
+       "items": 636,
        "furia": 7,
-       "miedo": 31,
-       "antipatia": 64,
+       "miedo": 34,
+       "antipatia": 67,
        "peso_furia": 5.394,
-       "peso_miedo": 26.805,
-       "peso_antipatia": 48.791
+       "peso_miedo": 29.602,
+       "peso_antipatia": 51.614
       }
      },
      "intensidad_media": {
       "furia": 0.857,
-      "antipatia": 0.856,
-      "miedo": 0.926
+      "antipatia": 0.861,
+      "miedo": 0.93
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -4647,6 +4647,16 @@
        "fuente": "KING5.com",
        "pais": "US",
        "fecha": "2026-12-28",
+       "emociones": {
+        "miedo": 0.989
+       }
+      },
+      {
+       "titulo": "Annandale Senior Mobile Home Park Hit With 29% Rent Hike, Residents Fear Losing Homes",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXgwd2FHOE1hS040ZlNJTnFQeHpFOXlGay1LOTZrbEZocEo3QVlxWEpHU1NNR1UwckZ4U0Z3MGp3dkF2LW5hNnJWMklrZmU5cml2MmtGYXJlTWNlUGdPU2x5MXZWZUx4R3VQYW9aZjNHTkN3WjFUdXloRFpqb1lfZmFVd1hGWlRPYlZKWjFNbDl2a25MTVVyeGxKbWNBTEQ2UVkzVXJtNlZxSDZ3SnRmQlBVUQ?oc=5",
+       "fuente": "Hoodline",
+       "pais": "US",
+       "fecha": "2026-12-31",
        "emociones": {
         "miedo": 0.989
        }
@@ -4680,17 +4690,6 @@
        "fecha": "2026-12-25",
        "emociones": {
         "miedo": 0.978
-       }
-      },
-      {
-       "titulo": "Rising deportations in Montreal’s Park Ex leave asylum seekers in fear",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHpXR25nV3FCWEMxOVFHYlp1am94RGstakN4MFhaejc3a2s2bFl0Mk51QzdLTW0tUmlwVU1GaENUY0VoQWFpVXh3UnU0dkpBM0RFNms4bS1QZUM4V2V4SHRlZjJMR09DWUJETWhCb2dONlFmRWFwdmVIelJUa1dDVVc5bHJlY2xzQ2QxLTlVcXJNakpYT0tyUkswcHcyV2FBLUwtNUpNbjhESFJlUTd2WlVJYm9FbHFB?oc=5",
-       "fuente": "Radio-Canada",
-       "pais": "US",
-       "fecha": "2026-12-18",
-       "emociones": {
-        "miedo": 0.973,
-        "antipatia": 0.563
        }
       }
      ],
@@ -4747,16 +4746,15 @@
        "puntaje": 1.189
       },
       {
-       "titulo": "Rising deportations in Montreal's Park Ex leave asylum seekers in fear",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdTYyNnp2emhXbHdNazBpNW5WdVZERklHYjRMRDBPMTVsbHNIejJvVjd1V2J3bl9zSF9SSDIyam5tcmFiU1JYOGZFYkJZdVhxVVgyV2hXUGNUOVU4UGc4a3NDVEMtaklBemUzQ0pSVjZXdVhWcDJ6U0RTRWM4WUZ3OXQ1WFVTdzdreTNOeTRDbnEzcEc4WmZ0azllTENZdHZOSTZXUWctRWNKQQ?oc=5",
-       "fuente": "CBC",
+       "titulo": "Annandale Senior Mobile Home Park Hit With 29% Rent Hike, Residents Fear Losing Homes",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXgwd2FHOE1hS040ZlNJTnFQeHpFOXlGay1LOTZrbEZocEo3QVlxWEpHU1NNR1UwckZ4U0Z3MGp3dkF2LW5hNnJWMklrZmU5cml2MmtGYXJlTWNlUGdPU2x5MXZWZUx4R3VQYW9aZjNHTkN3WjFUdXloRFpqb1lfZmFVd1hGWlRPYlZKWjFNbDl2a25MTVVyeGxKbWNBTEQ2UVkzVXJtNlZxSDZ3SnRmQlBVUQ?oc=5",
+       "fuente": "Hoodline",
        "pais": "US",
-       "fecha": "2026-12-18",
+       "fecha": "2026-12-31",
        "emociones": {
-        "miedo": 0.983,
-        "antipatia": 0.534
+        "miedo": 0.989
        },
-       "puntaje": 1.178
+       "puntaje": 1.189
       }
      ]
     }
@@ -4769,28 +4767,28 @@
      "subtema": "Sin clasificar",
      "por_pais": {
       "MX": {
-       "items": 3480,
+       "items": 3619,
        "furia": 35,
        "miedo": 11,
-       "antipatia": 21,
+       "antipatia": 22,
        "peso_furia": 19.184,
        "peso_miedo": 3.817,
-       "peso_antipatia": 11.131
+       "peso_antipatia": 11.649
       },
       "US": {
-       "items": 13836,
-       "furia": 169,
-       "miedo": 633,
-       "antipatia": 940,
-       "peso_furia": 124.904,
-       "peso_miedo": 518.174,
-       "peso_antipatia": 718.632
+       "items": 14412,
+       "furia": 175,
+       "miedo": 653,
+       "antipatia": 986,
+       "peso_furia": 128.585,
+       "peso_miedo": 533.019,
+       "peso_antipatia": 752.008
       }
      },
      "intensidad_media": {
-      "furia": 0.828,
-      "antipatia": 0.857,
-      "miedo": 0.89
+      "furia": 0.827,
+      "antipatia": 0.856,
+      "miedo": 0.889
      },
      "emocion_dominante": "antipatia",
      "titulares": [
@@ -5444,7 +5442,7 @@
   {
    "fecha": "2026-12-26",
    "pais": "US",
-   "items": 2458,
+   "items": 2459,
    "furia": 38,
    "miedo": 318,
    "antipatia": 361,
@@ -5455,7 +5453,7 @@
   {
    "fecha": "2026-12-27",
    "pais": "MX",
-   "items": 629,
+   "items": 630,
    "furia": 5,
    "miedo": 5,
    "antipatia": 3,
@@ -5477,7 +5475,7 @@
   {
    "fecha": "2026-12-28",
    "pais": "MX",
-   "items": 1072,
+   "items": 1076,
    "furia": 9,
    "miedo": 4,
    "antipatia": 5,
@@ -5488,7 +5486,7 @@
   {
    "fecha": "2026-12-28",
    "pais": "US",
-   "items": 2623,
+   "items": 2626,
    "furia": 63,
    "miedo": 349,
    "antipatia": 391,
@@ -5499,7 +5497,7 @@
   {
    "fecha": "2026-12-29",
    "pais": "MX",
-   "items": 879,
+   "items": 893,
    "furia": 15,
    "miedo": 3,
    "antipatia": 5,
@@ -5510,7 +5508,7 @@
   {
    "fecha": "2026-12-29",
    "pais": "US",
-   "items": 2394,
+   "items": 2405,
    "furia": 47,
    "miedo": 308,
    "antipatia": 335,
@@ -5521,10 +5519,10 @@
   {
    "fecha": "2026-12-30",
    "pais": "MX",
-   "items": 872,
+   "items": 1111,
    "furia": 9,
    "miedo": 9,
-   "antipatia": 7,
+   "antipatia": 8,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
    "peso_antipatia": 0.0
@@ -5532,10 +5530,32 @@
   {
    "fecha": "2026-12-30",
    "pais": "US",
-   "items": 2459,
-   "furia": 36,
-   "miedo": 291,
-   "antipatia": 344,
+   "items": 2816,
+   "furia": 40,
+   "miedo": 344,
+   "antipatia": 371,
+   "peso_furia": 0.0,
+   "peso_miedo": 0.0,
+   "peso_antipatia": 0.0
+  },
+  {
+   "fecha": "2026-12-31",
+   "pais": "MX",
+   "items": 637,
+   "furia": 2,
+   "miedo": 3,
+   "antipatia": 7,
+   "peso_furia": 0.0,
+   "peso_miedo": 0.0,
+   "peso_antipatia": 0.0
+  },
+  {
+   "fecha": "2026-12-31",
+   "pais": "US",
+   "items": 2073,
+   "furia": 18,
+   "miedo": 234,
+   "antipatia": 268,
    "peso_furia": 0.0,
    "peso_miedo": 0.0,
    "peso_antipatia": 0.0
@@ -5593,18 +5613,18 @@
  ],
  "detectores": {
   "lexico": {
-   "n": 81822,
-   "furia": 604,
-   "miedo": 860,
-   "antipatia": 474,
-   "alguna": 1909
+   "n": 85162,
+   "furia": 629,
+   "miedo": 899,
+   "antipatia": 486,
+   "alguna": 1984
   },
   "pysentimiento": {
-   "n": 81822,
-   "furia": 1263,
-   "miedo": 6231,
-   "antipatia": 7895,
-   "alguna": 15072
+   "n": 85162,
+   "furia": 1287,
+   "miedo": 6521,
+   "antipatia": 8198,
+   "alguna": 15683
   }
  },
  "acuerdo_detectores": {
@@ -5612,18 +5632,18 @@
    "lexico",
    "pysentimiento"
   ],
-  "n": 81822,
-  "ambos": 767,
-  "solo_lexico": 1142,
-  "solo_pysentimiento": 14305,
-  "ninguno": 65608
+  "n": 85162,
+  "ambos": 799,
+  "solo_lexico": 1185,
+  "solo_pysentimiento": 14884,
+  "ninguno": 68294
  },
  "detector_principal": "pysentimiento",
  "corrida": {
-  "fecha": "2026-12-30T23:35:59+00:00",
+  "fecha": "2026-12-31T20:16:26+00:00",
   "detector": "pysentimiento",
-  "recolectados": 4571,
-  "nuevos": 3643,
+  "recolectados": 4462,
+  "nuevos": 3340,
   "fuentes_ok": 72,
   "fuentes_error": 0
  },
